@@ -63,6 +63,12 @@ def proof_index(directory):
     print(f'{len(entries)} 条定理均列入审计')
 
 
+# 按画面位置排除已复核的题外调侃，不改变 L0 或跨过删节拼接上下文。
+def excluded(ep, stamp):
+    return ((ep == '164' and '00:17:05,200' <= stamp <= '00:17:41,000')
+            or (ep == '223' and stamp == '00:09:07,200'))
+
+
 def collect(directory):
     proof_index(directory)
     keys = {}
@@ -98,11 +104,13 @@ def collect(directory):
             for r in rows:
                 key = ep,r['来源'],r['开始'],r['字幕']
                 tag = keys.pop(key,'')
+                if tag and excluded(ep, r['开始']):
+                    raise ValueError(f'排除片段不可作为理论引文 {ep} {tag}')
                 if tag:
                     sources.writerow([tag,','.join(modules[tag]),ep,r['开始'],r['来源'],r['字幕'],r['视频定位']])
                     counts['sources'] += 1
                 if r['来源']=='折棒':
-                    blue.append((r,tag))
+                    blue.append((dict(r, 字幕='') if excluded(ep, r['开始']) else r, tag))
             n = used = cue = 0
             for i,(r,tag) in enumerate(blue):
                 line = r['字幕']

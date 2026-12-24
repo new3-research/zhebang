@@ -200,7 +200,6 @@
 主角团换皮权	Characters.Skin	Characters.supporting	主角身份是换装的必要条件。
 周仓双开与青龙刀变身器	Characters.Transform	Characters.blocked	折棒把刀比作变身器，双开与能否变身分开。
 谋关羽锁定技义绝	Characters.Triggers	Characters.yijueSafe	仅在此处义绝触发时记录黄忠无恙。
-皇叔入住人丁兴旺	Characters.Triggers	Characters.residenceGrowth	保留折棒对新被动的疑问，不据此计算人口增长。
 孙权凡战必败帮陆逊叠哀兵	Characters.Triggers	Characters.addsLayer	把折棒所说的败仗计作一层，需被动生效且如实登记。
 司马懿金身无敌	Characters.Full	Characters.partialShield	水火免疫本身不能推出全免疫。
 天意之雨必毁装备	Cycles.Rain	Cycles.exceptionRequiresRevision	强版本对所有人有效，若接纳董卓免疫的猜想就须放宽。

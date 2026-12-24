@@ -50,27 +50,22 @@ theorem noConstant {r} (h : Variable r) : ¬ Narrative.Standard r := by
   exact fun s => d (s a b)
 
 -- #ha 151 0559 #face 151 0557 #yi 151 0018 #safe 151 0020
--- #household 164 1705 #talent 164 1709 #quan 244 1219 #boostLu 244 1221
+-- #quan 244 1219 #boostLu 244 1221
 -- 单幕被动效果仅在采用对应解释时启用。以“孙权凡战必败”接入叠层模型。
-inductive Passive | laughter | yijue | residence | sunQuan
+inductive Passive | laughter | yijue | sunQuan
 structure Effects where
   changedFace : Prop
   unharmed : Prop
-  morePeople : Prop
   lost : Prop
 def result (e : Effects) : Passive → Prop
   | .laughter => e.changedFace
   | .yijue => e.unharmed
-  | .residence => e.morePeople
   | .sunQuan => e.lost
 
 def Triggers (active : Passive → Prop) (e : Effects) := ∀ p, active p → result e p
 
 theorem yijueSafe {active e} (h : Triggers active e) (y : active .yijue) :
     e.unharmed := h .yijue y
-
-theorem residenceGrowth {active e} (h : Triggers active e) (r : active .residence) :
-    e.morePeople := h .residence r
 
 def afterRound (s : Settlement.Stack) (loss : Bool) :=
   Settlement.add false s (if loss then 1 else 0)

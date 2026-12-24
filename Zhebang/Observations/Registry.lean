@@ -1355,11 +1355,6 @@ def theory_Characters_yijueSafe : Theory :=
    [⟨⟨"151", 17, 17, "00:00:18,200", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=18"⟩, "直接触发了锁定技义绝"⟩,
     ⟨⟨"151", 19, 19, "00:00:20,400", "https://www.bilibili.com/video/BV1xNYvzkE7j/?t=20"⟩, "因此安然无恙："⟩]⟩
 
-def theory_Characters_residenceGrowth : Theory :=
-  ⟨"皇叔入住人丁兴旺", ``Zhebang.Characters.Triggers, ``Zhebang.Characters.residenceGrowth,
-   [⟨⟨"164", 414, 414, "00:17:05,200", "https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1025"⟩, "话说皇叔入住能使我东吴人丁兴旺"⟩,
-    ⟨⟨"164", 415, 415, "00:17:09,400", "https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1029"⟩, "这是刘备的什么新被动吗"⟩]⟩
-
 def theory_Characters_addsLayer : Theory :=
   ⟨"孙权凡战必败帮陆逊叠哀兵", ``Zhebang.Characters.Triggers, ``Zhebang.Characters.addsLayer,
    [⟨⟨"244", 352, 352, "00:12:19,000", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=739"⟩, "孙权并不会打仗，凡战必败"⟩,
@@ -1787,7 +1782,6 @@ def allTheories : List Theory := [
   theory_Characters_supporting,
   theory_Characters_blocked,
   theory_Characters_yijueSafe,
-  theory_Characters_residenceGrowth,
   theory_Characters_addsLayer,
   theory_Characters_partialShield,
   theory_Cycles_exceptionRequiresRevision,
@@ -4104,13 +4098,6 @@ def obs_151_11 : Observation :=
    [],
    [theory_Characters_yijueSafe]⟩
 
-def obs_164_409 : Observation :=
-  ⟨"obs-164-409", ⟨"164", 409, 420, "00:16:59,400", "https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1019"⟩, .commentary,
-   "江东一方称皇叔入住能使东吴人丁兴旺。",
-   ⟨.commentary, .character ⟨"刘备", "剧情表现", "江东一方称皇叔入住能使东吴人丁兴旺。"⟩⟩,
-   [],
-   [theory_Characters_residenceGrowth]⟩
-
 def obs_244_346 : Observation :=
   ⟨"obs-244-346", ⟨"244", 346, 357, "00:12:02,000", "https://www.bilibili.com/video/BV1siZ9B6EbM/?t=722"⟩, .commentary,
    "吴军谈主公在与不在大不相同，折棒将孙权到场与陆逊积累败绩联系起来。",
@@ -4370,8 +4357,8 @@ def obs_264_54 : Observation :=
    [],
    [theory_Abilities_musicShield]⟩
 
-def obs_093_98 : Observation :=
-  ⟨"obs-093-98", ⟨"093", 98, 109, "00:03:17,200", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=197"⟩, .commentary,
+def obs_093_100 : Observation :=
+  ⟨"obs-093-100", ⟨"093", 100, 109, "00:03:20,600", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=200"⟩, .commentary,
    "许褚先关心荀彧，折棒对比后期态度的变化。",
    ⟨.commentary, .other ⟨"许褚", "场景回顾", "许褚先关心荀彧，折棒对比后期态度的变化。"⟩⟩,
    [],
@@ -4714,7 +4701,6 @@ def all : List Observation := [
   obs_091_377,
   obs_220_102,
   obs_151_11,
-  obs_164_409,
   obs_244_346,
   obs_287_239,
   obs_275_58,
@@ -4752,7 +4738,7 @@ def all : List Observation := [
   obs_096_477,
   obs_279_190,
   obs_264_54,
-  obs_093_98,
+  obs_093_100,
   obs_187_10,
   obs_127_42]
 
