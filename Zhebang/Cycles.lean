@@ -54,6 +54,9 @@ structure Script (p : Plot) (a : Discoveries.Round) : Prop where
   mount : p.fall → p.horseCurse
   grief : p.fall → a.sad
 
+theorem beforeAbdication {p a} (h : Script p a) : p.abdication ≤ p.lastHan :=
+  h.protectedUntil
+
 theorem unavoidable {p a b} (h : Script p a) (e : Discoveries.Elo a b) :
     p.fall ∧ p.horseCurse ∧ b.win = true := by
   have f := h.fixedPoint ((Classical.em p.original).imp_right h.fallback)

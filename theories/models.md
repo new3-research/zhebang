@@ -1,53 +1,10 @@
 # 原理论与 Lean 模型对照
 
-189 条原理论 · 669 条蓝字摘录
+242 条原理论 · 813 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
 证明只在对应条件下成立。不同期的猜想可以分别检验，不能默认它们同时成立。
-
-## 时空与地理
-
-| 原理论 | 定义 | 代表定理 | 形式化范围 |
-|---|---|---|---|
-| [小沛环徐州运动](README.md#小沛环徐州运动) | [`World.Laws`](../Zhebang/World.lean#L25) | [`Atlas.visits`](../Zhebang/Atlas.lean#L10) | 四分之一圈采样，任意起点四步内遍历四方。 |
-| [时间流速不同](README.md#时间流速不同) | [`Atlas.Periods`](../Zhebang/Atlas.lean#L23) | [`Atlas.changing`](../Zhebang/Atlas.lean#L28) | 徐州、常速、孙策分速，另给后期江东慢速，不把不同时期强并。 |
-| [隔江两岸的时间流速](README.md#隔江两岸的时间流速) | [`Atlas.Shores`](../Zhebang/Atlas.lean#L34) | [`Atlas.driftApart`](../Zhebang/Atlas.lean#L37) | 春冬并存和速率不同分别给定，比较同一时段增量。 |
-| [新三国道与传送门](README.md#新三国道与传送门) | [`Atlas.Roads`](../Zhebang/Atlas.lean#L45) | [`Atlas.directed`](../Zhebang/Atlas.lean#L49) | 国道通往列出的各站，构造徐州至兖州可通而反向不通的实例。 |
-| [西凉的传送门技术](README.md#西凉的传送门技术) | [`Atlas.Leads`](../Zhebang/Atlas.lean#L56) | [`Atlas.sharedLead`](../Zhebang/Atlas.lean#L59) | 技术领先按可达范围解释，授权孙权后不必独占。 |
-| [荆州核心传送门](README.md#荆州核心传送门) | [`Network.Charter`](../Zhebang/Network.lean#L19) | [`Atlas.jingChoices`](../Zhebang/Atlas.lean#L64) | 持荆州门权限至少可达两个不同出口。 |
-| [街亭传送枢纽](README.md#街亭传送枢纽) | [`Network.Reach`](../Zhebang/Network.lean#L16) | [`Network.twoCities`](../Zhebang/Network.lean#L29) | 以长安和洛阳两条路线表示街亭枢纽。 |
-| [传送门与板块漂移](README.md#传送门与板块漂移) | [`SpaceTime.Drift`](../Zhebang/SpaceTime.lean#L71) | [`SpaceTime.fixedExcludesBusy`](../Zhebang/SpaceTime.lean#L74) | 频繁开门触发相对位移，不猜频率阈值。 |
-| [祁山、五丈原、陈仓贴在一起](README.md#祁山五丈原陈仓贴在一起) | [`Readings.Cluster`](../Zhebang/Readings.lean#L66) | [`Readings.clusterWithoutShortcut`](../Zhebang/Readings.lean#L77) | 分开连片与两两直通，反例中转点只用于构造。 |
-| [渭水特殊领域](README.md#渭水特殊领域) | [`SpaceTime.Wei`](../Zhebang/SpaceTime.lean#L62) | [`SpaceTime.weiCycle`](../Zhebang/SpaceTime.lean#L64) | 特殊领域按渭水形态交替的猜想解释。 |
-| [长乐宫连锁酒店](README.md#长乐宫连锁酒店) | [`Atlas.InCapital`](../Zhebang/Atlas.lean#L70) | [`Atlas.otherBranch`](../Zhebang/Atlas.lean#L71) | 许都有分店，同一事件在别处也能拍。 |
-| [香炉定律](README.md#香炉定律) | [`Atlas.candidate`](../Zhebang/Atlas.lean#L79) | [`Atlas.confirm`](../Zhebang/Atlas.lean#L80) | 香炉初判，台阶和烛台共同确认布景。 |
-| [随身携带的制式大营](README.md#随身携带的制式大营) | [`Atlas.pitch`](../Zhebang/Atlas.lean#L86) | [`Atlas.sameCamp`](../Zhebang/Atlas.lean#L89) | 携带制式大营，需下营且抛出后才自动展开。 |
-| [异次元空间船](README.md#异次元空间船) | [`Atlas.liuVoyage`](../Zhebang/Atlas.lean#L101) | [`Atlas.boatVariants`](../Zhebang/Atlas.lean#L104) | 刘备乘船去江东，区分是否进入异次元空间。 |
-| [异次元空间与不可选中](README.md#异次元空间与不可选中) | [`Scenes.selectable`](../Zhebang/Scenes.lean#L72) | [`Atlas.pocketShield`](../Zhebang/Atlas.lean#L109) | 躲入异次元空间后无论醉否均不可选。 |
-
-## 曹氏兵法与胜负
-
-| 原理论 | 定义 | 代表定理 | 形式化范围 |
-|---|---|---|---|
-| [曹氏十六字兵法（ELO机制）](README.md#曹氏十六字兵法elo机制) | [`Doctrine.Sixteen`](../Zhebang/Doctrine.lean#L12) | [`Doctrine.matchesElo`](../Zhebang/Doctrine.lean#L16) | 四句按原顺序编码，证明与天意启用的普通胜负规则等价。 |
-| [哀兵的伤亡人数判定](README.md#哀兵的伤亡人数判定) | [`Readings.CountOnly`](../Zhebang/Readings.lean#L14) | [`Readings.sameRebound`](../Zhebang/Readings.lean#L21) | 同人数换名单不改变哀兵结算，不设人数阈值。 |
-| [曹操的垫子战术](README.md#曹操的垫子战术) | [`Doctrine.Cushion`](../Zhebang/Doctrine.lean#L27) | [`Doctrine.sizeIndependent`](../Zhebang/Doctrine.lean#L39) | 明确区分小败和大胜，胜负交替不能保证幅度。 |
-| [陆逊延迟结算哀兵](README.md#陆逊延迟结算哀兵) | [`Doctrine.release`](../Zhebang/Doctrine.lean#L47) | [`Doctrine.deferred`](../Zhebang/Doctrine.lean#L50) | 延迟任意正层数，双方叠层，采用关键场一次清空的解释。 |
-| [汉中禁魔领域](README.md#汉中禁魔领域) | [`Doctrine.homeSelectable`](../Zhebang/Doctrine.lean#L57) | [`Doctrine.cancelled`](../Zhebang/Doctrine.lean#L58) | 禁魔时解除老家保护，连续败局可绕过保底与十六字兵法。 |
-| [汉中胜负规则](README.md#汉中胜负规则) | [`Regions.Hanzhong`](../Zhebang/Regions.lean#L9) | [`Doctrine.preserved`](../Zhebang/Doctrine.lean#L68) | 胜负保持，骄哀延续到下一场，规则可合成。 |
-| [事不过三](README.md#事不过三) | [`Doctrine.dayOrAttempt`](../Zhebang/Doctrine.lean#L73) | [`Doctrine.differentLimits`](../Zhebang/Doctrine.lean#L75) | 第三天和第四次用不同计数口径，另有连败弱读法。 |
-| [中军大寨与败阵判定](README.md#中军大寨与败阵判定) | [`Settlement.Judge`](../Zhebang/Settlement.lean#L42) | [`Settlement.linked`](../Zhebang/Settlement.lean#L45) | 限此幕，中军大寨失守触发双方哀骄结算。 |
-| [日行三百里与荆州加成](README.md#日行三百里与荆州加成) | [`Pace.baseline`](../Zhebang/Pace.lean#L7) | [`Pace.rates`](../Zhebang/Pace.lean#L15) | 日行三百里，荆州加百里，与是否有益州无关。 |
-| [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) | [`Pace.caoOrdinary`](../Zhebang/Pace.lean#L21) | [`Pace.beyondJing`](../Zhebang/Pace.lean#L23) | 普通部队五百里作为个案，超过仅有荆州加成的速度。 |
-| [星夜赶路加成](README.md#星夜赶路加成) | [`Pace.baseline`](../Zhebang/Pace.lean#L7) | [`Pace.nightRange`](../Zhebang/Pace.lean#L30) | 星夜正加成，日间可受限，不能唯一确定幅度。 |
-| [星夜不能处决](README.md#星夜不能处决) | [`Narrative.Night`](../Zhebang/Narrative.lean#L69) | [`Narrative.distinction`](../Zhebang/Narrative.lean#L70) | 星夜可赶路而不可处决。 |
-| [伏兵无视距离](README.md#伏兵无视距离) | [`Doctrine.sceneChange`](../Zhebang/Doctrine.lean#L80) | [`Doctrine.fixedFrame`](../Zhebang/Doctrine.lean#L81) | 只在触发时按固定位置刷新，原距离不影响结果。 |
-| [野生中立伏兵不下山](README.md#野生中立伏兵不下山) | [`Claims.Wild`](../Zhebang/Claims.lean#L60) | [`Claims.highOnly`](../Zhebang/Claims.lean#L61) | 野生中立伏兵只能出现在山上。 |
-| [荆益连携与无尽资源](README.md#荆益连携与无尽资源) | [`Discoveries.Geography`](../Zhebang/Discoveries.lean#L14) | [`Doctrine.neitherAlone`](../Zhebang/Doctrine.lean#L86) | 采纳折棒修订，两州齐备是必要条件。 |
-| [诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术) | [`Conversion.CanMake`](../Zhebang/Conversion.lean#L51) | [`Conversion.unlimited`](../Zhebang/Conversion.lean#L54) | 任意规模对应钱粮代价，库存无上界时可满足任意规模。 |
-| [陆逊的火无敌光环](README.md#陆逊的火无敌光环) | [`Regions.Fire`](../Zhebang/Regions.lean#L62) | [`Regions.suppression`](../Zhebang/Regions.lean#L65) | 获得光环且未被压制时火伤归零。 |
-| [长安洛阳联动](README.md#长安洛阳联动) | [`Claims.Twin`](../Zhebang/Claims.lean#L56) | [`Claims.singleCity`](../Zhebang/Claims.lean#L57) | 把反问作为必要条件，单城不足以掉血。 |
 
 ## 人物与化身
 
@@ -73,7 +30,29 @@
 | [孙权锁定技祸首](README.md#孙权锁定技祸首) | [`Narrative.Huoshou`](../Zhebang/Narrative.lean#L6) | [`Ensemble.rotation`](../Zhebang/Ensemble.lean#L140) | 孙权当班必背锅，不推断其下班时一定免责。 |
 | [江东大都督的代价](README.md#江东大都督的代价) | [`Fate.Laws`](../Zhebang/Fate.lean#L28) | [`Ensemble.price`](../Zhebang/Ensemble.lean#L148) | 每位大都督任内持续被侵蚀，寿命低于基准。 |
 | [陈宫与蛐蛐心灵相通](README.md#陈宫与蛐蛐心灵相通) | [`Ensemble.Cricket`](../Zhebang/Ensemble.lean#L152) | [`Ensemble.relay`](../Zhebang/Ensemble.lean#L153) | 蛐蛐探到的消息传给陈宫，不假定全知。 |
-| [半人马华雄](README.md#半人马华雄) | [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L60) | [`Ensemble.centaurModel`](../Zhebang/Ensemble.lean#L171) | 华雄归入半人马，与马分属不同类别。 |
+| [半人马华雄](README.md#半人马华雄) | [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L62) | [`Ensemble.centaurModel`](../Zhebang/Ensemble.lean#L171) | 华雄归入半人马，与马分属不同类别。 |
+| [梦中杀人专属触发者](README.md#梦中杀人专属触发者) | [`Narrative.Exclusive`](../Zhebang/Narrative.lean#L50) | [`Narrative.sameExtra`](../Zhebang/Narrative.lean#L51) | 专属只在所比较的事件中成立。 |
+| [薛定谔的吕布与周瑜](README.md#薛定谔的吕布与周瑜) | [`Characters.Variable`](../Zhebang/Characters.lean#L47) | [`Characters.noConstant`](../Zhebang/Characters.lean#L48) | 吕布的评价和周瑜的智谋各有起伏，只抽象评价不恒定。 |
+| [主角团换皮权](README.md#主角团换皮权) | [`Characters.Skin`](../Zhebang/Characters.lean#L21) | [`Characters.supporting`](../Zhebang/Characters.lean#L22) | 主角身份是换装的必要条件。 |
+| [周仓双开与青龙刀变身器](README.md#周仓双开与青龙刀变身器) | [`Characters.Transform`](../Zhebang/Characters.lean#L26) | [`Characters.blocked`](../Zhebang/Characters.lean#L28) | 折棒把刀比作变身器，双开与能否变身分开。 |
+| [谋关羽锁定技义绝](README.md#谋关羽锁定技义绝) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.yijueSafe`](../Zhebang/Characters.lean#L69) | 仅在此处义绝触发时记录黄忠无恙。 |
+| [皇叔入住人丁兴旺](README.md#皇叔入住人丁兴旺) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.residenceGrowth`](../Zhebang/Characters.lean#L72) | 保留折棒对新被动的疑问，不据此计算人口增长。 |
+| [孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.addsLayer`](../Zhebang/Characters.lean#L78) | 把折棒所说的败仗计作一层，需被动生效且如实登记。 |
+| [司马懿金身无敌](README.md#司马懿金身无敌) | [`Characters.Full`](../Zhebang/Characters.lean#L86) | [`Characters.partialShield`](../Zhebang/Characters.lean#L87) | 水火免疫本身不能推出全免疫。 |
+| [战后强行交换身份牌](README.md#战后强行交换身份牌) | [`Conversion.exchangeRoles`](../Zhebang/Conversion.lean#L38) | [`Conversion.swapPair`](../Zhebang/Conversion.lean#L39) | 借灵雎焚心比喻双方身份互换，与荀彧自身跳身份分开。 |
+| [曹植醉酒护体](README.md#曹植醉酒护体) | [`Scenes.Rules`](../Zhebang/Scenes.lean#L33) | [`Scenes.soberScene`](../Zhebang/Scenes.lean#L38) | 以醉酒时无法处置解释为何七步诗需要清醒。 |
+| [孙权墓前制衡](README.md#孙权墓前制衡) | [`Echoes.Visit`](../Zhebang/Echoes.lean#L75) | [`Echoes.twoVisits`](../Zhebang/Echoes.lean#L76) | 两次墓前出场不足以推出无限循环。 |
+| [西凉军卸载汉化补丁](README.md#西凉军卸载汉化补丁) | [`Traits.Patch`](../Zhebang/Traits.lean#L74) | [`Traits.stillInstalled`](../Zhebang/Traits.lean#L75) | 按折棒的游戏比喻记录入军后的同化。 |
+| [靠血条颜色辨敌我](README.md#靠血条颜色辨敌我) | [`Traits.Colors`](../Zhebang/Traits.lean#L78) | [`Traits.distinct`](../Zhebang/Traits.lean#L79) | 不同颜色代表不同阵营只是游戏化猜想。 |
+| [黄忠魏延瞬移至东吴](README.md#黄忠魏延瞬移至东吴) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.pair`](../Zhebang/Abilities.lean#L46) | 记录二人共同出现的瞬移说法。 |
+| [姜维的共情能力](README.md#姜维的共情能力) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.multiple`](../Zhebang/Abilities.lean#L52) | 只登记折棒归给姜维的能力。 |
+| [赵云倒地金身](README.md#赵云倒地金身) | [`Abilities.attributed`](../Zhebang/Abilities.lean#L36) | [`Abilities.temporaryGold`](../Zhebang/Abilities.lean#L43) | 折棒以金身解释这一幕，和瞬移猜想分开。 |
+| [静姝青春永驻](README.md#静姝青春永驻) | [`Traits.Normal`](../Zhebang/Traits.lean#L31) | [`Traits.abnormal`](../Zhebang/Traits.lean#L32) | 三十年是口头约数，外貌没变不等于没有经过这些年。 |
+| [十八路反贼](README.md#十八路反贼) | [`Assembly.League`](../Zhebang/Assembly.lean#L38) | [`Assembly.notMember`](../Zhebang/Assembly.lean#L41) | 只约束该会盟时段，不把全员反贼推广到所有时期。 |
+| [徐庶的天气预报能力](README.md#徐庶的天气预报能力) | [`Abilities.attributed`](../Zhebang/Abilities.lean#L36) | [`Abilities.forecast`](../Zhebang/Abilities.lean#L59) | 只核对折棒给徐庶的评价，未检验真实预测精度。 |
+| [小乔镇魂曲压制周瑜水火无敌](README.md#小乔镇魂曲压制周瑜水火无敌) | [`Abilities.attributed`](../Zhebang/Abilities.lean#L36) | [`Abilities.musicShield`](../Zhebang/Abilities.lean#L61) | 保留能力归因的猜想性质，不断定诸葛亮师从小乔。 |
+| [许褚飞雷神救曹操](README.md#许褚飞雷神救曹操) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.rescue`](../Zhebang/Abilities.lean#L62) | 记录折棒的闪现比喻，不假定走国道。 |
+| [马谡顺风耳](README.md#马谡顺风耳) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.sharedHearing`](../Zhebang/Abilities.lean#L50) | 听力归因仅限角色，不推及观众。 |
 
 ## 信息与世界机制
 
@@ -86,13 +65,20 @@
 | [大庭广众密谋](README.md#大庭广众密谋) | [`Fate.Channels`](../Zhebang/Fate.lean#L80) | [`Fate.remoteOnly`](../Zhebang/Fate.lean#L83) | 公开密谋现场听不见，不排除经公告得知。 |
 | [玉玺诏令与世界公告](README.md#玉玺诏令与世界公告) | [`Ensemble.Edict`](../Zhebang/Ensemble.lean#L203) | [`Ensemble.publicDecree`](../Zhebang/Ensemble.lean#L204) | 玉玺诏令触发公告，无需现场听见。 |
 | [群众附和机制](README.md#群众附和机制) | [`Discoveries.Chorus`](../Zhebang/Discoveries.lean#L136) | [`Discoveries.noFixedReply`](../Zhebang/Discoveries.lean#L138) | 群众附和当前意见，面对相反意见无法保持同一答复。 |
-| [对话无缝衔接](README.md#对话无缝衔接) | [`Narrative.Seamless`](../Zhebang/Narrative.lean#L33) | [`Narrative.skippedDays`](../Zhebang/Narrative.lean#L34) | 相邻对白不隔帧，剧情时间仍可跳跃。 |
+| [对话无缝衔接](README.md#对话无缝衔接) | [`Narrative.Seamless`](../Zhebang/Narrative.lean#L35) | [`Narrative.skippedDays`](../Zhebang/Narrative.lean#L36) | 相邻对白不隔帧，剧情时间仍可跳跃。 |
 | [千里眼与顺风耳](README.md#千里眼与顺风耳) | [`Ensemble.perceptive`](../Zhebang/Ensemble.lean#L124) | [`Ensemble.jiangWei`](../Zhebang/Ensemble.lean#L129) | 姜维至少百里眼，若不满千里则按二选一假设有顺风耳。 |
-| [一提酒就忘事](README.md#一提酒就忘事) | [`Narrative.Attention`](../Zhebang/Narrative.lean#L25) | [`Ensemble.forgotten`](../Zhebang/Ensemble.lean#L157) | 提酒清空待办，不同原始列表变成同一结果。 |
+| [一提酒就忘事](README.md#一提酒就忘事) | [`Narrative.Attention`](../Zhebang/Narrative.lean#L27) | [`Ensemble.forgotten`](../Zhebang/Ensemble.lean#L157) | 提酒清空待办，不同原始列表变成同一结果。 |
 | [军杖与自愈](README.md#军杖与自愈) | [`Traits.Recovery`](../Zhebang/Traits.lean#L47) | [`Traits.unchangedAbsence`](../Zhebang/Traits.lean#L50) | 挨军杖者能恢复，不从中推出复活。 |
 | [女婿与奴隶契约](README.md#女婿与奴隶契约) | [`Fate.Possibilities`](../Zhebang/Fate.lean#L65) | [`Fate.contractOptional`](../Zhebang/Fate.lean#L95) | 成为女婿后有缔约与不缔约的分支。 |
 | [马的光合作用](README.md#马的光合作用) | [`Ensemble.Pasture`](../Zhebang/Ensemble.lean#L162) | [`Ensemble.horseRule`](../Zhebang/Ensemble.lean#L167) | 光照维生的马无需粮食且有自繁殖能力，不外推给半人马。 |
 | [虚空诸侯](README.md#虚空诸侯) | [`Assembly.Meeting`](../Zhebang/Assembly.lean#L14) | [`Assembly.exactlyTwo`](../Zhebang/Assembly.lean#L22) | 排除曹刘两名来宾后，恰缺两路当且仅当席位无重复。 |
+| [诚实大厅](README.md#诚实大厅) | [`Narrative.Honest`](../Zhebang/Narrative.lean#L23) | [`Narrative.incompatible`](../Zhebang/Narrative.lean#L24) | 双方直言实情是这个场景的读法，与无条件附和对方可能冲突。 |
+| [生死不明那就是死了](README.md#生死不明那就是死了) | [`Settlement.presumedAlive`](../Zhebang/Settlement.lean#L53) | [`Settlement.reversible`](../Zhebang/Settlement.lean#L54) | 缺少生还消息时暂按死亡处理，人物再出现时允许更新。 |
+| [功劳自动结算给大将军曹真](README.md#功劳自动结算给大将军曹真) | [`Fate.Transfer`](../Zhebang/Fate.lean#L91) | [`Fate.attribution`](../Zhebang/Fate.lean#L92) | 按本场所说的军职归功，不把罪责并入同一规则。 |
+| [曹叡带军走传送门](README.md#曹叡带军走传送门) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.differentEvidence`](../Zhebang/Abilities.lean#L40) | 具体到曹叡增援，不从所有瞬移倒推传送门。 |
+| [天子贬值论](README.md#天子贬值论) | [`Claims.Depreciates`](../Zhebang/Claims.lean#L6) | [`Claims.dilution`](../Zhebang/Claims.lean#L9) | 原说法归郭嘉，折棒外推称帝人数与价值的关系，不给实际价格。 |
+| [关羽之歌零帧起手](README.md#关羽之歌零帧起手) | [`Scenes.instantCue`](../Zhebang/Scenes.lean#L77) | [`Scenes.songAtCut`](../Zhebang/Scenes.lean#L78) | 零帧仅表示镜头间无空档，不约束剧内经过的天数。 |
+| [仇恨锁定击杀者还是收留者](README.md#仇恨锁定击杀者还是收留者) | [`Settlement.UniqueBlame`](../Zhebang/Settlement.lean#L59) | [`Settlement.conflict`](../Zhebang/Settlement.lean#L60) | 与范疆张达投吴对照，两种归责若同时成立且对象不同就无法唯一锁定。 |
 
 ## 天意与灵魂锁链
 
@@ -112,21 +98,39 @@
 | [王允是天意傀儡](README.md#王允是天意傀儡) | [`Return.wangYun`](../Zhebang/Return.lean#L77) | [`Return.psychic`](../Zhebang/Return.lean#L78) | 王允可同时具备心灵感应与瞬移，不必具备玉玺的全部能力。 |
 | [桃园结义与灵魂锁链](README.md#桃园结义与灵魂锁链) | [`Return.Peach`](../Zhebang/Return.lean#L84) | [`Return.missingLine`](../Zhebang/Return.lean#L86) | 关张各自说出两句为必要条件，任一人缺一句则不能缔结。 |
 | [灵魂锁链与复仇](README.md#灵魂锁链与复仇) | [`Return.reckoning`](../Zhebang/Return.lean#L94) | [`Return.fork`](../Zhebang/Return.lean#L98) | 达侵蚀阈值后成功复仇仍有豁免与结算两个分支。 |
-
-## 轮回与周目
-
-| 原理论 | 定义 | 代表定理 | 形式化范围 |
-|---|---|---|---|
-| [衔尾蛇与周目重启](README.md#衔尾蛇与周目重启) | [`Return.cycleStart`](../Zhebang/Return.lean#L110) | [`Return.endless`](../Zhebang/Return.lean#L114) | 统一后回到董卓开局，对任意周目证明三阶段循环可继续。 |
-| [轮回记忆碎片](README.md#轮回记忆碎片) | [`Return.Minority`](../Zhebang/Return.lean#L126) | [`Return.memoryExample`](../Zhebang/Return.lean#L129) | 用少于空白者解释少数，构造空白、碎片和能沟通天意的保留者共存实例。 |
-| [刘备摆烂与曹操疯狂](README.md#刘备摆烂与曹操疯狂) | [`Return.response`](../Zhebang/Return.lean#L137) | [`Return.sameKnowledge`](../Zhebang/Return.lean#L141) | 同样保留较多记忆且知道结局不可违，刘备和曹操反应不同。 |
-| [死亡与轮回间歇](README.md#死亡与轮回间歇) | [`Return.Intermission`](../Zhebang/Return.lean#L151) | [`Return.breakExists`](../Zhebang/Return.lean#L152) | 下线到下一周目间才可休息，不要求下线后必定休息。 |
-| [不同周目的会盟修正](README.md#不同周目的会盟修正) | [`Return.assembly`](../Zhebang/Return.lean#L157) | [`Return.corrected`](../Zhebang/Return.lean#L158) | 天意修正为十八路，仍允许袁绍召集且曹操不列席。 |
+| [天意小纸条](README.md#天意小纸条) | [`Narrative.Decoder`](../Zhebang/Narrative.lean#L13) | [`Narrative.noDecoder`](../Zhebang/Narrative.lean#L16) | 折棒猜天意只给答案。模型借会盟同一结果对应不同召集人的例子说明逆推的局限。 |
+| [天意之雨必毁装备](README.md#天意之雨必毁装备) | [`Cycles.Rain`](../Zhebang/Cycles.lean#L88) | [`Cycles.exceptionRequiresRevision`](../Zhebang/Cycles.lean#L89) | 强版本对所有人有效，若接纳董卓免疫的猜想就须放宽。 |
+| [玉玺伪人赵范](README.md#玉玺伪人赵范) | [`Relics.Zhao`](../Zhebang/Relics.lean#L15) | [`Relics.constrained`](../Zhebang/Relics.lean#L22) | 以印绶维系存在，借用天意之力同时受限。 |
+| [神器谱公示与专属声效](README.md#神器谱公示与专属声效) | [`Relics.Registry`](../Zhebang/Relics.lean#L40) | [`Relics.publicKnowledge`](../Zhebang/Relics.lean#L44) | 公示来自重制第二期，声效来自第三期，声效唯一性是模型假设。 |
+| [鲁肃短暂回光返照](README.md#鲁肃短暂回光返照) | [`Relics.Rally`](../Zhebang/Relics.lean#L63) | [`Relics.transient`](../Zhebang/Relics.lean#L64) | 允许短暂恢复后再次离开巅峰。 |
+| [饮酒抵抗天意侵蚀](README.md#饮酒抵抗天意侵蚀) | [`Relics.Buff`](../Zhebang/Relics.lean#L50) | [`Relics.stronger`](../Zhebang/Relics.lean#L57) | 只表达折棒对酒类道具的猜想，数值是模型单位。 |
+| [三锦囊与天意插手](README.md#三锦囊与天意插手) | [`Relics.Bags`](../Zhebang/Relics.lean#L85) | [`Relics.intervened`](../Zhebang/Relics.lean#L86) | 按折棒猜想，不干预就无法返回。 |
+| [诸葛亮临时言灵术](README.md#诸葛亮临时言灵术) | [`Signals.Temporary`](../Zhebang/Signals.lean#L49) | [`Signals.independent`](../Zhebang/Signals.lean#L51) | 天意临时授权，与陈宫的能力分开。 |
+| [天意侵蚀现实](README.md#天意侵蚀现实) | [`Signals.Spill`](../Zhebang/Signals.lean#L56) | [`Signals.notEvidence`](../Zhebang/Signals.lean#L57) | 描述传播现象，转述不能证明史实。 |
+| [接触玉玺后产生称帝欲望](README.md#接触玉玺后产生称帝欲望) | [`Providence.Influence`](../Zhebang/Providence.lean#L31) | [`Providence.noAmbition`](../Zhebang/Providence.lean#L34) | 只在模型中易受影响的接触者身上触发。 |
+| [刘协禅位前受天意保护](README.md#刘协禅位前受天意保护) | [`Cycles.Script`](../Zhebang/Cycles.lean#L50) | [`Cycles.beforeAbdication`](../Zhebang/Cycles.lean#L57) | 只约束退场时间不得早于禅位。 |
+| [刘禅与诸葛亮共感天意](README.md#刘禅与诸葛亮共感天意) | [`Abilities.cited`](../Zhebang/Abilities.lean#L33) | [`Abilities.lastVisit`](../Zhebang/Abilities.lean#L60) | 折棒认为双方预感此别不再相见，模型核对人物记录。 |
+| [许褚与李严疑受天意侵蚀](README.md#许褚与李严疑受天意侵蚀) | [`Abilities.attributed`](../Zhebang/Abilities.lean#L36) | [`Abilities.differentReadings`](../Zhebang/Abilities.lean#L55) | 对照司马懿的观测，两人的侵蚀仅是折棒猜测。 |
 
 ## 时空与地理
 
 | 原理论 | 定义 | 代表定理 | 形式化范围 |
 |---|---|---|---|
+| [小沛环徐州运动](README.md#小沛环徐州运动) | [`World.Laws`](../Zhebang/World.lean#L25) | [`Atlas.visits`](../Zhebang/Atlas.lean#L10) | 四分之一圈采样，任意起点四步内遍历四方。 |
+| [时间流速不同](README.md#时间流速不同) | [`Atlas.Periods`](../Zhebang/Atlas.lean#L23) | [`Atlas.changing`](../Zhebang/Atlas.lean#L28) | 徐州、常速、孙策分速，另给后期江东慢速，不把不同时期强并。 |
+| [隔江两岸的时间流速](README.md#隔江两岸的时间流速) | [`Atlas.Shores`](../Zhebang/Atlas.lean#L34) | [`Atlas.driftApart`](../Zhebang/Atlas.lean#L37) | 春冬并存和速率不同分别给定，比较同一时段增量。 |
+| [新三国道与传送门](README.md#新三国道与传送门) | [`Atlas.Roads`](../Zhebang/Atlas.lean#L45) | [`Atlas.directed`](../Zhebang/Atlas.lean#L49) | 国道通往列出的各站，构造徐州至兖州可通而反向不通的实例。 |
+| [西凉的传送门技术](README.md#西凉的传送门技术) | [`Atlas.Leads`](../Zhebang/Atlas.lean#L56) | [`Atlas.sharedLead`](../Zhebang/Atlas.lean#L59) | 技术领先按可达范围解释，授权孙权后不必独占。 |
+| [荆州核心传送门](README.md#荆州核心传送门) | [`Network.Charter`](../Zhebang/Network.lean#L19) | [`Atlas.jingChoices`](../Zhebang/Atlas.lean#L64) | 持荆州门权限至少可达两个不同出口。 |
+| [街亭传送枢纽](README.md#街亭传送枢纽) | [`Network.Reach`](../Zhebang/Network.lean#L16) | [`Network.twoCities`](../Zhebang/Network.lean#L29) | 以长安和洛阳两条路线表示街亭枢纽。 |
+| [传送门与板块漂移](README.md#传送门与板块漂移) | [`SpaceTime.Drift`](../Zhebang/SpaceTime.lean#L71) | [`SpaceTime.fixedExcludesBusy`](../Zhebang/SpaceTime.lean#L74) | 频繁开门触发相对位移，不猜频率阈值。 |
+| [祁山、五丈原、陈仓贴在一起](README.md#祁山五丈原陈仓贴在一起) | [`Readings.Cluster`](../Zhebang/Readings.lean#L66) | [`Readings.clusterWithoutShortcut`](../Zhebang/Readings.lean#L77) | 分开连片与两两直通，反例中转点只用于构造。 |
+| [渭水特殊领域](README.md#渭水特殊领域) | [`SpaceTime.Wei`](../Zhebang/SpaceTime.lean#L62) | [`SpaceTime.weiCycle`](../Zhebang/SpaceTime.lean#L64) | 特殊领域按渭水形态交替的猜想解释。 |
+| [长乐宫连锁酒店](README.md#长乐宫连锁酒店) | [`Atlas.InCapital`](../Zhebang/Atlas.lean#L70) | [`Atlas.otherBranch`](../Zhebang/Atlas.lean#L71) | 许都有分店，同一事件在别处也能拍。 |
+| [香炉定律](README.md#香炉定律) | [`Atlas.candidate`](../Zhebang/Atlas.lean#L79) | [`Atlas.confirm`](../Zhebang/Atlas.lean#L80) | 香炉初判，台阶和烛台共同确认布景。 |
+| [随身携带的制式大营](README.md#随身携带的制式大营) | [`Atlas.pitch`](../Zhebang/Atlas.lean#L86) | [`Atlas.sameCamp`](../Zhebang/Atlas.lean#L89) | 携带制式大营，需下营且抛出后才自动展开。 |
+| [异次元空间船](README.md#异次元空间船) | [`Atlas.liuVoyage`](../Zhebang/Atlas.lean#L101) | [`Atlas.boatVariants`](../Zhebang/Atlas.lean#L104) | 刘备乘船去江东，区分是否进入异次元空间。 |
+| [异次元空间与不可选中](README.md#异次元空间与不可选中) | [`Scenes.selectable`](../Zhebang/Scenes.lean#L72) | [`Atlas.pocketShield`](../Zhebang/Atlas.lean#L109) | 躲入异次元空间后无论醉否均不可选。 |
 | [东海龙王袁术](README.md#东海龙王袁术) | [`DragonKing.Laws`](../Zhebang/DragonKing.lean#L14) | [`DragonKing.reading`](../Zhebang/DragonKing.lean#L19) | 采用折棒对徐州东面的海域解释，袁术是东海龙王，驻东海龙宫，可派虾兵蟹将接管徐州。未断言实际出兵。 |
 | [徐州城加六郡](README.md#徐州城加六郡) | [`Geography.xuIndex`](../Zhebang/Geography.lean#L8) | [`Geography.separate`](../Zhebang/Geography.lean#L12) | 徐州城与六郡分开列项，不据此判断现实辖区是否重叠。 |
 | [州郡县城关混用](README.md#州郡县城关混用) | [`Geography.mixed`](../Zhebang/Geography.lean#L19) | [`Geography.xuzhouMixed`](../Zhebang/Geography.lean#L22) | 同一地名可有多种称法。检验徐州兼称城和关，不要求地名固定对应一种区划。 |
@@ -229,3 +233,47 @@
 | [周瑜攻南郡月余已满三十天](README.md#周瑜攻南郡月余已满三十天) | [`ClockCases.nanjun`](../Zhebang/ClockCases.lean#L15) | [`ClockCases.noRemainder`](../Zhebang/ClockCases.lean#L16) | 折棒仅在周瑜承诺的期限内把月余判作至少三十天。 |
 | [鲁肃说赤壁过去半年还差一两个月](README.md#鲁肃说赤壁过去半年还差一两个月) | [`ClockCases.chibi`](../Zhebang/ClockCases.lean#L19) | [`ClockCases.fourOrFive`](../Zhebang/ClockCases.lean#L21) | 半年是鲁肃的说法，差一两月是折棒估计，流速差仅是可能解释。 |
 | [曹操陈宫同行也有时差吗](README.md#曹操陈宫同行也有时差吗) | [`ClockCases.escape`](../Zhebang/ClockCases.lean#L27) | [`ClockCases.distinctCounts`](../Zhebang/ClockCases.lean#L28) | 两天两夜没吃饭与昨天相救的计数不同。折棒也提到可能早一天没吃，不能确定二人时钟不同。 |
+
+## 曹氏兵法与胜负
+
+| 原理论 | 定义 | 代表定理 | 形式化范围 |
+|---|---|---|---|
+| [曹氏十六字兵法（ELO机制）](README.md#曹氏十六字兵法elo机制) | [`Doctrine.Sixteen`](../Zhebang/Doctrine.lean#L12) | [`Doctrine.matchesElo`](../Zhebang/Doctrine.lean#L16) | 四句按原顺序编码，证明与天意启用的普通胜负规则等价。 |
+| [哀兵的伤亡人数判定](README.md#哀兵的伤亡人数判定) | [`Readings.CountOnly`](../Zhebang/Readings.lean#L14) | [`Readings.sameRebound`](../Zhebang/Readings.lean#L21) | 同人数换名单不改变哀兵结算，不设人数阈值。 |
+| [曹操的垫子战术](README.md#曹操的垫子战术) | [`Doctrine.Cushion`](../Zhebang/Doctrine.lean#L27) | [`Doctrine.sizeIndependent`](../Zhebang/Doctrine.lean#L39) | 明确区分小败和大胜，胜负交替不能保证幅度。 |
+| [陆逊延迟结算哀兵](README.md#陆逊延迟结算哀兵) | [`Doctrine.release`](../Zhebang/Doctrine.lean#L47) | [`Doctrine.deferred`](../Zhebang/Doctrine.lean#L50) | 延迟任意正层数，双方叠层，采用关键场一次清空的解释。 |
+| [汉中禁魔领域](README.md#汉中禁魔领域) | [`Doctrine.homeSelectable`](../Zhebang/Doctrine.lean#L57) | [`Doctrine.cancelled`](../Zhebang/Doctrine.lean#L58) | 禁魔时解除老家保护，连续败局可绕过保底与十六字兵法。 |
+| [汉中胜负规则](README.md#汉中胜负规则) | [`Regions.Hanzhong`](../Zhebang/Regions.lean#L9) | [`Doctrine.preserved`](../Zhebang/Doctrine.lean#L68) | 胜负保持，骄哀延续到下一场，规则可合成。 |
+| [事不过三](README.md#事不过三) | [`Doctrine.dayOrAttempt`](../Zhebang/Doctrine.lean#L73) | [`Doctrine.differentLimits`](../Zhebang/Doctrine.lean#L75) | 第三天和第四次用不同计数口径，另有连败弱读法。 |
+| [中军大寨与败阵判定](README.md#中军大寨与败阵判定) | [`Settlement.Judge`](../Zhebang/Settlement.lean#L42) | [`Settlement.linked`](../Zhebang/Settlement.lean#L45) | 限此幕，中军大寨失守触发双方哀骄结算。 |
+| [日行三百里与荆州加成](README.md#日行三百里与荆州加成) | [`Pace.baseline`](../Zhebang/Pace.lean#L7) | [`Pace.rates`](../Zhebang/Pace.lean#L15) | 日行三百里，荆州加百里，与是否有益州无关。 |
+| [曹操普通部队日行五百里](README.md#曹操普通部队日行五百里) | [`Pace.caoOrdinary`](../Zhebang/Pace.lean#L21) | [`Pace.beyondJing`](../Zhebang/Pace.lean#L23) | 普通部队五百里作为个案，超过仅有荆州加成的速度。 |
+| [星夜赶路加成](README.md#星夜赶路加成) | [`Pace.baseline`](../Zhebang/Pace.lean#L7) | [`Pace.nightRange`](../Zhebang/Pace.lean#L30) | 星夜正加成，日间可受限，不能唯一确定幅度。 |
+| [星夜不能处决](README.md#星夜不能处决) | [`Narrative.Night`](../Zhebang/Narrative.lean#L71) | [`Narrative.distinction`](../Zhebang/Narrative.lean#L72) | 星夜可赶路而不可处决。 |
+| [伏兵无视距离](README.md#伏兵无视距离) | [`Doctrine.sceneChange`](../Zhebang/Doctrine.lean#L80) | [`Doctrine.fixedFrame`](../Zhebang/Doctrine.lean#L81) | 只在触发时按固定位置刷新，原距离不影响结果。 |
+| [野生中立伏兵不下山](README.md#野生中立伏兵不下山) | [`Claims.Wild`](../Zhebang/Claims.lean#L60) | [`Claims.highOnly`](../Zhebang/Claims.lean#L61) | 野生中立伏兵只能出现在山上。 |
+| [荆益连携与无尽资源](README.md#荆益连携与无尽资源) | [`Discoveries.Geography`](../Zhebang/Discoveries.lean#L14) | [`Doctrine.neitherAlone`](../Zhebang/Doctrine.lean#L86) | 采纳折棒修订，两州齐备是必要条件。 |
+| [诸葛亮的人体炼成术](README.md#诸葛亮的人体炼成术) | [`Conversion.CanMake`](../Zhebang/Conversion.lean#L52) | [`Conversion.unlimited`](../Zhebang/Conversion.lean#L55) | 任意规模对应钱粮代价，库存无上界时可满足任意规模。 |
+| [陆逊的火无敌光环](README.md#陆逊的火无敌光环) | [`Regions.Fire`](../Zhebang/Regions.lean#L62) | [`Regions.suppression`](../Zhebang/Regions.lean#L65) | 获得光环且未被压制时火伤归零。 |
+| [长安洛阳联动](README.md#长安洛阳联动) | [`Claims.Twin`](../Zhebang/Claims.lean#L56) | [`Claims.singleCity`](../Zhebang/Claims.lean#L57) | 把反问作为必要条件，单城不足以掉血。 |
+| [士兵随时转职骑兵](README.md#士兵随时转职骑兵) | [`Claims.Character`](../Zhebang/Claims.lean#L34) | [`Claims.differentJobs`](../Zhebang/Claims.lean#L38) | 用不同时间的职业变化表示转职可能性，未断定同地点的人必须一起转职。 |
+| [连败触发保底机制](README.md#连败触发保底机制) | [`Settlement.Deadline`](../Zhebang/Settlement.lean#L7) | [`Settlement.limits`](../Zhebang/Settlement.lean#L8) | 第三次和第四次是跨期出现的两种上限，不把第111期连败固定成某一个次数。 |
+| [陈仓十五日耐久倒计时](README.md#陈仓十五日耐久倒计时) | [`Claims.remaining`](../Zhebang/Claims.lean#L43) | [`Claims.chencang`](../Zhebang/Claims.lean#L46) | 十五日是假设值，用剩余日数解释倒计时。 |
+| [司马懿帅旗击退三十里](README.md#司马懿帅旗击退三十里) | [`Claims.displacement`](../Zhebang/Claims.lean#L50) | [`Claims.flagStops`](../Zhebang/Claims.lean#L51) | 连续击退是反问中的假设，进入汉中后失效也是猜想。 |
+| [兵符为质兑换一半人马](README.md#兵符为质兑换一半人马) | [`Conversion.redeemHalf`](../Zhebang/Conversion.lean#L74) | [`Conversion.halfToken`](../Zhebang/Conversion.lean#L75) | 仅处理兵力为偶数的情形。 |
+| [大魏亡灵复活术](README.md#大魏亡灵复活术) | [`Conversion.Unlimited`](../Zhebang/Conversion.lean#L64) | [`Conversion.separatePools`](../Zhebang/Conversion.lean#L65) | 可无限补兵不蕴含粮食无限。权限属于司马懿只作猜测。 |
+| [光学隐身机制](README.md#光学隐身机制) | [`Regions.visible`](../Zhebang/Regions.lean#L74) | [`Regions.hidden`](../Zhebang/Regions.lean#L75) | 没有看见军队也可能是军队被隐藏。 |
+| [坐观成败者一定获胜吗](README.md#坐观成败者一定获胜吗) | [`Claims.Spectator`](../Zhebang/Claims.lean#L20) | [`Claims.twoObservers`](../Zhebang/Claims.lean#L21) | 记录被质疑的说法。两方同时旁观时与唯一赢家假设冲突。 |
+
+## 轮回与周目
+
+| 原理论 | 定义 | 代表定理 | 形式化范围 |
+|---|---|---|---|
+| [衔尾蛇与周目重启](README.md#衔尾蛇与周目重启) | [`Return.cycleStart`](../Zhebang/Return.lean#L110) | [`Return.endless`](../Zhebang/Return.lean#L114) | 统一后回到董卓开局，对任意周目证明三阶段循环可继续。 |
+| [轮回记忆碎片](README.md#轮回记忆碎片) | [`Return.Minority`](../Zhebang/Return.lean#L126) | [`Return.memoryExample`](../Zhebang/Return.lean#L129) | 用少于空白者解释少数，构造空白、碎片和能沟通天意的保留者共存实例。 |
+| [刘备摆烂与曹操疯狂](README.md#刘备摆烂与曹操疯狂) | [`Return.response`](../Zhebang/Return.lean#L137) | [`Return.sameKnowledge`](../Zhebang/Return.lean#L141) | 同样保留较多记忆且知道结局不可违，刘备和曹操反应不同。 |
+| [死亡与轮回间歇](README.md#死亡与轮回间歇) | [`Return.Intermission`](../Zhebang/Return.lean#L151) | [`Return.breakExists`](../Zhebang/Return.lean#L152) | 下线到下一周目间才可休息，不要求下线后必定休息。 |
+| [不同周目的会盟修正](README.md#不同周目的会盟修正) | [`Return.assembly`](../Zhebang/Return.lean#L157) | [`Return.corrected`](../Zhebang/Return.lean#L158) | 天意修正为十八路，仍允许袁绍召集且曹操不列席。 |
+| [周目记忆令成语提前出现](README.md#周目记忆令成语提前出现) | [`Echoes.debut`](../Zhebang/Echoes.lean#L64) | [`Echoes.saturation`](../Zhebang/Echoes.lean#L65) | 每轮提前一单位是简化，不能由此确定实际周目数。 |
+| [玉玺换祖茂复活](README.md#玉玺换祖茂复活) | [`Echoes.Revival`](../Zhebang/Echoes.lean#L68) | [`Echoes.noFreeRevival`](../Zhebang/Echoes.lean#L69) | 仅按祖茂个案登记代价。 |
+| [个人任务脱离轮回（观众猜想）](README.md#个人任务脱离轮回观众猜想) | [`Echoes.Quest`](../Zhebang/Echoes.lean#L33) | [`Echoes.distinct`](../Zhebang/Echoes.lean#L40) | 明确归属观众，折棒转述。只把完成任务当作必要条件。 |

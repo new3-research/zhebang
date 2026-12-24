@@ -10,8 +10,10 @@ theorem notOnDuty {on blamed t} (h : Huoshou on blamed) (clean : ¬ blamed t) :
 
 -- #note 211 0827 #unknown 211 0831 #infer 211 0837 #tip 263 0022
 -- 用不同召集人得到相同结果的已有分支，说明仅凭结果无法唯一恢复过程。
-theorem noDecoder : ¬ ∃ f : Nat → Cycles.Caller, ∀ r : Cycles.Run,
-    Cycles.Canon r → f r.count = r.caller := by
+def Decoder := ∃ f : Nat → Cycles.Caller, ∀ r : Cycles.Run,
+    Cycles.Canon r → f r.count = r.caller
+
+theorem noDecoder : ¬ Decoder := by
   obtain ⟨a,b,ha,hb,diff,_⟩ := Cycles.branches
   rintro ⟨f,hf⟩
   exact diff (((hf a ha).symm.trans (congrArg f (ha.trans hb.symm))).trans (hf b hb))

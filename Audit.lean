@@ -367,3 +367,10 @@ open Zhebang
 #print axioms ClockCases.noRemainder
 #print axioms ClockCases.fourOrFive
 #print axioms ClockCases.distinctCounts
+#print axioms Characters.yijueSafe
+#print axioms Characters.residenceGrowth
+#print axioms Cycles.beforeAbdication
+#print axioms Abilities.forecast
+#print axioms Abilities.lastVisit
+#print axioms Abilities.musicShield
+#print axioms Abilities.rescue

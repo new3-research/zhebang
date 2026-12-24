@@ -1,249 +1,12 @@
 # 剧情观测库
 
-310 条观测 · 关联 189/189 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+363 条观测 · 关联 242/242 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
 「台词」记录白字中的说法，人物可能误判。「画面」据折棒描述的镜头整理，未逐帧核验。「转述」依据蓝字回顾，可能跨期。观测均为整理者摘述，原文以双轨字幕和视频为准。
 
 逐行反查表包含选段的完整上下文，邻近台词不一定支持该理论。按期号和字幕行定位，用观测编号在场景页搜索。维护时修改 events.tsv，行号包含表头。运行 python3 scripts/observations.py 和 python3 scripts/originals.py 刷新索引，追加 --check 可检查一致性。更新字幕子模块时须复核行号。用 details.tsv 维护细项，最后运行 python3 scripts/observation_models.py。
-
-## 时空与地理
-
-### 小沛环徐州运动
-
-[折棒原话](../theories/README.md#小沛环徐州运动) · [`World.Laws`](../Zhebang/World.lean#L25)
-
-- [obs-043-190](scenes.md#obs-043-190)　说到去看守徐州的北大门，折棒指出此行去的是小沛。
-- [obs-043-196](scenes.md#obs-043-196)　陈宫让曹豹打开南城门。小沛在南边是折棒据进城方向提出的反问。
-- [obs-052-218](scenes.md#obs-052-218)　吕布从徐州打小沛时下令到南关集结。折棒回顾此前两次相反的方向线索。
-- [obs-044-8](scenes.md#obs-044-8)　折棒回顾刘备回徐州后与吕布商定暂住小沛，随即列出东、西、南、北。这里是回顾，不能当成四次独立方位记录。
-
-### 时间流速不同
-
-[折棒原话](../theories/README.md#时间流速不同) · [`Atlas.Periods`](../Zhebang/Atlas.lean#L23)
-
-- [obs-046-75](scenes.md#obs-046-75)　孙策对周瑜说这是十年来最高兴的一天。把十年从孙坚之死算起是折棒的读法。
-- [obs-171-153](scenes.md#obs-171-153)　鲁肃说借地之约在两年前，折棒按甘夫人去世、赴吴娶亲的顺序回顾，称刘备在东吴只待了半年。
-- [obs-059-406](scenes.md#obs-059-406)　徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。
-- [obs-034-282](scenes.md#obs-034-282)　刘备等人在商议吕布来投，外头的人说已等两个时辰。
-- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
-
-### 隔江两岸的时间流速
-
-[折棒原话](../theories/README.md#隔江两岸的时间流速) · [`Atlas.Shores`](../Zhebang/Atlas.lean#L34)
-
-- [obs-123-222](scenes.md#obs-123-222)　折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。
-- [obs-123-235](scenes.md#obs-123-235)　折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。
-
-### 新三国道与传送门
-
-[折棒原话](../theories/README.md#新三国道与传送门) · [`Atlas.Roads`](../Zhebang/Atlas.lean#L45)
-
-- [obs-127-186](scenes.md#obs-127-186)　剧中介绍华容道崎岖却近五十里，折棒认出镜头里又是那条大路，追问为何能把曹操赶往东吴。
-- [obs-191-202](scenes.md#obs-191-202)　张松在路上提到刘备，庞统等人突然出现在谈话现场。
-- [obs-108-54](scenes.md#obs-108-54)　折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
-- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
-- [obs-033-427](scenes.md#obs-033-427)　报信说曹操半日大败吕布，折棒把返回兖州的行程与半日收复兖州分开谈。
-
-### 西凉的传送门技术
-
-[折棒原话](../theories/README.md#西凉的传送门技术) · [`Atlas.Leads`](../Zhebang/Atlas.lean#L56)
-
-- [obs-181-233](scenes.md#obs-181-233)　马腾之子提出趁南下先取长安再占许昌。折棒又提起马腾从西凉赶到陈留会盟。
-- [obs-182-256](scenes.md#obs-182-256)　镜头已到曹丕出城三十里迎接马腾，折棒追问马腾如何到得这么快。
-- [obs-048-284](scenes.md#obs-048-284)　诏书要求各方出兵助讨袁术，名单里有马腾，折棒追问马腾怎样从西凉赶来。
-- [obs-131-246](scenes.md#obs-131-246)　折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。
-
-### 荆州核心传送门
-
-[折棒原话](../theories/README.md#荆州核心传送门) · [`Network.Charter`](../Zhebang/Network.lean#L19)
-
-- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
-
-### 街亭传送枢纽
-
-[折棒原话](../theories/README.md#街亭传送枢纽) · [`Network.Reach`](../Zhebang/Network.lean#L16)
-
-- [obs-262-450](scenes.md#obs-262-450)　折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。
-
-### 传送门与板块漂移
-
-[折棒原话](../theories/README.md#传送门与板块漂移) · [`SpaceTime.Drift`](../Zhebang/SpaceTime.lean#L71)
-
-- [obs-re08-489](scenes.md#obs-re08-489)　关羽出城斩华雄，折棒读出城门上的地名是当阳。
-
-### 祁山、五丈原、陈仓贴在一起
-
-[折棒原话](../theories/README.md#祁山五丈原陈仓贴在一起) · [`Readings.Cluster`](../Zhebang/Readings.lean#L66)
-
-- [obs-287-74](scenes.md#obs-287-74)　折棒把部队所在位置认作五丈原附近，随后复述司马懿沿渭水向祁山进军的命令。
-
-### 渭水特殊领域
-
-[折棒原话](../theories/README.md#渭水特殊领域) · [`SpaceTime.Wei`](../Zhebang/SpaceTime.lean#L62)
-
-- [obs-259-503](scenes.md#obs-259-503)　姜维与诸葛亮讨论渡河进攻时曹真可能趁半渡袭击。
-- [obs-259-516](scenes.md#obs-259-516)　回看诸葛亮骂王朗的场面，折棒指出两军之间看不到刚才讨论的河。
-
-### 长乐宫连锁酒店
-
-[折棒原话](../theories/README.md#长乐宫连锁酒店) · [`Atlas.InCapital`](../Zhebang/Atlas.lean#L70)
-
-- [obs-re01-473](scenes.md#obs-re01-473)　曹操说可取董卓首级，悬在长乐宫门。
-- [obs-208-99](scenes.md#obs-208-99)　说到邺城漳水与铜雀台，折棒回顾曹操上回出场和长乐宫所在的许都。
-
-### 香炉定律
-
-[折棒原话](../theories/README.md#香炉定律) · [`Atlas.candidate`](../Zhebang/Atlas.lean#L79)
-
-- [obs-054-54](scenes.md#obs-054-54)　吕布案上有香炉，折棒据此认出公孙瓒大营的陈设，还指出木地板、烛台和拍摄角度。
-
-### 随身携带的制式大营
-
-[折棒原话](../theories/README.md#随身携带的制式大营) · [`Atlas.pitch`](../Zhebang/Atlas.lean#L86)
-
-- [obs-070-36](scenes.md#obs-070-36)　折棒指出同一个营寨远景已多次用来交代不同军队驻地。
-
-### 异次元空间船
-
-[折棒原话](../theories/README.md#异次元空间船) · [`Atlas.liuVoyage`](../Zhebang/Atlas.lean#L101)
-
-- [obs-158-207](scenes.md#obs-158-207)　刘备赴吴的镜头里折棒只数到一艘三桅快船，船上却要装五百士卒和大批聘礼。
-- [obs-159-7](scenes.md#obs-159-7)　折棒回顾刘备乘船赴江东，赵云带五百甲士在庐江镇置办聘礼，呼应上一期的船舱容量问题。
-
-### 异次元空间与不可选中
-
-[折棒原话](../theories/README.md#异次元空间与不可选中) · [`Scenes.selectable`](../Zhebang/Scenes.lean#L72)
-
-- [obs-200-240](scenes.md#obs-200-240)　魏延自述一直跟在庞统身边，折棒追问万箭齐发时他如何躲过。
-- [obs-200-368](scenes.md#obs-200-368)　刘备告诉将士前部遇袭、军师被射杀，号召为军师报仇。魏延如何幸免另见本期较早的追问。
-
-## 曹氏兵法与胜负
-
-### 曹氏十六字兵法（ELO机制）
-
-[折棒原话](../theories/README.md#曹氏十六字兵法elo机制) · [`Doctrine.Sixteen`](../Zhebang/Doctrine.lean#L12)
-
-- [obs-066-82](scenes.md#obs-066-82)　曹操问曹丕是否研习兵书，提醒他兵法变化无常，不能被兵法束缚。
-- [obs-087-79](scenes.md#obs-087-79)　曹操打了胜仗却顾虑重重，折棒追问他为何反而怕输。
-- [obs-283-254](scenes.md#obs-283-254)　诸葛亮说兵法在道不在术，折棒借这段话重提十六字。
-
-### 哀兵的伤亡人数判定
-
-[折棒原话](../theories/README.md#哀兵的伤亡人数判定) · [`Readings.CountOnly`](../Zhebang/Readings.lean#L14)
-
-- [obs-071-96](scenes.md#obs-071-96)　曹操说连日攻城用的多是弱旅，精锐没动，宁可给刘备留下几千具弱旅的尸首。
-- [obs-071-135](scenes.md#obs-071-135)　折棒提到曹操在城下折损数千人，刘备看到城下尸首。按人数计算是解说给出的解释。
-
-### 曹操的垫子战术
-
-[折棒原话](../theories/README.md#曹操的垫子战术) · [`Doctrine.Cushion`](../Zhebang/Doctrine.lean#L27)
-
-- [obs-071-96](scenes.md#obs-071-96)　曹操说连日攻城用的多是弱旅，精锐没动，宁可给刘备留下几千具弱旅的尸首。
-- [obs-140-421](scenes.md#obs-140-421)　折棒把剧中曹仁救牛金的安排与冲阵救人的旧故事对照，认为剧里顺序反了，拿曹操作比。
-
-### 陆逊延迟结算哀兵
-
-[折棒原话](../theories/README.md#陆逊延迟结算哀兵) · [`Doctrine.release`](../Zhebang/Doctrine.lean#L47)
-
-- [obs-247-290](scenes.md#obs-247-290)　司马懿回顾陆逊数月屡败、继而坚守，等待刘备师老兵疲再出击。
-
-### 汉中禁魔领域
-
-[折棒原话](../theories/README.md#汉中禁魔领域) · [`Doctrine.homeSelectable`](../Zhebang/Doctrine.lean#L57)
-
-- [obs-213-157](scenes.md#obs-213-157)　曹操头风发作时赵云直冲而来，折棒指出曹军倾巢出战后中军反倒薄弱。
-- [obs-269-316](scenes.md#obs-269-316)　蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
-- [obs-214-8](scenes.md#obs-214-8)　有人说魏王把所有将军都派上了战场，随后又说曹军锐气已尽。折棒回顾曹操在汉中的败仗。
-
-### 汉中胜负规则
-
-[折棒原话](../theories/README.md#汉中胜负规则) · [`Regions.Hanzhong`](../Zhebang/Regions.lean#L9)
-
-- [obs-269-316](scenes.md#obs-269-316)　蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
-
-### 事不过三
-
-[折棒原话](../theories/README.md#事不过三) · [`Doctrine.dayOrAttempt`](../Zhebang/Doctrine.lean#L73)
-
-- [obs-134-70](scenes.md#obs-134-70)　曹操头两天都没回来，剧中据此判断第三天该回来，折棒质疑这个推法。
-- [obs-218-224](scenes.md#obs-218-224)　军士报告三次攻入寨门，都被荆州军反攻下来。
-- [obs-257-139](scenes.md#obs-257-139)　折棒说七擒孟获在剧中只出现于台词，未见七次擒获的过程。
-
-### 中军大寨与败阵判定
-
-[折棒原话](../theories/README.md#中军大寨与败阵判定) · [`Settlement.Judge`](../Zhebang/Settlement.lean#L42)
-
-- [obs-283-567](scenes.md#obs-283-567)　军报称魏延万骑已到、魏军溃败。折棒提到此前已报大寨被破，但画面里看不出来。
-
-### 日行三百里与荆州加成
-
-[折棒原话](../theories/README.md#日行三百里与荆州加成) · [`Pace.baseline`](../Zhebang/Pace.lean#L7)
-
-- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
-- [obs-131-342](scenes.md#obs-131-342)　军情中特别提到马腾所部日行三百里，未称所有部队都能达到这个速度。
-
-### 曹操普通部队日行五百里
-
-[折棒原话](../theories/README.md#曹操普通部队日行五百里) · [`Pace.caoOrdinary`](../Zhebang/Pace.lean#L21)
-
-- [obs-108-54](scenes.md#obs-108-54)　折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
-- [obs-108-46](scenes.md#obs-108-46)　刘备一行昨日走二十八里，今日十余里，估计曹军两日便能赶上。折棒由此对比早期追击速度。
-- [obs-037-27](scenes.md#obs-037-27)　登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。
-
-### 星夜赶路加成
-
-[折棒原话](../theories/README.md#星夜赶路加成) · [`Pace.baseline`](../Zhebang/Pace.lean#L7)
-
-- [obs-153-527](scenes.md#obs-153-527)　鲁肃见明月当头，要马上渡江，说明天便可进荆州城，谢绝留宿。
-- [obs-186-352](scenes.md#obs-186-352)　曹操命各部星夜渡渭河，到河北扎营迎敌。
-- [obs-131-246](scenes.md#obs-131-246)　折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。
-
-### 星夜不能处决
-
-[折棒原话](../theories/README.md#星夜不能处决) · [`Narrative.Night`](../Zhebang/Narrative.lean#L69)
-
-- [obs-068-41](scenes.md#obs-068-41)　董承下令先锁起来，天明处死。折棒随即交代下人逃走。
-
-### 伏兵无视距离
-
-[折棒原话](../theories/README.md#伏兵无视距离) · [`Doctrine.sceneChange`](../Zhebang/Doctrine.lean#L80)
-
-- [obs-272-35](scenes.md#obs-272-35)　姜维受命带弓弩手伏击张郃，镜头转到险地，折棒追问姜维怎么先到了。
-
-### 野生中立伏兵不下山
-
-[折棒原话](../theories/README.md#野生中立伏兵不下山) · [`Claims.Wild`](../Zhebang/Claims.lean#L60)
-
-- [obs-275-172](scenes.md#obs-275-172)　伏兵的喊声把人吓到落马，但折棒说喊了很久也没见人冲下山。
-- [obs-287-247](scenes.md#obs-287-247)　折棒再次指出山上伏兵只喊杀，没有下山。
-
-### 荆益连携与无尽资源
-
-[折棒原话](../theories/README.md#荆益连携与无尽资源) · [`Discoveries.Geography`](../Zhebang/Discoveries.lean#L14)
-
-- [obs-231-226](scenes.md#obs-231-226)　失去荆州后，诸葛亮说那里物产丰盛，足养五十万兵。
-- [obs-210-503](scenes.md#obs-210-503)　谈到益州粮械取用不尽，紧接着报出兵马不下百万。
-
-### 诸葛亮的人体炼成术
-
-[折棒原话](../theories/README.md#诸葛亮的人体炼成术) · [`Conversion.CanMake`](../Zhebang/Conversion.lean#L51)
-
-- [obs-210-503](scenes.md#obs-210-503)　谈到益州粮械取用不尽，紧接着报出兵马不下百万。
-- [obs-211-78](scenes.md#obs-211-78)　司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
-
-### 陆逊的火无敌光环
-
-[折棒原话](../theories/README.md#陆逊的火无敌光环) · [`Regions.Fire`](../Zhebang/Regions.lean#L62)
-
-- [obs-248-355](scenes.md#obs-248-355)　火雨中吴军将领仍带队冲向刘备中军帐，折棒注意到着火的马。
-
-### 长安洛阳联动
-
-[折棒原话](../theories/README.md#长安洛阳联动) · [`Claims.Twin`](../Zhebang/Claims.lean#L56)
-
-- [obs-260-345](scenes.md#obs-260-345)　诸葛亮给孟达指定出兵日期，折棒指出双方约在同一天分别攻打洛阳和长安。
 
 ## 人物与化身
 
@@ -403,10 +166,142 @@
 
 ### 半人马华雄
 
-[折棒原话](../theories/README.md#半人马华雄) · [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L60)
+[折棒原话](../theories/README.md#半人马华雄) · [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L62)
 
 - [obs-008-277](scenes.md#obs-008-277)　关羽的刀朝马捅过去，下一个镜头倒下的却是华雄。折棒质疑两个镜头如何接上。
 - [obs-re08-499](scenes.md#obs-re08-499)　二周目回到关羽出城斩华雄的段落，折棒沿用第一遍对华雄的称呼。
+
+### 梦中杀人专属触发者
+
+[折棒原话](../theories/README.md#梦中杀人专属触发者) · [`Narrative.Exclusive`](../Zhebang/Narrative.lean#L50)
+
+- [obs-283-529](scenes.md#obs-283-529)　司马懿尚在睡梦中，折棒认出曾两次触发曹操梦中杀人情节的演员。
+
+### 薛定谔的吕布与周瑜
+
+[折棒原话](../theories/README.md#薛定谔的吕布与周瑜) · [`Characters.Variable`](../Zhebang/Characters.lean#L47)
+
+- [obs-034-188](scenes.md#obs-034-188)　剧中人物称赞吕布是猛将，折棒比较此前对他的不同评价。
+
+### 主角团换皮权
+
+[折棒原话](../theories/README.md#主角团换皮权) · [`Characters.Skin`](../Zhebang/Characters.lean#L21)
+
+- [obs-091-377](scenes.md#obs-091-377)　折棒对比武将铠甲造型，指出多数人只有一套装扮。
+
+### 周仓双开与青龙刀变身器
+
+[折棒原话](../theories/README.md#周仓双开与青龙刀变身器) · [`Characters.Transform`](../Zhebang/Characters.lean#L26)
+
+- [obs-220-102](scenes.md#obs-220-102)　关羽紧握青龙刀，周仓一时拿不到刀。
+
+### 谋关羽锁定技义绝
+
+[折棒原话](../theories/README.md#谋关羽锁定技义绝) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-151-11](scenes.md#obs-151-11)　黄忠中了关羽拖刀计，自认落败却保住性命。
+
+### 皇叔入住人丁兴旺
+
+[折棒原话](../theories/README.md#皇叔入住人丁兴旺) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-164-409](scenes.md#obs-164-409)　江东一方称皇叔入住能使东吴人丁兴旺。
+
+### 孙权凡战必败帮陆逊叠哀兵
+
+[折棒原话](../theories/README.md#孙权凡战必败帮陆逊叠哀兵) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-244-346](scenes.md#obs-244-346)　吴军谈主公在与不在大不相同，折棒将孙权到场与陆逊积累败绩联系起来。
+
+### 司马懿金身无敌
+
+[折棒原话](../theories/README.md#司马懿金身无敌) · [`Characters.Full`](../Zhebang/Characters.lean#L86)
+
+- [obs-287-239](scenes.md#obs-287-239)　伏兵在山上喊杀却没有冲下来，折棒比较水火、刀枪和金身三种免疫说法。
+
+### 战后强行交换身份牌
+
+[折棒原话](../theories/README.md#战后强行交换身份牌) · [`Conversion.exchangeRoles`](../Zhebang/Conversion.lean#L38)
+
+- [obs-048-477](scenes.md#obs-048-477)　折棒回顾同一方战败后被改称为贼的情形。
+
+### 曹植醉酒护体
+
+[折棒原话](../theories/README.md#曹植醉酒护体) · [`Scenes.Rules`](../Zhebang/Scenes.lean#L33)
+
+- [obs-226-242](scenes.md#obs-226-242)　七步诗情节中曹植向曹丕认罪愿受罚，折棒对照醉酒状态。
+
+### 孙权墓前制衡
+
+[折棒原话](../theories/README.md#孙权墓前制衡) · [`Echoes.Visit`](../Zhebang/Echoes.lean#L75)
+
+- [obs-239-149](scenes.md#obs-239-149)　孙权在鲁肃墓前说话，随后张昭出现。
+
+### 西凉军卸载汉化补丁
+
+[折棒原话](../theories/README.md#西凉军卸载汉化补丁) · [`Traits.Patch`](../Zhebang/Traits.lean#L74)
+
+- [obs-204-29](scenes.md#obs-204-29)　诸葛亮换了两条小辫的造型，折棒联系到西凉军装扮。
+
+### 靠血条颜色辨敌我
+
+[折棒原话](../theories/README.md#靠血条颜色辨敌我) · [`Traits.Colors`](../Zhebang/Traits.lean#L78)
+
+- [obs-209-420](scenes.md#obs-209-420)　折棒发现双方盔甲样式一样，追问如何区分敌我。
+
+### 黄忠魏延瞬移至东吴
+
+[折棒原话](../theories/README.md#黄忠魏延瞬移至东吴) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-168-391](scenes.md#obs-168-391)　前面刚说调黄忠出城，镜头一转两人已在东吴埋伏。
+
+### 姜维的共情能力
+
+[折棒原话](../theories/README.md#姜维的共情能力) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-277-410](scenes.md#obs-277-410)　姜维刚投蜀便为蜀军取胜而激动。
+
+### 赵云倒地金身
+
+[折棒原话](../theories/README.md#赵云倒地金身) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L36)
+
+- [obs-148-506](scenes.md#obs-148-506)　赵云倒地后对手没有趁机将他杀死。
+
+### 静姝青春永驻
+
+[折棒原话](../theories/README.md#静姝青春永驻) · [`Traits.Normal`](../Zhebang/Traits.lean#L31)
+
+- [obs-289-179](scenes.md#obs-289-179)　折棒从司马懿初见静姝算起约二十八年，比较镜头中的外貌。
+
+### 十八路反贼
+
+[折棒原话](../theories/README.md#十八路反贼) · [`Assembly.League`](../Zhebang/Assembly.lean#L38)
+
+- [obs-011-113](scenes.md#obs-011-113)　孙坚听儿子献策后谈江东大业，折棒把诸侯称为十八路反贼。
+
+### 徐庶的天气预报能力
+
+[折棒原话](../theories/README.md#徐庶的天气预报能力) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L36)
+
+- [obs-096-477](scenes.md#obs-096-477)　徐庶结合降雨时间推算曹军到来日期。
+
+### 小乔镇魂曲压制周瑜水火无敌
+
+[折棒原话](../theories/README.md#小乔镇魂曲压制周瑜水火无敌) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L36)
+
+- [obs-264-54](scenes.md#obs-264-54)　折棒在诸葛亮弹琴时回顾小乔以琴声约束周瑜的情节。
+
+### 许褚飞雷神救曹操
+
+[折棒原话](../theories/README.md#许褚飞雷神救曹操) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-187-10](scenes.md#obs-187-10)　曹操遭到追赶，许褚出现在身前拦下追兵。
+
+### 马谡顺风耳
+
+[折棒原话](../theories/README.md#马谡顺风耳) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-127-42](scenes.md#obs-127-42)　折棒说观众只能听见蛐蛐声，马谡却能听到远处动静。
 
 ## 信息与世界机制
 
@@ -462,7 +357,7 @@
 
 ### 对话无缝衔接
 
-[折棒原话](../theories/README.md#对话无缝衔接) · [`Narrative.Seamless`](../Zhebang/Narrative.lean#L33)
+[折棒原话](../theories/README.md#对话无缝衔接) · [`Narrative.Seamless`](../Zhebang/Narrative.lean#L35)
 
 - [obs-081-82](scenes.md#obs-081-82)　谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。
 
@@ -475,7 +370,7 @@
 
 ### 一提酒就忘事
 
-[折棒原话](../theories/README.md#一提酒就忘事) · [`Narrative.Attention`](../Zhebang/Narrative.lean#L25)
+[折棒原话](../theories/README.md#一提酒就忘事) · [`Narrative.Attention`](../Zhebang/Narrative.lean#L27)
 
 - [obs-072-464](scenes.md#obs-072-464)　关羽问张辽是来争斗还是相助，张辽说来共谋一醉，关羽马上接话说正渴着。
 
@@ -506,6 +401,48 @@
 - [obs-005-23](scenes.md#obs-005-23)　折棒指出曹操还未抵达就已有十八路诸侯，随即把渤海、平阳两个地名与人数问题放在一起。
 - [obs-re08-255](scenes.md#obs-re08-255)　折棒数会场人头，把刘备和曹操都算进去才有十八人。他另将两人排除在十八路诸侯之外。
 - [obs-re02-469](scenes.md#obs-re02-469)　董卓当着曹操的面骂袁绍，说他今天纠集了十八路诸侯起兵反自己。
+
+### 诚实大厅
+
+[折棒原话](../theories/README.md#诚实大厅) · [`Narrative.Honest`](../Zhebang/Narrative.lean#L23)
+
+- [obs-111-24](scenes.md#obs-111-24)　双方会谈直言荆州失守会危及江东，彼此的利害都摆在台面上。
+
+### 生死不明那就是死了
+
+[折棒原话](../theories/README.md#生死不明那就是死了) · [`Settlement.presumedAlive`](../Zhebang/Settlement.lean#L53)
+
+- [obs-093-220](scenes.md#obs-093-220)　曹操谈论孙权时跳过了尚无确切死讯的孙策。
+
+### 功劳自动结算给大将军曹真
+
+[折棒原话](../theories/README.md#功劳自动结算给大将军曹真) · [`Fate.Transfer`](../Zhebang/Fate.lean#L91)
+
+- [obs-267-21](scenes.md#obs-267-21)　司马家谈胜了功劳全归曹真，败了罪过却归父亲。
+
+### 曹叡带军走传送门
+
+[折棒原话](../theories/README.md#曹叡带军走传送门) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-258-418](scenes.md#obs-258-418)　雍凉守军担心兵少时曹叡带军赶到，随后传令接驾。
+
+### 天子贬值论
+
+[折棒原话](../theories/README.md#天子贬值论) · [`Claims.Depreciates`](../Zhebang/Claims.lean#L6)
+
+- [obs-232-367](scenes.md#obs-232-367)　折棒回放郭嘉谈主公手中天子还有何用，再比较只剩曹丕称帝的情形。
+
+### 关羽之歌零帧起手
+
+[折棒原话](../theories/README.md#关羽之歌零帧起手) · [`Scenes.instantCue`](../Zhebang/Scenes.lean#L77)
+
+- [obs-166-174](scenes.md#obs-166-174)　折棒对比关羽之歌的开头和小乔之歌的前奏。
+
+### 仇恨锁定击杀者还是收留者
+
+[折棒原话](../theories/README.md#仇恨锁定击杀者还是收留者) · [`Settlement.UniqueBlame`](../Zhebang/Settlement.lean#L59)
+
+- [obs-126-291](scenes.md#obs-126-291)　华容道议论由谁伏击曹操，折棒指出各方顾忌杀曹后的报复。
 
 ## 天意与灵魂锁链
 
@@ -608,45 +545,194 @@
 - [obs-233-414](scenes.md#obs-233-414)　张飞催问为何暂缓出兵，答复提到文武重臣认为国之巨贼是曹魏而非东吴。
 - [obs-236-50](scenes.md#obs-236-50)　刘备哭张飞时后悔没有早些伐吴，折棒另述范疆张达因完不成任务而杀张飞。这里没有成功复仇的例子。
 
-## 轮回与周目
+### 天意小纸条
 
-### 衔尾蛇与周目重启
+[折棒原话](../theories/README.md#天意小纸条) · [`Narrative.Decoder`](../Zhebang/Narrative.lean#L13)
 
-[折棒原话](../theories/README.md#衔尾蛇与周目重启) · [`Return.cycleStart`](../Zhebang/Return.lean#L110)
+- [obs-263-19](scenes.md#obs-263-19)　谈到街亭守将时，诸葛亮提及司马懿与张郃的才能，折棒对照先前南郡的例子。
 
-- [obs-re01-77](scenes.md#obs-re01-77)　折棒对照开头董卓拜相和结尾司马炎灭吴的镜头，指出同一画面在全剧首尾各出现一次。
-- [obs-re02-300](scenes.md#obs-re02-300)　曹操去见董卓，门卫已经放行，他却主动问为何不搜身看自己有没有带兵刃。
+### 天意之雨必毁装备
 
-### 轮回记忆碎片
+[折棒原话](../theories/README.md#天意之雨必毁装备) · [`Cycles.Rain`](../Zhebang/Cycles.lean#L88)
 
-[折棒原话](../theories/README.md#轮回记忆碎片) · [`Return.Minority`](../Zhebang/Return.lean#L126)
+- [obs-275-58](scenes.md#obs-275-58)　曹爽看破计策仍未保住装备，折棒把损失归于雨。
 
-- [obs-re04-423](scenes.md#obs-re04-423)　陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。
-- [obs-re07-438](scenes.md#obs-re07-438)　张飞叫人请袁绍出来接驾，折棒将这句话与后来袁绍迎接刘备的场面相对照。
-- [obs-re08-280](scenes.md#obs-re08-280)　曹操把情报归于侍奉董卓的半年，折棒指出那时十八路诸侯还没有起兵讨董。
+### 玉玺伪人赵范
 
-### 刘备摆烂与曹操疯狂
+[折棒原话](../theories/README.md#玉玺伪人赵范) · [`Relics.Zhao`](../Zhebang/Relics.lean#L15)
 
-[折棒原话](../theories/README.md#刘备摆烂与曹操疯狂) · [`Return.response`](../Zhebang/Return.lean#L137)
+- [obs-149-355](scenes.md#obs-149-355)　折棒追问桂阳太守赵范为何如此效忠曹操，另谈到他的印绶。
 
-- [obs-095-254](scenes.md#obs-095-254)　有人催刘备从偏门逃走，他却说一辈子总在逃命，问能不能不逃，随后说听天由命。
-- [obs-re02-300](scenes.md#obs-re02-300)　曹操去见董卓，门卫已经放行，他却主动问为何不搜身看自己有没有带兵刃。
+### 神器谱公示与专属声效
 
-### 死亡与轮回间歇
+[折棒原话](../theories/README.md#神器谱公示与专属声效) · [`Relics.Registry`](../Zhebang/Relics.lean#L40)
 
-[折棒原话](../theories/README.md#死亡与轮回间歇) · [`Return.Intermission`](../Zhebang/Return.lean#L151)
+- [obs-re02-267](scenes.md#obs-re02-267)　人物称眼前质朴的刀是当世第一宝刀，折棒追问如何辨认神器。
 
-- [obs-223-201](scenes.md#obs-223-201)　曹操说死不可怕，把死比作可以无忧安眠的凉爽夏夜。
-- [obs-re02-334](scenes.md#obs-re02-334)　重看刺董情节时，折棒重新引用曹操临终时关于安眠的说法。
+### 鲁肃短暂回光返照
 
-### 不同周目的会盟修正
+[折棒原话](../theories/README.md#鲁肃短暂回光返照) · [`Relics.Rally`](../Zhebang/Relics.lean#L63)
 
-[折棒原话](../theories/README.md#不同周目的会盟修正) · [`Return.assembly`](../Zhebang/Return.lean#L157)
+- [obs-196-428](scenes.md#obs-196-428)　折棒比较鲁肃关键时刻的表现与受侵蚀时的状态。
 
-- [obs-re02-469](scenes.md#obs-re02-469)　董卓当着曹操的面骂袁绍，说他今天纠集了十八路诸侯起兵反自己。
-- [obs-re02-492](scenes.md#obs-re02-492)　曹操安抚董卓，说袁绍徒有虚名，十八镇诸侯也不是西凉军的对手。
+### 饮酒抵抗天意侵蚀
+
+[折棒原话](../theories/README.md#饮酒抵抗天意侵蚀) · [`Relics.Buff`](../Zhebang/Relics.lean#L50)
+
+- [obs-236-94](scenes.md#obs-236-94)　有人说饮酒强身健体，折棒提到人物频繁痛饮。
+
+### 三锦囊与天意插手
+
+[折棒原话](../theories/README.md#三锦囊与天意插手) · [`Relics.Bags`](../Zhebang/Relics.lean#L85)
+
+- [obs-169-98](scenes.md#obs-169-98)　折棒回顾诸葛亮留下三个锦囊及刘备最终返回的经过。
+
+### 诸葛亮临时言灵术
+
+[折棒原话](../theories/README.md#诸葛亮临时言灵术) · [`Signals.Temporary`](../Zhebang/Signals.lean#L49)
+
+- [obs-259-362](scenes.md#obs-259-362)　王朗与诸葛亮隔阵对话后身亡，折棒质疑他能否听清。
+
+### 天意侵蚀现实
+
+[折棒原话](../theories/README.md#天意侵蚀现实) · [`Signals.Spill`](../Zhebang/Signals.lean#L56)
+
+- [obs-234-407](scenes.md#obs-234-407)　折棒指出有人把剧中征税说法当成历史转述。
+
+### 接触玉玺后产生称帝欲望
+
+[折棒原话](../theories/README.md#接触玉玺后产生称帝欲望) · [`Providence.Influence`](../Zhebang/Providence.lean#L31)
+
+- [obs-228-275](scenes.md#obs-228-275)　折棒回顾多人接触玉玺后想称帝的现象。
+
+### 刘协禅位前受天意保护
+
+[折棒原话](../theories/README.md#刘协禅位前受天意保护) · [`Cycles.Script`](../Zhebang/Cycles.lean#L50)
+
+- [obs-230-40](scenes.md#obs-230-40)　刘协自刎未成，之后仍能出言讥讽。
+
+### 刘禅与诸葛亮共感天意
+
+[折棒原话](../theories/README.md#刘禅与诸葛亮共感天意) · [`Abilities.cited`](../Zhebang/Abilities.lean#L33)
+
+- [obs-279-190](scenes.md#obs-279-190)　刘禅说相父已经老了，怕再也见不到他。
+
+### 许褚与李严疑受天意侵蚀
+
+[折棒原话](../theories/README.md#许褚与李严疑受天意侵蚀) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L36)
+
+- [obs-093-98](scenes.md#obs-093-98)　许褚先关心荀彧，折棒对比后期态度的变化。
 
 ## 时空与地理
+
+### 小沛环徐州运动
+
+[折棒原话](../theories/README.md#小沛环徐州运动) · [`World.Laws`](../Zhebang/World.lean#L25)
+
+- [obs-043-190](scenes.md#obs-043-190)　说到去看守徐州的北大门，折棒指出此行去的是小沛。
+- [obs-043-196](scenes.md#obs-043-196)　陈宫让曹豹打开南城门。小沛在南边是折棒据进城方向提出的反问。
+- [obs-052-218](scenes.md#obs-052-218)　吕布从徐州打小沛时下令到南关集结。折棒回顾此前两次相反的方向线索。
+- [obs-044-8](scenes.md#obs-044-8)　折棒回顾刘备回徐州后与吕布商定暂住小沛，随即列出东、西、南、北。这里是回顾，不能当成四次独立方位记录。
+
+### 时间流速不同
+
+[折棒原话](../theories/README.md#时间流速不同) · [`Atlas.Periods`](../Zhebang/Atlas.lean#L23)
+
+- [obs-046-75](scenes.md#obs-046-75)　孙策对周瑜说这是十年来最高兴的一天。把十年从孙坚之死算起是折棒的读法。
+- [obs-171-153](scenes.md#obs-171-153)　鲁肃说借地之约在两年前，折棒按甘夫人去世、赴吴娶亲的顺序回顾，称刘备在东吴只待了半年。
+- [obs-059-406](scenes.md#obs-059-406)　徐州百姓回忆刘备担任徐州牧的九个月最太平，折棒对照陶谦死后的剧情，追问九个月从哪里算起。
+- [obs-034-282](scenes.md#obs-034-282)　刘备等人在商议吕布来投，外头的人说已等两个时辰。
+- [obs-045-135](scenes.md#obs-045-135)　孙策称三天内纵横八百里，陆康来不及设防就被攻下城池。
+
+### 隔江两岸的时间流速
+
+[折棒原话](../theories/README.md#隔江两岸的时间流速) · [`Atlas.Shores`](../Zhebang/Atlas.lean#L34)
+
+- [obs-123-222](scenes.md#obs-123-222)　折棒把江东的春水泛滥与曹操一侧的十一月隆冬并列。
+- [obs-123-235](scenes.md#obs-123-235)　折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。
+
+### 新三国道与传送门
+
+[折棒原话](../theories/README.md#新三国道与传送门) · [`Atlas.Roads`](../Zhebang/Atlas.lean#L45)
+
+- [obs-127-186](scenes.md#obs-127-186)　剧中介绍华容道崎岖却近五十里，折棒认出镜头里又是那条大路，追问为何能把曹操赶往东吴。
+- [obs-191-202](scenes.md#obs-191-202)　张松在路上提到刘备，庞统等人突然出现在谈话现场。
+- [obs-108-54](scenes.md#obs-108-54)　折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
+- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
+- [obs-033-427](scenes.md#obs-033-427)　报信说曹操半日大败吕布，折棒把返回兖州的行程与半日收复兖州分开谈。
+
+### 西凉的传送门技术
+
+[折棒原话](../theories/README.md#西凉的传送门技术) · [`Atlas.Leads`](../Zhebang/Atlas.lean#L56)
+
+- [obs-181-233](scenes.md#obs-181-233)　马腾之子提出趁南下先取长安再占许昌。折棒又提起马腾从西凉赶到陈留会盟。
+- [obs-182-256](scenes.md#obs-182-256)　镜头已到曹丕出城三十里迎接马腾，折棒追问马腾如何到得这么快。
+- [obs-048-284](scenes.md#obs-048-284)　诏书要求各方出兵助讨袁术，名单里有马腾，折棒追问马腾怎样从西凉赶来。
+- [obs-131-246](scenes.md#obs-131-246)　折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。
+
+### 荆州核心传送门
+
+[折棒原话](../theories/README.md#荆州核心传送门) · [`Network.Charter`](../Zhebang/Network.lean#L19)
+
+- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
+
+### 街亭传送枢纽
+
+[折棒原话](../theories/README.md#街亭传送枢纽) · [`Network.Reach`](../Zhebang/Network.lean#L16)
+
+- [obs-262-450](scenes.md#obs-262-450)　折棒回顾诸葛亮已推进至长安附近，还约孟达取洛阳，此时却又要回头守街亭。
+
+### 传送门与板块漂移
+
+[折棒原话](../theories/README.md#传送门与板块漂移) · [`SpaceTime.Drift`](../Zhebang/SpaceTime.lean#L71)
+
+- [obs-re08-489](scenes.md#obs-re08-489)　关羽出城斩华雄，折棒读出城门上的地名是当阳。
+
+### 祁山、五丈原、陈仓贴在一起
+
+[折棒原话](../theories/README.md#祁山五丈原陈仓贴在一起) · [`Readings.Cluster`](../Zhebang/Readings.lean#L66)
+
+- [obs-287-74](scenes.md#obs-287-74)　折棒把部队所在位置认作五丈原附近，随后复述司马懿沿渭水向祁山进军的命令。
+
+### 渭水特殊领域
+
+[折棒原话](../theories/README.md#渭水特殊领域) · [`SpaceTime.Wei`](../Zhebang/SpaceTime.lean#L62)
+
+- [obs-259-503](scenes.md#obs-259-503)　姜维与诸葛亮讨论渡河进攻时曹真可能趁半渡袭击。
+- [obs-259-516](scenes.md#obs-259-516)　回看诸葛亮骂王朗的场面，折棒指出两军之间看不到刚才讨论的河。
+
+### 长乐宫连锁酒店
+
+[折棒原话](../theories/README.md#长乐宫连锁酒店) · [`Atlas.InCapital`](../Zhebang/Atlas.lean#L70)
+
+- [obs-re01-473](scenes.md#obs-re01-473)　曹操说可取董卓首级，悬在长乐宫门。
+- [obs-208-99](scenes.md#obs-208-99)　说到邺城漳水与铜雀台，折棒回顾曹操上回出场和长乐宫所在的许都。
+
+### 香炉定律
+
+[折棒原话](../theories/README.md#香炉定律) · [`Atlas.candidate`](../Zhebang/Atlas.lean#L79)
+
+- [obs-054-54](scenes.md#obs-054-54)　吕布案上有香炉，折棒据此认出公孙瓒大营的陈设，还指出木地板、烛台和拍摄角度。
+
+### 随身携带的制式大营
+
+[折棒原话](../theories/README.md#随身携带的制式大营) · [`Atlas.pitch`](../Zhebang/Atlas.lean#L86)
+
+- [obs-070-36](scenes.md#obs-070-36)　折棒指出同一个营寨远景已多次用来交代不同军队驻地。
+
+### 异次元空间船
+
+[折棒原话](../theories/README.md#异次元空间船) · [`Atlas.liuVoyage`](../Zhebang/Atlas.lean#L101)
+
+- [obs-158-207](scenes.md#obs-158-207)　刘备赴吴的镜头里折棒只数到一艘三桅快船，船上却要装五百士卒和大批聘礼。
+- [obs-159-7](scenes.md#obs-159-7)　折棒回顾刘备乘船赴江东，赵云带五百甲士在庐江镇置办聘礼，呼应上一期的船舱容量问题。
+
+### 异次元空间与不可选中
+
+[折棒原话](../theories/README.md#异次元空间与不可选中) · [`Scenes.selectable`](../Zhebang/Scenes.lean#L72)
+
+- [obs-200-240](scenes.md#obs-200-240)　魏延自述一直跟在庞统身边，折棒追问万箭齐发时他如何躲过。
+- [obs-200-368](scenes.md#obs-200-368)　刘备告诉将士前部遇袭、军师被射杀，号召为军师报仇。魏延如何幸免另见本期较早的追问。
 
 ### 东海龙王袁术
 
@@ -1327,3 +1413,233 @@
 [折棒原话](../theories/README.md#曹操陈宫同行也有时差吗) · [`ClockCases.escape`](../Zhebang/ClockCases.lean#L27)
 
 - [obs-re06-407](scenes.md#obs-re06-407)　陈宫说昨天救了曹操，折棒回引曹操关于两天两夜未进食的说法。
+
+## 曹氏兵法与胜负
+
+### 曹氏十六字兵法（ELO机制）
+
+[折棒原话](../theories/README.md#曹氏十六字兵法elo机制) · [`Doctrine.Sixteen`](../Zhebang/Doctrine.lean#L12)
+
+- [obs-066-82](scenes.md#obs-066-82)　曹操问曹丕是否研习兵书，提醒他兵法变化无常，不能被兵法束缚。
+- [obs-087-79](scenes.md#obs-087-79)　曹操打了胜仗却顾虑重重，折棒追问他为何反而怕输。
+- [obs-283-254](scenes.md#obs-283-254)　诸葛亮说兵法在道不在术，折棒借这段话重提十六字。
+
+### 哀兵的伤亡人数判定
+
+[折棒原话](../theories/README.md#哀兵的伤亡人数判定) · [`Readings.CountOnly`](../Zhebang/Readings.lean#L14)
+
+- [obs-071-96](scenes.md#obs-071-96)　曹操说连日攻城用的多是弱旅，精锐没动，宁可给刘备留下几千具弱旅的尸首。
+- [obs-071-135](scenes.md#obs-071-135)　折棒提到曹操在城下折损数千人，刘备看到城下尸首。按人数计算是解说给出的解释。
+
+### 曹操的垫子战术
+
+[折棒原话](../theories/README.md#曹操的垫子战术) · [`Doctrine.Cushion`](../Zhebang/Doctrine.lean#L27)
+
+- [obs-071-96](scenes.md#obs-071-96)　曹操说连日攻城用的多是弱旅，精锐没动，宁可给刘备留下几千具弱旅的尸首。
+- [obs-140-421](scenes.md#obs-140-421)　折棒把剧中曹仁救牛金的安排与冲阵救人的旧故事对照，认为剧里顺序反了，拿曹操作比。
+
+### 陆逊延迟结算哀兵
+
+[折棒原话](../theories/README.md#陆逊延迟结算哀兵) · [`Doctrine.release`](../Zhebang/Doctrine.lean#L47)
+
+- [obs-247-290](scenes.md#obs-247-290)　司马懿回顾陆逊数月屡败、继而坚守，等待刘备师老兵疲再出击。
+
+### 汉中禁魔领域
+
+[折棒原话](../theories/README.md#汉中禁魔领域) · [`Doctrine.homeSelectable`](../Zhebang/Doctrine.lean#L57)
+
+- [obs-213-157](scenes.md#obs-213-157)　曹操头风发作时赵云直冲而来，折棒指出曹军倾巢出战后中军反倒薄弱。
+- [obs-269-316](scenes.md#obs-269-316)　蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
+- [obs-214-8](scenes.md#obs-214-8)　有人说魏王把所有将军都派上了战场，随后又说曹军锐气已尽。折棒回顾曹操在汉中的败仗。
+
+### 汉中胜负规则
+
+[折棒原话](../theories/README.md#汉中胜负规则) · [`Regions.Hanzhong`](../Zhebang/Regions.lean#L9)
+
+- [obs-269-316](scenes.md#obs-269-316)　蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
+
+### 事不过三
+
+[折棒原话](../theories/README.md#事不过三) · [`Doctrine.dayOrAttempt`](../Zhebang/Doctrine.lean#L73)
+
+- [obs-134-70](scenes.md#obs-134-70)　曹操头两天都没回来，剧中据此判断第三天该回来，折棒质疑这个推法。
+- [obs-218-224](scenes.md#obs-218-224)　军士报告三次攻入寨门，都被荆州军反攻下来。
+- [obs-257-139](scenes.md#obs-257-139)　折棒说七擒孟获在剧中只出现于台词，未见七次擒获的过程。
+
+### 中军大寨与败阵判定
+
+[折棒原话](../theories/README.md#中军大寨与败阵判定) · [`Settlement.Judge`](../Zhebang/Settlement.lean#L42)
+
+- [obs-283-567](scenes.md#obs-283-567)　军报称魏延万骑已到、魏军溃败。折棒提到此前已报大寨被破，但画面里看不出来。
+
+### 日行三百里与荆州加成
+
+[折棒原话](../theories/README.md#日行三百里与荆州加成) · [`Pace.baseline`](../Zhebang/Pace.lean#L7)
+
+- [obs-231-244](scenes.md#obs-231-244)　诸葛亮说由荆州起兵，南征北伐，车船步马皆可日行百里。台词没有说是额外增加百里。
+- [obs-131-342](scenes.md#obs-131-342)　军情中特别提到马腾所部日行三百里，未称所有部队都能达到这个速度。
+
+### 曹操普通部队日行五百里
+
+[折棒原话](../theories/README.md#曹操普通部队日行五百里) · [`Pace.caoOrdinary`](../Zhebang/Pace.lean#L21)
+
+- [obs-108-54](scenes.md#obs-108-54)　折棒回顾追献帝时日行五百里的部队，特意说明并非虎豹骑，又提到从徐州赶回兖州的旧例。
+- [obs-108-46](scenes.md#obs-108-46)　刘备一行昨日走二十八里，今日十余里，估计曹军两日便能赶上。折棒由此对比早期追击速度。
+- [obs-037-27](scenes.md#obs-037-27)　登上芒砀山时有人报出一天一夜走了五百多里。是否普通部队另见第 108 期回顾。
+
+### 星夜赶路加成
+
+[折棒原话](../theories/README.md#星夜赶路加成) · [`Pace.baseline`](../Zhebang/Pace.lean#L7)
+
+- [obs-153-527](scenes.md#obs-153-527)　鲁肃见明月当头，要马上渡江，说明天便可进荆州城，谢绝留宿。
+- [obs-186-352](scenes.md#obs-186-352)　曹操命各部星夜渡渭河，到河北扎营迎敌。
+- [obs-131-246](scenes.md#obs-131-246)　折棒区分进攻许昌与星夜突袭许昌，追问马腾韩遂如何一夜走完西凉到许昌的路并绕过沿途关卡。
+
+### 星夜不能处决
+
+[折棒原话](../theories/README.md#星夜不能处决) · [`Narrative.Night`](../Zhebang/Narrative.lean#L71)
+
+- [obs-068-41](scenes.md#obs-068-41)　董承下令先锁起来，天明处死。折棒随即交代下人逃走。
+
+### 伏兵无视距离
+
+[折棒原话](../theories/README.md#伏兵无视距离) · [`Doctrine.sceneChange`](../Zhebang/Doctrine.lean#L80)
+
+- [obs-272-35](scenes.md#obs-272-35)　姜维受命带弓弩手伏击张郃，镜头转到险地，折棒追问姜维怎么先到了。
+
+### 野生中立伏兵不下山
+
+[折棒原话](../theories/README.md#野生中立伏兵不下山) · [`Claims.Wild`](../Zhebang/Claims.lean#L60)
+
+- [obs-275-172](scenes.md#obs-275-172)　伏兵的喊声把人吓到落马，但折棒说喊了很久也没见人冲下山。
+- [obs-287-247](scenes.md#obs-287-247)　折棒再次指出山上伏兵只喊杀，没有下山。
+
+### 荆益连携与无尽资源
+
+[折棒原话](../theories/README.md#荆益连携与无尽资源) · [`Discoveries.Geography`](../Zhebang/Discoveries.lean#L14)
+
+- [obs-231-226](scenes.md#obs-231-226)　失去荆州后，诸葛亮说那里物产丰盛，足养五十万兵。
+- [obs-210-503](scenes.md#obs-210-503)　谈到益州粮械取用不尽，紧接着报出兵马不下百万。
+
+### 诸葛亮的人体炼成术
+
+[折棒原话](../theories/README.md#诸葛亮的人体炼成术) · [`Conversion.CanMake`](../Zhebang/Conversion.lean#L52)
+
+- [obs-210-503](scenes.md#obs-210-503)　谈到益州粮械取用不尽，紧接着报出兵马不下百万。
+- [obs-211-78](scenes.md#obs-211-78)　司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
+
+### 陆逊的火无敌光环
+
+[折棒原话](../theories/README.md#陆逊的火无敌光环) · [`Regions.Fire`](../Zhebang/Regions.lean#L62)
+
+- [obs-248-355](scenes.md#obs-248-355)　火雨中吴军将领仍带队冲向刘备中军帐，折棒注意到着火的马。
+
+### 长安洛阳联动
+
+[折棒原话](../theories/README.md#长安洛阳联动) · [`Claims.Twin`](../Zhebang/Claims.lean#L56)
+
+- [obs-260-345](scenes.md#obs-260-345)　诸葛亮给孟达指定出兵日期，折棒指出双方约在同一天分别攻打洛阳和长安。
+
+### 士兵随时转职骑兵
+
+[折棒原话](../theories/README.md#士兵随时转职骑兵) · [`Claims.Character`](../Zhebang/Claims.lean#L34)
+
+- [obs-034-195](scenes.md#obs-034-195)　吕布麾下被称作八千铁骑，折棒注意到兵种变化。
+
+### 连败触发保底机制
+
+[折棒原话](../theories/README.md#连败触发保底机制) · [`Settlement.Deadline`](../Zhebang/Settlement.lean#L7)
+
+- [obs-111-11](scenes.md#obs-111-11)　卧龙分析刘备再战只是败上加败，折棒在回顾连败时提到保底。
+
+### 陈仓十五日耐久倒计时
+
+[折棒原话](../theories/README.md#陈仓十五日耐久倒计时) · [`Claims.remaining`](../Zhebang/Claims.lean#L43)
+
+- [obs-268-214](scenes.md#obs-268-214)　议论陈仓能否守住时，折棒按已经消耗十四天的说法回算。
+
+### 司马懿帅旗击退三十里
+
+[折棒原话](../theories/README.md#司马懿帅旗击退三十里) · [`Claims.displacement`](../Zhebang/Claims.lean#L50)
+
+- [obs-270-259](scenes.md#obs-270-259)　魏军在山岗插旗布阵，折棒提到蜀军被迫后退三十里。
+
+### 兵符为质兑换一半人马
+
+[折棒原话](../theories/README.md#兵符为质兑换一半人马) · [`Conversion.redeemHalf`](../Zhebang/Conversion.lean#L74)
+
+- [obs-269-206](scenes.md#obs-269-206)　剧中要求留下兵符为质，折棒指出相应兵马只交一半。
+
+### 大魏亡灵复活术
+
+[折棒原话](../theories/README.md#大魏亡灵复活术) · [`Conversion.Unlimited`](../Zhebang/Conversion.lean#L64)
+
+- [obs-282-491](scenes.md#obs-282-491)　为司马懿筹集军粮时仍有资源压力，折棒将缺粮和兵马补充作比较。
+
+### 光学隐身机制
+
+[折棒原话](../theories/README.md#光学隐身机制) · [`Regions.visible`](../Zhebang/Regions.lean#L74)
+
+- [obs-271-113](scenes.md#obs-271-113)　孙礼现身叫阵，折棒谈到此前没有发现藏兵。
+
+### 坐观成败者一定获胜吗
+
+[折棒原话](../theories/README.md#坐观成败者一定获胜吗) · [`Claims.Spectator`](../Zhebang/Claims.lean#L20)
+
+- [obs-239-442](scenes.md#obs-239-442)　司马懿预判陛下最终获胜，折棒质疑魏军如何取得荆州。
+
+## 轮回与周目
+
+### 衔尾蛇与周目重启
+
+[折棒原话](../theories/README.md#衔尾蛇与周目重启) · [`Return.cycleStart`](../Zhebang/Return.lean#L110)
+
+- [obs-re01-77](scenes.md#obs-re01-77)　折棒对照开头董卓拜相和结尾司马炎灭吴的镜头，指出同一画面在全剧首尾各出现一次。
+- [obs-re02-300](scenes.md#obs-re02-300)　曹操去见董卓，门卫已经放行，他却主动问为何不搜身看自己有没有带兵刃。
+
+### 轮回记忆碎片
+
+[折棒原话](../theories/README.md#轮回记忆碎片) · [`Return.Minority`](../Zhebang/Return.lean#L126)
+
+- [obs-re04-423](scenes.md#obs-re04-423)　陈宫谈起曹操一向轻狂傲慢，折棒觉得口气像是早已熟识曹操。
+- [obs-re07-438](scenes.md#obs-re07-438)　张飞叫人请袁绍出来接驾，折棒将这句话与后来袁绍迎接刘备的场面相对照。
+- [obs-re08-280](scenes.md#obs-re08-280)　曹操把情报归于侍奉董卓的半年，折棒指出那时十八路诸侯还没有起兵讨董。
+
+### 刘备摆烂与曹操疯狂
+
+[折棒原话](../theories/README.md#刘备摆烂与曹操疯狂) · [`Return.response`](../Zhebang/Return.lean#L137)
+
+- [obs-095-254](scenes.md#obs-095-254)　有人催刘备从偏门逃走，他却说一辈子总在逃命，问能不能不逃，随后说听天由命。
+- [obs-re02-300](scenes.md#obs-re02-300)　曹操去见董卓，门卫已经放行，他却主动问为何不搜身看自己有没有带兵刃。
+
+### 死亡与轮回间歇
+
+[折棒原话](../theories/README.md#死亡与轮回间歇) · [`Return.Intermission`](../Zhebang/Return.lean#L151)
+
+- [obs-223-201](scenes.md#obs-223-201)　曹操说死不可怕，把死比作可以无忧安眠的凉爽夏夜。
+- [obs-re02-334](scenes.md#obs-re02-334)　重看刺董情节时，折棒重新引用曹操临终时关于安眠的说法。
+
+### 不同周目的会盟修正
+
+[折棒原话](../theories/README.md#不同周目的会盟修正) · [`Return.assembly`](../Zhebang/Return.lean#L157)
+
+- [obs-re02-469](scenes.md#obs-re02-469)　董卓当着曹操的面骂袁绍，说他今天纠集了十八路诸侯起兵反自己。
+- [obs-re02-492](scenes.md#obs-re02-492)　曹操安抚董卓，说袁绍徒有虚名，十八镇诸侯也不是西凉军的对手。
+
+### 周目记忆令成语提前出现
+
+[折棒原话](../theories/README.md#周目记忆令成语提前出现) · [`Echoes.debut`](../Zhebang/Echoes.lean#L64)
+
+- [obs-re02-379](scenes.md#obs-re02-379)　折棒比较刮目相看在本剧情境与孙权劝学中的出现时间。
+
+### 玉玺换祖茂复活
+
+[折棒原话](../theories/README.md#玉玺换祖茂复活) · [`Echoes.Revival`](../Zhebang/Echoes.lean#L68)
+
+- [obs-047-2](scenes.md#obs-047-2)　孙策向袁术要回四人，名单中包括祖茂。
+
+### 个人任务脱离轮回（观众猜想）
+
+[折棒原话](../theories/README.md#个人任务脱离轮回观众猜想) · [`Echoes.Quest`](../Zhebang/Echoes.lean#L33)
+
+- [obs-re02-344](scenes.md#obs-re02-344)　折棒谈到有的人只剩名字被提到，并转述观众对此的解释。
