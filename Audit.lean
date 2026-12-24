@@ -367,3 +367,5 @@ open Zhebang
 #print axioms ClockCases.noRemainder
 #print axioms ClockCases.fourOrFive
 #print axioms ClockCases.distinctCounts
+#print axioms Characters.yijueSafe
+#print axioms Characters.residenceGrowth

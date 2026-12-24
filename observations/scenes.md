@@ -154,6 +154,22 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门)
 
+### obs-034-188
+
+[034 · 00:06:48](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=408) · [双轨字幕 L188–199](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/034/context.tsv?plain=1#L188-L199) · 转述
+
+剧中人物称赞吕布是猛将，折棒比较此前对他的不同评价。
+
+关联理论　[薛定谔的吕布与周瑜](README.md#薛定谔的吕布与周瑜)
+
+### obs-034-195
+
+[034 · 00:07:03](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=423) · [双轨字幕 L195–206](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/034/context.tsv?plain=1#L195-L206) · 转述
+
+吕布麾下被称作八千铁骑，折棒注意到兵种变化。
+
+关联理论　[士兵随时转职骑兵](README.md#士兵随时转职骑兵)
+
 ### obs-034-196
 
 [034 · 00:07:05](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=425) · [双轨字幕 L196–207](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/034/context.tsv?plain=1#L196-L207) · 台词
@@ -346,6 +362,14 @@
 
 关联理论　[时间流速不同](README.md#时间流速不同)
 
+### obs-047-2
+
+[047 · 00:00:00](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=0) · [双轨字幕 L2–13](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/047/context.tsv?plain=1#L2-L13) · 转述
+
+孙策向袁术要回四人，名单中包括祖茂。
+
+关联理论　[玉玺换祖茂复活](README.md#玉玺换祖茂复活)
+
 ### obs-047-60
 
 [047 · 00:01:59](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=119) · [双轨字幕 L60–62](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/047/context.tsv?plain=1#L60-L62) · 台词
@@ -385,6 +409,14 @@
 台词称吕布不知道兖州是座空城。
 
 关联理论　[每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
+
+### obs-048-477
+
+[048 · 00:18:06](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=1086) · [双轨字幕 L477–488](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/048/context.tsv?plain=1#L477-L488) · 转述
+
+折棒回顾同一方战败后被改称为贼的情形。
+
+关联理论　[战后强行交换身份牌](README.md#战后强行交换身份牌)
 
 ### obs-049-235
 
@@ -818,6 +850,14 @@
 
 关联理论　[许昌的空城技能](README.md#许昌的空城技能)
 
+### obs-091-377
+
+[091 · 00:13:39](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=819) · [双轨字幕 L377–388](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/091/context.tsv?plain=1#L377-L388) · 转述
+
+折棒对比武将铠甲造型，指出多数人只有一套装扮。
+
+关联理论　[主角团换皮权](README.md#主角团换皮权)
+
 ### obs-092-37
 
 [092 · 00:01:13](https://www.bilibili.com/video/BV1yA54zKEJ2/?t=73) · [双轨字幕 L37–39](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/092/context.tsv?plain=1#L37-L39) · 台词
@@ -841,6 +881,14 @@
 先称袁绍拥有这等城池，再说袁绍建冀州时有意把它建成天下首府。
 
 关联理论　[冀州府的三种含义](README.md#冀州府的三种含义) · [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
+
+### obs-093-220
+
+[093 · 00:08:32](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=512) · [双轨字幕 L220–231](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/093/context.tsv?plain=1#L220-L231) · 转述
+
+曹操谈论孙权时跳过了尚无确切死讯的孙策。
+
+关联理论　[生死不明那就是死了](README.md#生死不明那就是死了)
 
 ### obs-093-352
 
@@ -977,6 +1025,22 @@
 孙坚中箭身亡被说成多年前，折棒回看首播版听到十年前。
 
 关联理论　[江东时间线整体后移](README.md#江东时间线整体后移)
+
+### obs-111-11
+
+[111 · 00:00:07](https://www.bilibili.com/video/BV1ctjBziEV1/?t=7) · [双轨字幕 L11–22](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/111/context.tsv?plain=1#L11-L22) · 转述
+
+卧龙分析刘备再战只是败上加败，折棒在回顾连败时提到保底。
+
+关联理论　[连败触发保底机制](README.md#连败触发保底机制)
+
+### obs-111-24
+
+[111 · 00:00:20](https://www.bilibili.com/video/BV1ctjBziEV1/?t=20) · [双轨字幕 L24–35](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/111/context.tsv?plain=1#L24-L35) · 转述
+
+双方会谈直言荆州失守会危及江东，彼此的利害都摆在台面上。
+
+关联理论　[诚实大厅](README.md#诚实大厅)
 
 ### obs-111-210
 
@@ -1162,6 +1226,30 @@
 
 关联理论　[荆南四郡都是长沙的分身](README.md#荆南四郡都是长沙的分身)
 
+### obs-148-506
+
+[148 · 00:20:28](https://www.bilibili.com/video/BV161t8z3ExW/?t=1228) · [双轨字幕 L506–517](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/148/context.tsv?plain=1#L506-L517) · 转述
+
+赵云倒地后对手没有趁机将他杀死。
+
+关联理论　[赵云倒地金身](README.md#赵云倒地金身)
+
+### obs-149-355
+
+[149 · 00:14:40](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=880) · [双轨字幕 L355–366](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/149/context.tsv?plain=1#L355-L366) · 转述
+
+折棒追问桂阳太守赵范为何如此效忠曹操，另谈到他的印绶。
+
+关联理论　[玉玺伪人赵范](README.md#玉玺伪人赵范)
+
+### obs-151-11
+
+[151 · 00:00:08](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=8) · [双轨字幕 L11–22](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/151/context.tsv?plain=1#L11-L22) · 转述
+
+黄忠中了关羽拖刀计，自认落败却保住性命。
+
+关联理论　[谋关羽锁定技义绝](README.md#谋关羽锁定技义绝)
+
 ### obs-151-96
 
 [151 · 00:03:54](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=234) · [双轨字幕 L96–101](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/151/context.tsv?plain=1#L96-L101) · 画面
@@ -1290,6 +1378,22 @@
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
 
+### obs-164-409
+
+[164 · 00:16:59](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1019) · [双轨字幕 L409–420](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/164/context.tsv?plain=1#L409-L420) · 转述
+
+江东一方称皇叔入住能使东吴人丁兴旺。
+
+关联理论　[皇叔入住人丁兴旺](README.md#皇叔入住人丁兴旺)
+
+### obs-166-174
+
+[166 · 00:06:26](https://www.bilibili.com/video/BV1RxpqzzEde/?t=386) · [双轨字幕 L174–185](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/166/context.tsv?plain=1#L174-L185) · 转述
+
+折棒对比关羽之歌的开头和小乔之歌的前奏。
+
+关联理论　[关羽之歌零帧起手](README.md#关羽之歌零帧起手)
+
 ### obs-168-71
 
 [168 · 00:02:18](https://www.bilibili.com/video/BV1USWLzqECH/?t=138) · [双轨字幕 L71–74](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/168/context.tsv?plain=1#L71-L74) · 台词
@@ -1297,6 +1401,22 @@
 危难中赵云还在向刘备说明第三只锦囊何时打开。
 
 关联理论　[赵云解说结界](README.md#赵云解说结界)
+
+### obs-168-391
+
+[168 · 00:15:34](https://www.bilibili.com/video/BV1USWLzqECH/?t=934) · [双轨字幕 L391–402](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/168/context.tsv?plain=1#L391-L402) · 转述
+
+前面刚说调黄忠出城，镜头一转两人已在东吴埋伏。
+
+关联理论　[黄忠魏延瞬移至东吴](README.md#黄忠魏延瞬移至东吴)
+
+### obs-169-98
+
+[169 · 00:03:15](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=195) · [双轨字幕 L98–109](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/169/context.tsv?plain=1#L98-L109) · 转述
+
+折棒回顾诸葛亮留下三个锦囊及刘备最终返回的经过。
+
+关联理论　[三锦囊与天意插手](README.md#三锦囊与天意插手)
 
 ### obs-169-174
 
@@ -1426,6 +1546,14 @@
 
 关联理论　[新三国道与传送门](README.md#新三国道与传送门) · [国道传送点批量刷新窃听角色](README.md#国道传送点批量刷新窃听角色)
 
+### obs-196-428
+
+[196 · 00:17:33](https://www.bilibili.com/video/BV1zvC3BgE4T/?t=1053) · [双轨字幕 L428–439](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/196/context.tsv?plain=1#L428-L439) · 转述
+
+折棒比较鲁肃关键时刻的表现与受侵蚀时的状态。
+
+关联理论　[鲁肃短暂回光返照](README.md#鲁肃短暂回光返照)
+
 ### obs-199-138
 
 [199 · 00:05:03](https://www.bilibili.com/video/BV1U8yABvErE/?t=303) · [双轨字幕 L138–145](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/199/context.tsv?plain=1#L138-L145) · 台词
@@ -1514,6 +1642,14 @@
 
 关联理论　[临终感知天意](README.md#临终感知天意)
 
+### obs-204-29
+
+[204 · 00:00:33](https://www.bilibili.com/video/BV1fqSzBPEj1/?t=33) · [双轨字幕 L29–40](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/204/context.tsv?plain=1#L29-L40) · 转述
+
+诸葛亮换了两条小辫的造型，折棒联系到西凉军装扮。
+
+关联理论　[西凉军卸载汉化补丁](README.md#西凉军卸载汉化补丁)
+
 ### obs-206-131
 
 [206 · 00:04:54](https://www.bilibili.com/video/BV1uk2vBeESw/?t=294) · [双轨字幕 L131–138](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/206/context.tsv?plain=1#L131-L138) · 画面
@@ -1569,6 +1705,14 @@
 荀彧在朝堂斥责汉臣失节，又在白马门拦下奉魏王之命赴会的曹植。
 
 关联理论　[荀彧忠臣反贼横跳](README.md#荀彧忠臣反贼横跳)
+
+### obs-209-420
+
+[209 · 00:19:02](https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=1142) · [双轨字幕 L420–431](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/209/context.tsv?plain=1#L420-L431) · 转述
+
+折棒发现双方盔甲样式一样，追问如何区分敌我。
+
+关联理论　[靠血条颜色辨敌我](README.md#靠血条颜色辨敌我)
 
 ### obs-210-463
 
@@ -1698,6 +1842,14 @@
 
 关联理论　[关羽出麦城星夜近二百里](README.md#关羽出麦城星夜近二百里)
 
+### obs-220-102
+
+[220 · 00:04:57](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=297) · [双轨字幕 L102–113](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/220/context.tsv?plain=1#L102-L113) · 转述
+
+关羽紧握青龙刀，周仓一时拿不到刀。
+
+关联理论　[周仓双开与青龙刀变身器](README.md#周仓双开与青龙刀变身器)
+
 ### obs-221-177
 
 [221 · 00:08:19](https://www.bilibili.com/video/BV1yhiiBeEgM/?t=499) · [双轨字幕 L177–187](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/221/context.tsv?plain=1#L177-L187) · 画面
@@ -1754,6 +1906,14 @@
 
 关联理论　[曹操的驻地始终是许昌](README.md#曹操的驻地始终是许昌)
 
+### obs-226-242
+
+[226 · 00:09:45](https://www.bilibili.com/video/BV16urEBWEjU/?t=585) · [双轨字幕 L242–253](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/226/context.tsv?plain=1#L242-L253) · 转述
+
+七步诗情节中曹植向曹丕认罪愿受罚，折棒对照醉酒状态。
+
+关联理论　[曹植醉酒护体](README.md#曹植醉酒护体)
+
 ### obs-228-273
 
 [228 · 00:11:42](https://www.bilibili.com/video/BV17zr9BDEux/?t=702) · [双轨字幕 L273–278](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/228/context.tsv?plain=1#L273-L278) · 画面
@@ -1761,6 +1921,14 @@
 交出玉玺时，折棒对比从前的玉玺，称现在盒子的尺寸还不到原来玉玺本体的一半。
 
 关联理论　[玉玺是天意之力的实质化](README.md#玉玺是天意之力的实质化)
+
+### obs-228-275
+
+[228 · 00:12:09](https://www.bilibili.com/video/BV17zr9BDEux/?t=729) · [双轨字幕 L275–286](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/228/context.tsv?plain=1#L275-L286) · 转述
+
+折棒回顾多人接触玉玺后想称帝的现象。
+
+关联理论　[接触玉玺后产生称帝欲望](README.md#接触玉玺后产生称帝欲望)
 
 ### obs-228-403
 
@@ -1802,6 +1970,14 @@
 
 关联理论　[孙乾追随二十三年与三十五年](README.md#孙乾追随二十三年与三十五年)
 
+### obs-232-367
+
+[232 · 00:14:38](https://www.bilibili.com/video/BV17vztB6EAF/?t=878) · [双轨字幕 L367–378](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/232/context.tsv?plain=1#L367-L378) · 转述
+
+折棒回放郭嘉谈主公手中天子还有何用，再比较只剩曹丕称帝的情形。
+
+关联理论　[天子贬值论](README.md#天子贬值论)
+
 ### obs-233-298
 
 [233 · 00:12:33](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=753) · [双轨字幕 L298–302](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/233/context.tsv?plain=1#L298-L302) · 台词
@@ -1826,6 +2002,14 @@
 
 关联理论　[灵魂锁链与复仇](README.md#灵魂锁链与复仇)
 
+### obs-234-407
+
+[234 · 00:17:04](https://www.bilibili.com/video/BV1Da6ABbEms/?t=1024) · [双轨字幕 L407–418](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/234/context.tsv?plain=1#L407-L418) · 转述
+
+折棒指出有人把剧中征税说法当成历史转述。
+
+关联理论　[天意侵蚀现实](README.md#天意侵蚀现实)
+
 ### obs-236-50
 
 [236 · 00:02:44](https://www.bilibili.com/video/BV1eeFMzwELk/?t=164) · [双轨字幕 L50–63](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/236/context.tsv?plain=1#L50-L63) · 台词
@@ -1834,6 +2018,22 @@
 
 关联理论　[灵魂锁链与复仇](README.md#灵魂锁链与复仇)
 
+### obs-236-94
+
+[236 · 00:04:48](https://www.bilibili.com/video/BV1eeFMzwELk/?t=288) · [双轨字幕 L94–105](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/236/context.tsv?plain=1#L94-L105) · 转述
+
+有人说饮酒强身健体，折棒提到人物频繁痛饮。
+
+关联理论　[饮酒抵抗天意侵蚀](README.md#饮酒抵抗天意侵蚀)
+
+### obs-239-149
+
+[239 · 00:05:37](https://www.bilibili.com/video/BV18ncPzEER6/?t=337) · [双轨字幕 L149–160](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/239/context.tsv?plain=1#L149-L160) · 转述
+
+孙权在鲁肃墓前说话，随后张昭出现。
+
+关联理论　[孙权墓前制衡](README.md#孙权墓前制衡)
+
 ### obs-239-170
 
 [239 · 00:06:44](https://www.bilibili.com/video/BV18ncPzEER6/?t=404) · [双轨字幕 L170–176](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/239/context.tsv?plain=1#L170-L176) · 台词
@@ -1841,6 +2041,14 @@
 张昭说上降表则东吴必胜，理由是刘备称帝后三足鼎立，缺一足天下必然崩塌。
 
 关联理论　[三足支撑世界](README.md#三足支撑世界)
+
+### obs-239-442
+
+[239 · 00:17:36](https://www.bilibili.com/video/BV18ncPzEER6/?t=1056) · [双轨字幕 L442–453](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/239/context.tsv?plain=1#L442-L453) · 转述
+
+司马懿预判陛下最终获胜，折棒质疑魏军如何取得荆州。
+
+关联理论　[坐观成败者一定获胜吗](README.md#坐观成败者一定获胜吗)
 
 ### obs-241-208
 
@@ -1881,6 +2089,14 @@
 折棒对比刘备出发前和进入江东几天后的镜头，诸葛亮两鬓已斑白。
 
 关联理论　[刘备入吴几天诸葛亮老了五六年](README.md#刘备入吴几天诸葛亮老了五六年)
+
+### obs-244-346
+
+[244 · 00:12:02](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=722) · [双轨字幕 L346–357](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/244/context.tsv?plain=1#L346-L357) · 转述
+
+吴军谈主公在与不在大不相同，折棒将孙权到场与陆逊积累败绩联系起来。
+
+关联理论　[孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵)
 
 ### obs-245-16
 
@@ -2058,6 +2274,14 @@
 
 关联理论　[事不过三](README.md#事不过三)
 
+### obs-258-418
+
+[258 · 00:14:48](https://www.bilibili.com/video/BV1k2wqzYEpu/?t=888) · [双轨字幕 L418–429](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/258/context.tsv?plain=1#L418-L429) · 转述
+
+雍凉守军担心兵少时曹叡带军赶到，随后传令接驾。
+
+关联理论　[曹叡带军走传送门](README.md#曹叡带军走传送门)
+
 ### obs-259-138
 
 [259 · 00:05:00](https://www.bilibili.com/video/BV11PAszqEDW/?t=300) · [双轨字幕 L138–145](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/259/context.tsv?plain=1#L138-L145) · 台词
@@ -2065,6 +2289,14 @@
 台词称蜀军距长安不足百里，折棒认为只推进到渭水之西。
 
 关联理论　[推进到固定地点解锁长安传送门](README.md#推进到固定地点解锁长安传送门)
+
+### obs-259-362
+
+[259 · 00:15:52](https://www.bilibili.com/video/BV11PAszqEDW/?t=952) · [双轨字幕 L362–373](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/259/context.tsv?plain=1#L362-L373) · 转述
+
+王朗与诸葛亮隔阵对话后身亡，折棒质疑他能否听清。
+
+关联理论　[诸葛亮临时言灵术](README.md#诸葛亮临时言灵术)
 
 ### obs-259-503
 
@@ -2098,6 +2330,14 @@
 
 关联理论　[街亭传送枢纽](README.md#街亭传送枢纽) · [街亭忽近忽远](README.md#街亭忽近忽远)
 
+### obs-263-19
+
+[263 · 00:00:17](https://www.bilibili.com/video/BV19sX1BEEu6/?t=17) · [双轨字幕 L19–30](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/263/context.tsv?plain=1#L19-L30) · 转述
+
+谈到街亭守将时，诸葛亮提及司马懿与张郃的才能，折棒对照先前南郡的例子。
+
+关联理论　[天意小纸条](README.md#天意小纸条)
+
 ### obs-263-37
 
 [263 · 00:00:39](https://www.bilibili.com/video/BV19sX1BEEu6/?t=39) · [双轨字幕 L37–42](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/263/context.tsv?plain=1#L37-L42) · 台词
@@ -2122,6 +2362,30 @@
 
 关联理论　[街亭忽近忽远](README.md#街亭忽近忽远)
 
+### obs-267-21
+
+[267 · 00:00:18](https://www.bilibili.com/video/BV124SXBEE5k/?t=18) · [双轨字幕 L21–32](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/267/context.tsv?plain=1#L21-L32) · 转述
+
+司马家谈胜了功劳全归曹真，败了罪过却归父亲。
+
+关联理论　[功劳自动结算给大将军曹真](README.md#功劳自动结算给大将军曹真)
+
+### obs-268-214
+
+[268 · 00:07:03](https://www.bilibili.com/video/BV1qADiB9EA9/?t=423) · [双轨字幕 L214–225](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/268/context.tsv?plain=1#L214-L225) · 转述
+
+议论陈仓能否守住时，折棒按已经消耗十四天的说法回算。
+
+关联理论　[陈仓十五日耐久倒计时](README.md#陈仓十五日耐久倒计时)
+
+### obs-269-206
+
+[269 · 00:06:09](https://www.bilibili.com/video/BV1JWDtBME4o/?t=369) · [双轨字幕 L206–217](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/269/context.tsv?plain=1#L206-L217) · 转述
+
+剧中要求留下兵符为质，折棒指出相应兵马只交一半。
+
+关联理论　[兵符为质兑换一半人马](README.md#兵符为质兑换一半人马)
+
 ### obs-269-316
 
 [269 · 00:10:09](https://www.bilibili.com/video/BV1JWDtBME4o/?t=609) · [双轨字幕 L316–324](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/269/context.tsv?plain=1#L316-L324) · 转述
@@ -2129,6 +2393,14 @@
 蜀军诈降胜过曹真，又撤进汉中埋伏追兵，诸葛亮另拨五万兵取陈仓。
 
 关联理论　[汉中禁魔领域](README.md#汉中禁魔领域) · [汉中胜负规则](README.md#汉中胜负规则)
+
+### obs-270-259
+
+[270 · 00:08:39](https://www.bilibili.com/video/BV14nQMBaEta/?t=519) · [双轨字幕 L259–270](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/270/context.tsv?plain=1#L259-L270) · 转述
+
+魏军在山岗插旗布阵，折棒提到蜀军被迫后退三十里。
+
+关联理论　[司马懿帅旗击退三十里](README.md#司马懿帅旗击退三十里)
 
 ### obs-270-458
 
@@ -2146,6 +2418,14 @@
 
 关联理论　[武都是中立城池](README.md#武都是中立城池)
 
+### obs-271-113
+
+[271 · 00:04:06](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=246) · [双轨字幕 L113–124](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/271/context.tsv?plain=1#L113-L124) · 转述
+
+孙礼现身叫阵，折棒谈到此前没有发现藏兵。
+
+关联理论　[光学隐身机制](README.md#光学隐身机制)
+
 ### obs-271-447
 
 [271 · 00:16:44](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=1004) · [双轨字幕 L447–456](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/271/context.tsv?plain=1#L447-L456) · 画面
@@ -2161,6 +2441,14 @@
 姜维受命带弓弩手伏击张郃，镜头转到险地，折棒追问姜维怎么先到了。
 
 关联理论　[伏兵无视距离](README.md#伏兵无视距离)
+
+### obs-275-58
+
+[275 · 00:01:18](https://www.bilibili.com/video/BV1A6dDBWEEW/?t=78) · [双轨字幕 L58–69](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/275/context.tsv?plain=1#L58-L69) · 转述
+
+曹爽看破计策仍未保住装备，折棒把损失归于雨。
+
+关联理论　[天意之雨必毁装备](README.md#天意之雨必毁装备)
 
 ### obs-275-172
 
@@ -2178,6 +2466,14 @@
 
 关联理论　[世界规则污染与先果后因](README.md#世界规则污染与先果后因)
 
+### obs-277-410
+
+[277 · 00:14:20](https://www.bilibili.com/video/BV1Zpo9BxEwB/?t=860) · [双轨字幕 L410–421](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/277/context.tsv?plain=1#L410-L421) · 转述
+
+姜维刚投蜀便为蜀军取胜而激动。
+
+关联理论　[姜维的共情能力](README.md#姜维的共情能力)
+
 ### obs-278-163
 
 [278 · 00:05:28](https://www.bilibili.com/video/BV1L9o1BAEti/?t=328) · [双轨字幕 L163–166](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/278/context.tsv?plain=1#L163-L166) · 台词
@@ -2194,6 +2490,14 @@
 
 关联理论　[按成都时间北伐十年](README.md#按成都时间北伐十年)
 
+### obs-282-491
+
+[282 · 00:19:43](https://www.bilibili.com/video/BV1LuRkBUEdA/?t=1183) · [双轨字幕 L491–502](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/282/context.tsv?plain=1#L491-L502) · 转述
+
+为司马懿筹集军粮时仍有资源压力，折棒将缺粮和兵马补充作比较。
+
+关联理论　[大魏亡灵复活术](README.md#大魏亡灵复活术)
+
 ### obs-283-254
 
 [283 · 00:08:05](https://www.bilibili.com/video/BV1nBdABJEvC/?t=485) · [双轨字幕 L254–257](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/283/context.tsv?plain=1#L254-L257) · 台词
@@ -2201,6 +2505,14 @@
 诸葛亮说兵法在道不在术，折棒借这段话重提十六字。
 
 关联理论　[曹氏十六字兵法（ELO机制）](README.md#曹氏十六字兵法elo机制)
+
+### obs-283-529
+
+[283 · 00:18:16](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1096) · [双轨字幕 L529–540](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/283/context.tsv?plain=1#L529-L540) · 转述
+
+司马懿尚在睡梦中，折棒认出曾两次触发曹操梦中杀人情节的演员。
+
+关联理论　[梦中杀人专属触发者](README.md#梦中杀人专属触发者)
 
 ### obs-283-567
 
@@ -2250,6 +2562,14 @@
 
 关联理论　[祁山、五丈原、陈仓贴在一起](README.md#祁山五丈原陈仓贴在一起)
 
+### obs-287-239
+
+[287 · 00:08:13](https://www.bilibili.com/video/BV17f5i6zEWA/?t=493) · [双轨字幕 L239–250](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/287/context.tsv?plain=1#L239-L250) · 转述
+
+伏兵在山上喊杀却没有冲下来，折棒比较水火、刀枪和金身三种免疫说法。
+
+关联理论　[司马懿金身无敌](README.md#司马懿金身无敌)
+
 ### obs-287-247
 
 [287 · 00:08:29](https://www.bilibili.com/video/BV17f5i6zEWA/?t=509) · [双轨字幕 L247–248](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/287/context.tsv?plain=1#L247-L248) · 画面
@@ -2257,6 +2577,14 @@
 折棒再次指出山上伏兵只喊杀，没有下山。
 
 关联理论　[野生中立伏兵不下山](README.md#野生中立伏兵不下山)
+
+### obs-289-179
+
+[289 · 00:07:24](https://www.bilibili.com/video/BV13ALz6BERn/?t=444) · [双轨字幕 L179–190](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/289/context.tsv?plain=1#L179-L190) · 转述
+
+折棒从司马懿初见静姝算起约二十八年，比较镜头中的外貌。
+
+关联理论　[静姝青春永驻](README.md#静姝青春永驻)
 
 ### obs-290-195
 
@@ -2330,6 +2658,14 @@
 
 关联理论　[天意化身参与密谋](README.md#天意化身参与密谋) · [老太监与天意化身](README.md#老太监与天意化身)
 
+### obs-re02-267
+
+[re02 · 00:09:26](https://www.bilibili.com/video/BV17PG46BEer/?t=566) · [双轨字幕 L267–278](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/re02/context.tsv?plain=1#L267-L278) · 转述
+
+人物称眼前质朴的刀是当世第一宝刀，折棒追问如何辨认神器。
+
+关联理论　[神器谱公示与专属声效](README.md#神器谱公示与专属声效)
+
 ### obs-re02-300
 
 [re02 · 00:11:28](https://www.bilibili.com/video/BV17PG46BEer/?t=688) · [双轨字幕 L300–307](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/re02/context.tsv?plain=1#L300-L307) · 台词
@@ -2345,6 +2681,22 @@
 重看刺董情节时，折棒重新引用曹操临终时关于安眠的说法。
 
 关联理论　[死亡与轮回间歇](README.md#死亡与轮回间歇)
+
+### obs-re02-344
+
+[re02 · 00:13:15](https://www.bilibili.com/video/BV17PG46BEer/?t=795) · [双轨字幕 L344–355](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/re02/context.tsv?plain=1#L344-L355) · 转述
+
+折棒谈到有的人只剩名字被提到，并转述观众对此的解释。
+
+关联理论　[个人任务脱离轮回（观众猜想）](README.md#个人任务脱离轮回观众猜想)
+
+### obs-re02-379
+
+[re02 · 00:14:33](https://www.bilibili.com/video/BV17PG46BEer/?t=873) · [双轨字幕 L379–390](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/re02/context.tsv?plain=1#L379-L390) · 转述
+
+折棒比较刮目相看在本剧情境与孙权劝学中的出现时间。
+
+关联理论　[周目记忆令成语提前出现](README.md#周目记忆令成语提前出现)
 
 ### obs-re02-469
 

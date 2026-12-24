@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 189 条说法 · 669 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 233 条说法 · 798 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -1196,6 +1196,68 @@
 
 - [260 · 12:19](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=739)　长安洛阳必须被一起攻打才能掉血？
 
+### 士兵随时转职骑兵
+
+[关联剧情观测](../observations/README.md#士兵随时转职骑兵)
+
+- [034 · 07:13](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=433)　应该是可以随时转换的
+- [034 · 07:15](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=435)　所有人都可以很轻松地转职成骑兵
+
+### 连败触发保底机制
+
+[关联剧情观测](../observations/README.md#连败触发保底机制)
+
+- [111 · 00:13](https://www.bilibili.com/video/BV1ctjBziEV1/?t=13)　已经触发了保底机制
+- [134 · 03:20](https://www.bilibili.com/video/BV1fUuAzUECo/?t=200)　事不过三，第三天就该攻下来了
+- [218 · 09:15](https://www.bilibili.com/video/BV1T3vyB4EZR/?t=555)　事不过三，第四次一定能攻下来了
+
+### 陈仓十五日耐久倒计时
+
+[关联剧情观测](../observations/README.md#陈仓十五日耐久倒计时)
+
+- [268 · 07:15](https://www.bilibili.com/video/BV1qADiB9EA9/?t=435)　假设陈仓有15日耐久值
+- [268 · 07:18](https://www.bilibili.com/video/BV1qADiB9EA9/?t=438)　现在损耗掉了14天
+- [268 · 07:20](https://www.bilibili.com/video/BV1qADiB9EA9/?t=440)　那岂不是再过一天就会失守了吗？
+
+### 司马懿帅旗击退三十里
+
+[关联剧情观测](../observations/README.md#司马懿帅旗击退三十里)
+
+- [270 · 08:51](https://www.bilibili.com/video/BV14nQMBaEta/?t=531)　强行击退蜀军30里
+- [270 · 08:53](https://www.bilibili.com/video/BV14nQMBaEta/?t=533)　那如果这个玩意儿可以一直生效的话
+- [270 · 09:06](https://www.bilibili.com/video/BV14nQMBaEta/?t=546)　哦不对，一旦插进汉中估计就失效了
+
+### 兵符为质兑换一半人马
+
+[关联剧情观测](../observations/README.md#兵符为质兑换一半人马)
+
+- [269 · 06:19](https://www.bilibili.com/video/BV1JWDtBME4o/?t=379)　留下兵符为质
+- [269 · 06:20](https://www.bilibili.com/video/BV1JWDtBME4o/?t=380)　可以兑换一半人马
+
+### 大魏亡灵复活术
+
+[关联剧情观测](../observations/README.md#大魏亡灵复活术)
+
+- [282 · 19:53](https://www.bilibili.com/video/BV1LuRkBUEdA/?t=1193)　大魏的亡灵复活术虽然能复活无尽兵马
+- [282 · 19:56](https://www.bilibili.com/video/BV1LuRkBUEdA/?t=1196)　但是他们的资源并不多
+- [289 · 16:42](https://www.bilibili.com/video/BV13ALz6BERn/?t=1002)　大魏复活术的权限在司马懿身上是吧
+
+### 光学隐身机制
+
+[关联剧情观测](../observations/README.md#光学隐身机制)
+
+- [271 · 04:15](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=255)　那个尊贵的光学隐身机制真的好用
+- [271 · 04:24](https://www.bilibili.com/video/BV18eQ8BAEyF/?t=264)　也完全没扫出来
+
+### 坐观成败者一定获胜吗
+
+[关联剧情观测](../observations/README.md#坐观成败者一定获胜吗)
+
+- [031 · 07:39](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=459)　因为第三方不发兵就能坐观成败，以取渔翁之利
+- [031 · 07:47](https://www.bilibili.com/video/BV1ZZkNYoEhu/?t=467)　你连兵都没发，你怎么得利？
+- [239 · 17:51](https://www.bilibili.com/video/BV18ncPzEER6/?t=1071)　坐观成败者一定能拿到最终的胜利
+- [239 · 18:00](https://www.bilibili.com/video/BV18ncPzEER6/?t=1080)　为什么曹丕能拿下荆州啊
+
 ## 人物与化身
 
 ### 人均分身术
@@ -1367,6 +1429,135 @@
 - [re08 · 19:25](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1165)　关羽斩杀半人马华雄
 - [re08 · 19:29](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=1169)　新三国确实有半人马这种物种
 
+### 梦中杀人专属触发者
+
+[关联剧情观测](../observations/README.md#梦中杀人专属触发者)
+
+- [183 · 06:31](https://www.bilibili.com/video/BV1YSsNzDE6C/?t=391)　他好像是梦中杀人事件的专属触发者
+- [283 · 18:23](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1103)　他是专门担任梦中杀人剧情的触发者
+- [283 · 18:26](https://www.bilibili.com/video/BV1nBdABJEvC/?t=1106)　触发过两次
+
+### 薛定谔的吕布与周瑜
+
+[关联剧情观测](../observations/README.md#薛定谔的吕布与周瑜)
+
+- [034 · 06:54](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=414)　是一种可以和薛定谔的猫相提并论的生物
+- [034 · 06:59](https://www.bilibili.com/video/BV1oRCaYqEiJ/?t=419)　你永远不知道剧里人物会对吕布做出什么评价
+- [139 · 12:26](https://www.bilibili.com/video/BV1D58PzWEwf/?t=746)　我发现这周瑜也是薛定谔的智谋啊
+- [139 · 12:32](https://www.bilibili.com/video/BV1D58PzWEwf/?t=752)　他直接看穿了诸葛亮想渔翁得利的想法
+- [139 · 12:40](https://www.bilibili.com/video/BV1D58PzWEwf/?t=760)　直接把刘琦给忘了呀
+
+### 主角团换皮权
+
+[关联剧情观测](../observations/README.md#主角团换皮权)
+
+- [091 · 13:51](https://www.bilibili.com/video/BV1bJ5EzpEuG/?t=831)　只有主角团才有换皮的权利
+
+### 周仓双开与青龙刀变身器
+
+[关联剧情观测](../observations/README.md#周仓双开与青龙刀变身器)
+
+- [220 · 05:03](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=303)　导致周仓这边得被迫双开
+- [220 · 05:05](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=305)　一个人玩俩号
+- [220 · 05:09](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=309)　周仓拿不到变身器
+- [220 · 05:14](https://www.bilibili.com/video/BV1QRvDBnE4i/?t=314)　关羽才能重新上号
+
+### 谋关羽锁定技义绝
+
+[关联剧情观测](../observations/README.md#谋关羽锁定技义绝)
+
+- [151 · 00:18](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=18)　直接触发了锁定技义绝
+- [151 · 00:20](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=20)　因此安然无恙：
+
+### 皇叔入住人丁兴旺
+
+[关联剧情观测](../observations/README.md#皇叔入住人丁兴旺)
+
+- [164 · 17:05](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1025)　话说皇叔入住能使我东吴人丁兴旺
+- [164 · 17:09](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1029)　这是刘备的什么新被动吗
+
+### 孙权凡战必败帮陆逊叠哀兵
+
+[关联剧情观测](../observations/README.md#孙权凡战必败帮陆逊叠哀兵)
+
+- [244 · 12:19](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=739)　孙权并不会打仗，凡战必败
+- [244 · 12:21](https://www.bilibili.com/video/BV1siZ9B6EbM/?t=741)　这样就能更好的帮陆逊叠 Buff了
+
+### 司马懿金身无敌
+
+[关联剧情观测](../observations/README.md#司马懿金身无敌)
+
+- [287 · 08:23](https://www.bilibili.com/video/BV17f5i6zEWA/?t=503)　不是什么水火无敌或者刀枪无敌了
+- [287 · 08:26](https://www.bilibili.com/video/BV17f5i6zEWA/?t=506)　现在是纯纯的金身无敌
+
+### 战后强行交换身份牌
+
+[关联剧情观测](../observations/README.md#战后强行交换身份牌)
+
+- [048 · 18:20](https://www.bilibili.com/video/BV1n5fYYUEw3/?t=1100)　直接发动技能强行交换双方身份牌
+
+### 曹植醉酒护体
+
+[关联剧情观测](../observations/README.md#曹植醉酒护体)
+
+- [185 · 09:52](https://www.bilibili.com/video/BV18Vs5zTEWz/?t=592)　咋的，曹植一直醉酒无法选中吗？
+- [210 · 05:40](https://www.bilibili.com/video/BV1YgmSB2EkN/?t=340)　别的不说，至少能翻面降嘲讽
+- [225 · 19:05](https://www.bilibili.com/video/BV1gQ6oBjETp/?t=1145)　触发二阶段了这是
+- [225 · 19:15](https://www.bilibili.com/video/BV1gQ6oBjETp/?t=1155)　他就会毫无征兆的爆发
+- [226 · 09:52](https://www.bilibili.com/video/BV16urEBWEjU/?t=592)　有酒力护持
+- [226 · 09:56](https://www.bilibili.com/video/BV16urEBWEjU/?t=596)　也就没法再推进什么七步诗的剧情了
+
+### 孙权墓前制衡
+
+[关联剧情观测](../observations/README.md#孙权墓前制衡)
+
+- [239 · 05:42](https://www.bilibili.com/video/BV18ncPzEER6/?t=342)　之前孙权对着太史慈的坟墓说话
+- [239 · 05:44](https://www.bilibili.com/video/BV18ncPzEER6/?t=344)　能刷新出来鲁肃
+- [239 · 05:45](https://www.bilibili.com/video/BV18ncPzEER6/?t=345)　这次孙权对着鲁肃的坟墓说话
+- [239 · 05:48](https://www.bilibili.com/video/BV18ncPzEER6/?t=348)　还能刷新出来张昭
+- [239 · 05:50](https://www.bilibili.com/video/BV18ncPzEER6/?t=350)　这张昭应该就是孙权发动制衡之后
+
+### 西凉军卸载汉化补丁
+
+[关联剧情观测](../observations/README.md#西凉军卸载汉化补丁)
+
+- [204 · 01:10](https://www.bilibili.com/video/BV1fqSzBPEj1/?t=70)　是西凉军自带野性的呼唤光环是吗
+- [204 · 01:13](https://www.bilibili.com/video/BV1fqSzBPEj1/?t=73)　只要进入西凉军，立马卸载汉化补丁
+
+### 靠血条颜色辨敌我
+
+[关联剧情观测](../observations/README.md#靠血条颜色辨敌我)
+
+- [209 · 19:38](https://www.bilibili.com/video/BV1jMmhBNEZJ/?t=1178)　果然是因为头上血条颜色不同吧
+
+### 黄忠魏延瞬移至东吴
+
+[关联剧情观测](../observations/README.md#黄忠魏延瞬移至东吴)
+
+- [168 · 15:48](https://www.bilibili.com/video/BV1USWLzqECH/?t=948)　黄忠魏延就直接瞬移到了东吴境内
+- [169 · 01:06](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=66)　但黄忠魏延借助天意之力刷新在了东吴
+
+### 姜维的共情能力
+
+[关联剧情观测](../observations/README.md#姜维的共情能力)
+
+- [267 · 04:46](https://www.bilibili.com/video/BV124SXBEE5k/?t=286)　而且这姜维的共情能力真不是一般的强
+- [277 · 14:35](https://www.bilibili.com/video/BV1Zpo9BxEwB/?t=875)　新三姜维具有极强的共情能力
+
+### 赵云倒地金身
+
+[关联剧情观测](../observations/README.md#赵云倒地金身)
+
+- [148 · 20:41](https://www.bilibili.com/video/BV161t8z3ExW/?t=1241)　赵云进入，了无敌金身状态
+
+### 静姝青春永驻
+
+[关联剧情观测](../observations/README.md#静姝青春永驻)
+
+- [289 · 07:39](https://www.bilibili.com/video/BV13ALz6BERn/?t=459)　30年过去，样貌没有丝毫变化
+- [289 · 07:41](https://www.bilibili.com/video/BV13ALz6BERn/?t=461)　青春永驻啊
+- [re01 · 03:31](https://www.bilibili.com/video/BV1DHG66YE1i/?t=211)　才真是青春永驻
+
 ## 信息与世界机制
 
 ### 二人密谋触发窃听
@@ -1469,6 +1660,52 @@
 - [re08 · 09:19](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=559)　但是场地里面算上刘备和曹操—数
 - [re08 · 09:22](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=562)　芷好18人
 - [re08 · 09:23](https://www.bilibili.com/video/BV1MUnP6UEWt/?t=563)　也就是说，有两路是虚空诸候啊
+
+### 诚实大厅
+
+[关联剧情观测](../observations/README.md#诚实大厅)
+
+- [111 · 00:27](https://www.bilibili.com/video/BV1ctjBziEV1/?t=27)　双方犹如身处诚实大厅
+- [256 · 01:24](https://www.bilibili.com/video/BV1tfwbzpEoK/?t=84)　新三国在很多时候都是这种三体人交流
+- [256 · 01:30](https://www.bilibili.com/video/BV1tfwbzpEoK/?t=90)　了不起，一开口便是大实话
+
+### 生死不明那就是死了
+
+[关联剧情观测](../observations/README.md#生死不明那就是死了)
+
+- [014 · 01:50](https://www.bilibili.com/video/BV1p2mfYYEnz/?t=110)　生死不明，那就是死了
+- [093 · 08:43](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=523)　孙策可能是处于生死不明的混沌态
+- [093 · 08:48](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=528)　生死不明，那就是死了
+- [260 · 12:52](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=772)　生死不明的司马师突然就刷新了出来
+- [264 · 11:36](https://www.bilibili.com/video/BV1PWXvBuE3K/?t=696)　而生死不明，那就是死了
+
+### 功劳自动结算给大将军曹真
+
+[关联剧情观测](../observations/README.md#功劳自动结算给大将军曹真)
+
+- [267 · 00:20](https://www.bilibili.com/video/BV124SXBEE5k/?t=20)　由于此时曹真是大将军
+- [267 · 00:24](https://www.bilibili.com/video/BV124SXBEE5k/?t=24)　因此，任何人立功功劳都会自动结算到曹真头上
+
+### 曹叡带军走传送门
+
+[关联剧情观测](../observations/README.md#曹叡带军走传送门)
+
+- [258 · 15:06](https://www.bilibili.com/video/BV1k2wqzYEpu/?t=906)　曹叡直接带军走传送门就过来了
+
+### 天子贬值论
+
+[关联剧情观测](../observations/README.md#天子贬值论)
+
+- [232 · 14:47](https://www.bilibili.com/video/BV17vztB6EAF/?t=887)　那么，根据天子贬值论可知
+- [232 · 14:49](https://www.bilibili.com/video/BV17vztB6EAF/?t=889)　称帝的人越多，天子越不值钱
+- [232 · 15:01](https://www.bilibili.com/video/BV17vztB6EAF/?t=901)　这样才能天子超发，通货膨胀
+
+### 关羽之歌零帧起手
+
+[关联剧情观测](../observations/README.md#关羽之歌零帧起手)
+
+- [058 · 01:19](https://www.bilibili.com/video/BV1xNN6e8EZF/?t=79)　这关羽之歌总是零帧起手
+- [166 · 06:53](https://www.bilibili.com/video/BV1RxpqzzEde/?t=413)　关羽之歌零帧起手
 
 ## 天意与灵魂锁链
 
@@ -1583,6 +1820,90 @@
 - [233 · 17:46](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1066)　如果你能成功复仇
 - [233 · 17:48](https://www.bilibili.com/video/BV1DS6VBoEmd/?t=1068)　就有概率能逃过灵魂锁链的结算
 
+### 天意小纸条
+
+[关联剧情观测](../observations/README.md#天意小纸条)
+
+- [211 · 08:27](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=507)　天意有的时候会告诉诸葛亮答案
+- [211 · 08:31](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=511)　但不告诉他具体过程
+- [211 · 08:37](https://www.bilibili.com/video/BV1yPmqBwEDG/?t=517)　再自己倒推这个过程
+- [263 · 00:22](https://www.bilibili.com/video/BV19sX1BEEu6/?t=22)　但查看过天意小纸条的诸葛亮已然得知结局
+
+### 天意之雨必毁装备
+
+[关联剧情观测](../observations/README.md#天意之雨必毁装备)
+
+- [275 · 01:28](https://www.bilibili.com/video/BV1A6dDBWEEW/?t=88)　因为天意之雨是机制
+- [275 · 01:30](https://www.bilibili.com/video/BV1A6dDBWEEW/?t=90)　他百分之百毁你装备
+- [re03 · 21:20](https://www.bilibili.com/video/BV1R8GU6FE7X/?t=1280)　诸葛亮借助天意召唤时光酸雨
+- [re03 · 21:26](https://www.bilibili.com/video/BV1R8GU6FE7X/?t=1286)　如果有董相国在，何至于此啊
+
+### 玉玺伪人赵范
+
+[关联剧情观测](../observations/README.md#玉玺伪人赵范)
+
+- [149 · 14:52](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=892)　其实是曹操用玉玺制造出的伪人
+- [149 · 15:38](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=938)　也正因如此，这个赵范对曹操是绝对的忠心
+- [149 · 15:48](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=948)　其实是玉玺分出来的分身
+- [149 · 15:50](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=950)　同时也是赵范存在的根源
+- [149 · 15:57](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=957)　赵范可以很小程度上使用天意之力
+- [149 · 16:01](https://www.bilibili.com/video/BV1S3tdz8EXo/?t=961)　但同时他也要受到天意束缚
+
+### 神器谱公示与专属声效
+
+[关联剧情观测](../observations/README.md#神器谱公示与专属声效)
+
+- [re02 · 09:49](https://www.bilibili.com/video/BV17PG46BEer/?t=589)　这玩意儿属于公示信息
+- [re02 · 09:51](https://www.bilibili.com/video/BV17PG46BEer/?t=591)　所有人都能看到这些神器
+- [re03 · 16:23](https://www.bilibili.com/video/BV1R8GU6FE7X/?t=983)　是不是新三国的神器
+- [re03 · 16:25](https://www.bilibili.com/video/BV1R8GU6FE7X/?t=985)　都有什么自己的专属声效啊
+
+### 鲁肃短暂回光返照
+
+[关联剧情观测](../observations/README.md#鲁肃短暂回光返照)
+
+- [196 · 17:43](https://www.bilibili.com/video/BV1zvC3BgE4T/?t=1063)　他就可以短时间内回光返照
+- [197 · 00:34](https://www.bilibili.com/video/BV1LHCdBZEX1/?t=34)　短暂抵抗天意，重返巅峰
+
+### 饮酒抵抗天意侵蚀
+
+[关联剧情观测](../observations/README.md#饮酒抵抗天意侵蚀)
+
+- [236 · 05:00](https://www.bilibili.com/video/BV1eeFMzwELk/?t=300)　这个酒很有可能是对抗天意侵蚀的重要道具
+- [236 · 05:06](https://www.bilibili.com/video/BV1eeFMzwELk/?t=306)　这样才能保证自己活得更久
+- [236 · 05:08](https://www.bilibili.com/video/BV1eeFMzwELk/?t=308)　而一些拥有专属名称的酒
+- [236 · 05:13](https://www.bilibili.com/video/BV1eeFMzwELk/?t=313)　它们的效果就更好
+
+### 三锦囊与天意插手
+
+[关联剧情观测](../observations/README.md#三锦囊与天意插手)
+
+- [169 · 03:43](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=223)　正常来说，刘备就必死无疑
+- [169 · 03:58](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=238)　但是很可惜，最后天意还是插手了
+- [169 · 04:14](https://www.bilibili.com/video/BV1ExJRzXEx5/?t=254)　接上刘备又瞬移了回来
+
+### 诸葛亮临时言灵术
+
+[关联剧情观测](../observations/README.md#诸葛亮临时言灵术)
+
+- [259 · 16:05](https://www.bilibili.com/video/BV11PAszqEDW/?t=965)　天意临时授予诸葛亮一个言灵术
+- [260 · 00:26](https://www.bilibili.com/video/BV1tqQXBbEZV/?t=26)　但由于他掌握了言灵术
+
+### 天意侵蚀现实
+
+[关联剧情观测](../observations/README.md#天意侵蚀现实)
+
+- [234 · 17:17](https://www.bilibili.com/video/BV1Da6ABbEms/?t=1037)　属于是天意侵蚀现实的代表案例
+- [234 · 17:22](https://www.bilibili.com/video/BV1Da6ABbEms/?t=1042)　但是很多历史营销号会把这事儿直接当真事儿写
+
+### 接触玉玺后产生称帝欲望
+
+[关联剧情观测](../observations/README.md#接触玉玺后产生称帝欲望)
+
+- [228 · 12:27](https://www.bilibili.com/video/BV17zr9BDEux/?t=747)　所以很多人在用手接触到玉玺之后
+- [228 · 12:29](https://www.bilibili.com/video/BV17zr9BDEux/?t=749)　立刻就被天意侵蚀
+- [228 · 12:31](https://www.bilibili.com/video/BV17zr9BDEux/?t=751)　变得想要称帝
+
 ## 轮回与周目
 
 ### 衔尾蛇与周目重启
@@ -1631,3 +1952,31 @@
 - [re02 · 18:13](https://www.bilibili.com/video/BV17PG46BEer/?t=1093)　曹操可能不是18路诸侯之一
 - [re02 · 18:17](https://www.bilibili.com/video/BV17PG46BEer/?t=1097)　但关链节点是一定要有18路诸侯
 - [re02 · 18:24](https://www.bilibili.com/video/BV17PG46BEer/?t=1104)　天意爷自然会出手修正的
+
+### 周目记忆令成语提前出现
+
+[关联剧情观测](../observations/README.md#周目记忆令成语提前出现)
+
+- [re02 · 14:40](https://www.bilibili.com/video/BV17PG46BEer/?t=880)　刮目相看是按照历史
+- [re02 · 14:44](https://www.bilibili.com/video/BV17PG46BEer/?t=884)　而下一周目，经历过这一事件的鲁肃
+- [re02 · 14:47](https://www.bilibili.com/video/BV17PG46BEer/?t=887)　提前把他说了出来
+- [re02 · 14:52](https://www.bilibili.com/video/BV17PG46BEer/?t=892)　出现在了所有人的潜意识里面
+
+### 玉玺换祖茂复活
+
+[关联剧情观测](../observations/README.md#玉玺换祖茂复活)
+
+- [046 · 13:50](https://www.bilibili.com/video/BV1TJwTecEpi/?t=830)　感情这是复活的必要代价呀
+- [047 · 00:03](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=3)　上回说到，孙策以玉玺为代价
+- [047 · 00:06](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=6)　从袁术这里复活了亡灵骑士祖茂
+
+### 个人任务脱离轮回（观众猜想）
+
+[关联剧情观测](../observations/README.md#个人任务脱离轮回观众猜想)
+
+- [re02 · 13:26](https://www.bilibili.com/video/BV17PG46BEer/?t=806)　那这里就不得不提到有些诸公提出的猜想
+- [re02 · 13:30](https://www.bilibili.com/video/BV17PG46BEer/?t=810)　可能只能通过达成个人任务来脱身
+- [re02 · 13:36](https://www.bilibili.com/video/BV17PG46BEer/?t=816)　在下一轮回他们就不会再加入了
+- [re02 · 13:38](https://www.bilibili.com/video/BV17PG46BEer/?t=818)　只会留有一些残影烙印来维持最基本的历史进程
+- [re02 · 13:42](https://www.bilibili.com/video/BV17PG46BEer/?t=822)　表现为只有名字被提及
+- [re02 · 14:07](https://www.bilibili.com/video/BV17PG46BEer/?t=847)　他也完成了，所以脱身了

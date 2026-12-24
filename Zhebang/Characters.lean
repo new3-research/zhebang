@@ -66,6 +66,12 @@ def result (e : Effects) : Passive → Prop
 
 def Triggers (active : Passive → Prop) (e : Effects) := ∀ p, active p → result e p
 
+theorem yijueSafe {active e} (h : Triggers active e) (y : active .yijue) :
+    e.unharmed := h .yijue y
+
+theorem residenceGrowth {active e} (h : Triggers active e) (r : active .residence) :
+    e.morePeople := h .residence r
+
 def afterRound (s : Settlement.Stack) (loss : Bool) :=
   Settlement.add false s (if loss then 1 else 0)
 

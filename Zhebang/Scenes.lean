@@ -74,8 +74,9 @@ theorem indistinguishable : selectable true false = selectable false true ∧
     selectable true false = false := ⟨rfl,rfl⟩
 
 -- 零帧起手约束播放帧，时间删除改变原剧情时间。两者可以共存。
+def instantCue (scene : Narrative.Cut) (c : Nat) := scene.frame (c+1) = c+1
 theorem songAtCut (c gap : Nat) : ∃ scene : Narrative.Cut, Narrative.Seamless scene ∧
-    scene.frame (c+1) = c+1 ∧ scene.day (c+1) = scene.day c + gap + 1 :=
+    instantCue scene c ∧ scene.day (c+1) = scene.day c + gap + 1 :=
   ⟨⟨id,sourceTime (c+1) gap⟩,fun _ => rfl,rfl,jump c gap⟩
 
 end Zhebang.Scenes

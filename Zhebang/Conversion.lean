@@ -35,7 +35,8 @@ theorem locked (p : Persona) (n : Nat) : play (erode p) n = ⟨loyal,true⟩ := 
   | succ n ih => rw [play,ih]; rfl
 
 -- #exchange 048 1820 交换双方身份牌与荀彧单人切换分开。
-theorem swapPair (a b : Role) : Prod.swap (Prod.swap (a,b)) = (a,b) := rfl
+def exchangeRoles (p : Role × Role) := Prod.swap p
+theorem swapPair (a b : Role) : exchangeRoles (exchangeRoles (a,b)) = (a,b) := rfl
 
 -- #fuel 210 2027 #enough 210 2030 #output 210 2032 #together 211 0240
 -- #consume 282 0006 #weak 283 0517 #reverse 269 0138 #pairing 269 0148
@@ -70,7 +71,8 @@ theorem separatePools :
   omega
 
 -- #pledge 269 0619 #redeem 269 0620 只对偶数规模解释一半。
-theorem halfToken (n : Nat) : (2*n)/2 = n := by omega
+def redeemHalf (army : Nat) := army / 2
+theorem halfToken (n : Nat) : redeemHalf (2*n) = n := by unfold redeemHalf; omega
 
 -- #threeDays 138 0442 #threeYears 138 0453 三次上限与计量单位无关。
 def Capped (active : Nat → Prop) := ∀ n, active n → n ≤ 3

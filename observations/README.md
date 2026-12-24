@@ -1,6 +1,6 @@
 # 剧情观测库
 
-310 条观测 · 关联 189/189 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+354 条观测 · 关联 233/233 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -202,7 +202,7 @@
 
 ### 星夜不能处决
 
-[折棒原话](../theories/README.md#星夜不能处决) · [`Narrative.Night`](../Zhebang/Narrative.lean#L69)
+[折棒原话](../theories/README.md#星夜不能处决) · [`Narrative.Night`](../Zhebang/Narrative.lean#L71)
 
 - [obs-068-41](scenes.md#obs-068-41)　董承下令先锁起来，天明处死。折棒随即交代下人逃走。
 
@@ -228,7 +228,7 @@
 
 ### 诸葛亮的人体炼成术
 
-[折棒原话](../theories/README.md#诸葛亮的人体炼成术) · [`Conversion.CanMake`](../Zhebang/Conversion.lean#L51)
+[折棒原话](../theories/README.md#诸葛亮的人体炼成术) · [`Conversion.CanMake`](../Zhebang/Conversion.lean#L52)
 
 - [obs-210-503](scenes.md#obs-210-503)　谈到益州粮械取用不尽，紧接着报出兵马不下百万。
 - [obs-211-78](scenes.md#obs-211-78)　司马懿建议联合孙权攻荆襄、事后平分。折棒指出汉中之战尚未开打，曹营已经在考虑联吴。
@@ -403,7 +403,7 @@
 
 ### 半人马华雄
 
-[折棒原话](../theories/README.md#半人马华雄) · [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L60)
+[折棒原话](../theories/README.md#半人马华雄) · [`Narrative.EcologyLaws`](../Zhebang/Narrative.lean#L62)
 
 - [obs-008-277](scenes.md#obs-008-277)　关羽的刀朝马捅过去，下一个镜头倒下的却是华雄。折棒质疑两个镜头如何接上。
 - [obs-re08-499](scenes.md#obs-re08-499)　二周目回到关羽出城斩华雄的段落，折棒沿用第一遍对华雄的称呼。
@@ -462,7 +462,7 @@
 
 ### 对话无缝衔接
 
-[折棒原话](../theories/README.md#对话无缝衔接) · [`Narrative.Seamless`](../Zhebang/Narrative.lean#L33)
+[折棒原话](../theories/README.md#对话无缝衔接) · [`Narrative.Seamless`](../Zhebang/Narrative.lean#L35)
 
 - [obs-081-82](scenes.md#obs-081-82)　谈到关张为何停在古城，话音刚落到要问大哥刘备，马上就有人报刘备来访。
 
@@ -475,7 +475,7 @@
 
 ### 一提酒就忘事
 
-[折棒原话](../theories/README.md#一提酒就忘事) · [`Narrative.Attention`](../Zhebang/Narrative.lean#L25)
+[折棒原话](../theories/README.md#一提酒就忘事) · [`Narrative.Attention`](../Zhebang/Narrative.lean#L27)
 
 - [obs-072-464](scenes.md#obs-072-464)　关羽问张辽是来争斗还是相助，张辽说来共谋一醉，关羽马上接话说正渴着。
 
@@ -1327,3 +1327,313 @@
 [折棒原话](../theories/README.md#曹操陈宫同行也有时差吗) · [`ClockCases.escape`](../Zhebang/ClockCases.lean#L27)
 
 - [obs-re06-407](scenes.md#obs-re06-407)　陈宫说昨天救了曹操，折棒回引曹操关于两天两夜未进食的说法。
+
+## 信息与世界机制
+
+### 诚实大厅
+
+[折棒原话](../theories/README.md#诚实大厅) · [`Narrative.Honest`](../Zhebang/Narrative.lean#L23)
+
+- [obs-111-24](scenes.md#obs-111-24)　双方会谈直言荆州失守会危及江东，彼此的利害都摆在台面上。
+
+## 天意与灵魂锁链
+
+### 天意小纸条
+
+[折棒原话](../theories/README.md#天意小纸条) · [`Narrative.Decoder`](../Zhebang/Narrative.lean#L13)
+
+- [obs-263-19](scenes.md#obs-263-19)　谈到街亭守将时，诸葛亮提及司马懿与张郃的才能，折棒对照先前南郡的例子。
+
+## 曹氏兵法与胜负
+
+### 士兵随时转职骑兵
+
+[折棒原话](../theories/README.md#士兵随时转职骑兵) · [`Claims.Character`](../Zhebang/Claims.lean#L34)
+
+- [obs-034-195](scenes.md#obs-034-195)　吕布麾下被称作八千铁骑，折棒注意到兵种变化。
+
+### 连败触发保底机制
+
+[折棒原话](../theories/README.md#连败触发保底机制) · [`Settlement.Deadline`](../Zhebang/Settlement.lean#L7)
+
+- [obs-111-11](scenes.md#obs-111-11)　卧龙分析刘备再战只是败上加败，折棒在回顾连败时提到保底。
+
+## 信息与世界机制
+
+### 生死不明那就是死了
+
+[折棒原话](../theories/README.md#生死不明那就是死了) · [`Settlement.presumedAlive`](../Zhebang/Settlement.lean#L53)
+
+- [obs-093-220](scenes.md#obs-093-220)　曹操谈论孙权时跳过了尚无确切死讯的孙策。
+
+## 人物与化身
+
+### 梦中杀人专属触发者
+
+[折棒原话](../theories/README.md#梦中杀人专属触发者) · [`Narrative.Exclusive`](../Zhebang/Narrative.lean#L50)
+
+- [obs-283-529](scenes.md#obs-283-529)　司马懿尚在睡梦中，折棒认出曾两次触发曹操梦中杀人情节的演员。
+
+## 曹氏兵法与胜负
+
+### 陈仓十五日耐久倒计时
+
+[折棒原话](../theories/README.md#陈仓十五日耐久倒计时) · [`Claims.remaining`](../Zhebang/Claims.lean#L43)
+
+- [obs-268-214](scenes.md#obs-268-214)　议论陈仓能否守住时，折棒按已经消耗十四天的说法回算。
+
+### 司马懿帅旗击退三十里
+
+[折棒原话](../theories/README.md#司马懿帅旗击退三十里) · [`Claims.displacement`](../Zhebang/Claims.lean#L50)
+
+- [obs-270-259](scenes.md#obs-270-259)　魏军在山岗插旗布阵，折棒提到蜀军被迫后退三十里。
+
+## 人物与化身
+
+### 薛定谔的吕布与周瑜
+
+[折棒原话](../theories/README.md#薛定谔的吕布与周瑜) · [`Characters.Variable`](../Zhebang/Characters.lean#L47)
+
+- [obs-034-188](scenes.md#obs-034-188)　剧中人物称赞吕布是猛将，折棒比较此前对他的不同评价。
+
+### 主角团换皮权
+
+[折棒原话](../theories/README.md#主角团换皮权) · [`Characters.Skin`](../Zhebang/Characters.lean#L21)
+
+- [obs-091-377](scenes.md#obs-091-377)　折棒对比武将铠甲造型，指出多数人只有一套装扮。
+
+### 周仓双开与青龙刀变身器
+
+[折棒原话](../theories/README.md#周仓双开与青龙刀变身器) · [`Characters.Transform`](../Zhebang/Characters.lean#L26)
+
+- [obs-220-102](scenes.md#obs-220-102)　关羽紧握青龙刀，周仓一时拿不到刀。
+
+### 谋关羽锁定技义绝
+
+[折棒原话](../theories/README.md#谋关羽锁定技义绝) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-151-11](scenes.md#obs-151-11)　黄忠中了关羽拖刀计，自认落败却保住性命。
+
+### 皇叔入住人丁兴旺
+
+[折棒原话](../theories/README.md#皇叔入住人丁兴旺) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-164-409](scenes.md#obs-164-409)　江东一方称皇叔入住能使东吴人丁兴旺。
+
+### 孙权凡战必败帮陆逊叠哀兵
+
+[折棒原话](../theories/README.md#孙权凡战必败帮陆逊叠哀兵) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+
+- [obs-244-346](scenes.md#obs-244-346)　吴军谈主公在与不在大不相同，折棒将孙权到场与陆逊积累败绩联系起来。
+
+### 司马懿金身无敌
+
+[折棒原话](../theories/README.md#司马懿金身无敌) · [`Characters.Full`](../Zhebang/Characters.lean#L86)
+
+- [obs-287-239](scenes.md#obs-287-239)　伏兵在山上喊杀却没有冲下来，折棒比较水火、刀枪和金身三种免疫说法。
+
+## 天意与灵魂锁链
+
+### 天意之雨必毁装备
+
+[折棒原话](../theories/README.md#天意之雨必毁装备) · [`Cycles.Rain`](../Zhebang/Cycles.lean#L85)
+
+- [obs-275-58](scenes.md#obs-275-58)　曹爽看破计策仍未保住装备，折棒把损失归于雨。
+
+## 人物与化身
+
+### 战后强行交换身份牌
+
+[折棒原话](../theories/README.md#战后强行交换身份牌) · [`Conversion.exchangeRoles`](../Zhebang/Conversion.lean#L38)
+
+- [obs-048-477](scenes.md#obs-048-477)　折棒回顾同一方战败后被改称为贼的情形。
+
+## 曹氏兵法与胜负
+
+### 兵符为质兑换一半人马
+
+[折棒原话](../theories/README.md#兵符为质兑换一半人马) · [`Conversion.redeemHalf`](../Zhebang/Conversion.lean#L74)
+
+- [obs-269-206](scenes.md#obs-269-206)　剧中要求留下兵符为质，折棒指出相应兵马只交一半。
+
+### 大魏亡灵复活术
+
+[折棒原话](../theories/README.md#大魏亡灵复活术) · [`Conversion.Unlimited`](../Zhebang/Conversion.lean#L64)
+
+- [obs-282-491](scenes.md#obs-282-491)　为司马懿筹集军粮时仍有资源压力，折棒将缺粮和兵马补充作比较。
+
+## 天意与灵魂锁链
+
+### 玉玺伪人赵范
+
+[折棒原话](../theories/README.md#玉玺伪人赵范) · [`Relics.Zhao`](../Zhebang/Relics.lean#L15)
+
+- [obs-149-355](scenes.md#obs-149-355)　折棒追问桂阳太守赵范为何如此效忠曹操，另谈到他的印绶。
+
+### 神器谱公示与专属声效
+
+[折棒原话](../theories/README.md#神器谱公示与专属声效) · [`Relics.Registry`](../Zhebang/Relics.lean#L40)
+
+- [obs-re02-267](scenes.md#obs-re02-267)　人物称眼前质朴的刀是当世第一宝刀，折棒追问如何辨认神器。
+
+### 鲁肃短暂回光返照
+
+[折棒原话](../theories/README.md#鲁肃短暂回光返照) · [`Relics.Rally`](../Zhebang/Relics.lean#L63)
+
+- [obs-196-428](scenes.md#obs-196-428)　折棒比较鲁肃关键时刻的表现与受侵蚀时的状态。
+
+### 饮酒抵抗天意侵蚀
+
+[折棒原话](../theories/README.md#饮酒抵抗天意侵蚀) · [`Relics.Buff`](../Zhebang/Relics.lean#L50)
+
+- [obs-236-94](scenes.md#obs-236-94)　有人说饮酒强身健体，折棒提到人物频繁痛饮。
+
+### 三锦囊与天意插手
+
+[折棒原话](../theories/README.md#三锦囊与天意插手) · [`Relics.Bags`](../Zhebang/Relics.lean#L85)
+
+- [obs-169-98](scenes.md#obs-169-98)　折棒回顾诸葛亮留下三个锦囊及刘备最终返回的经过。
+
+### 诸葛亮临时言灵术
+
+[折棒原话](../theories/README.md#诸葛亮临时言灵术) · [`Signals.Temporary`](../Zhebang/Signals.lean#L49)
+
+- [obs-259-362](scenes.md#obs-259-362)　王朗与诸葛亮隔阵对话后身亡，折棒质疑他能否听清。
+
+### 天意侵蚀现实
+
+[折棒原话](../theories/README.md#天意侵蚀现实) · [`Signals.Spill`](../Zhebang/Signals.lean#L56)
+
+- [obs-234-407](scenes.md#obs-234-407)　折棒指出有人把剧中征税说法当成历史转述。
+
+## 信息与世界机制
+
+### 功劳自动结算给大将军曹真
+
+[折棒原话](../theories/README.md#功劳自动结算给大将军曹真) · [`Fate.Transfer`](../Zhebang/Fate.lean#L91)
+
+- [obs-267-21](scenes.md#obs-267-21)　司马家谈胜了功劳全归曹真，败了罪过却归父亲。
+
+## 曹氏兵法与胜负
+
+### 光学隐身机制
+
+[折棒原话](../theories/README.md#光学隐身机制) · [`Regions.visible`](../Zhebang/Regions.lean#L74)
+
+- [obs-271-113](scenes.md#obs-271-113)　孙礼现身叫阵，折棒谈到此前没有发现藏兵。
+
+## 人物与化身
+
+### 曹植醉酒护体
+
+[折棒原话](../theories/README.md#曹植醉酒护体) · [`Scenes.Rules`](../Zhebang/Scenes.lean#L33)
+
+- [obs-226-242](scenes.md#obs-226-242)　七步诗情节中曹植向曹丕认罪愿受罚，折棒对照醉酒状态。
+
+## 轮回与周目
+
+### 周目记忆令成语提前出现
+
+[折棒原话](../theories/README.md#周目记忆令成语提前出现) · [`Echoes.debut`](../Zhebang/Echoes.lean#L64)
+
+- [obs-re02-379](scenes.md#obs-re02-379)　折棒比较刮目相看在本剧情境与孙权劝学中的出现时间。
+
+### 玉玺换祖茂复活
+
+[折棒原话](../theories/README.md#玉玺换祖茂复活) · [`Echoes.Revival`](../Zhebang/Echoes.lean#L68)
+
+- [obs-047-2](scenes.md#obs-047-2)　孙策向袁术要回四人，名单中包括祖茂。
+
+## 人物与化身
+
+### 孙权墓前制衡
+
+[折棒原话](../theories/README.md#孙权墓前制衡) · [`Echoes.Visit`](../Zhebang/Echoes.lean#L75)
+
+- [obs-239-149](scenes.md#obs-239-149)　孙权在鲁肃墓前说话，随后张昭出现。
+
+### 西凉军卸载汉化补丁
+
+[折棒原话](../theories/README.md#西凉军卸载汉化补丁) · [`Traits.Patch`](../Zhebang/Traits.lean#L74)
+
+- [obs-204-29](scenes.md#obs-204-29)　诸葛亮换了两条小辫的造型，折棒联系到西凉军装扮。
+
+### 靠血条颜色辨敌我
+
+[折棒原话](../theories/README.md#靠血条颜色辨敌我) · [`Traits.Colors`](../Zhebang/Traits.lean#L78)
+
+- [obs-209-420](scenes.md#obs-209-420)　折棒发现双方盔甲样式一样，追问如何区分敌我。
+
+### 黄忠魏延瞬移至东吴
+
+[折棒原话](../theories/README.md#黄忠魏延瞬移至东吴) · [`Abilities.cited`](../Zhebang/Abilities.lean#L31)
+
+- [obs-168-391](scenes.md#obs-168-391)　前面刚说调黄忠出城，镜头一转两人已在东吴埋伏。
+
+### 姜维的共情能力
+
+[折棒原话](../theories/README.md#姜维的共情能力) · [`Abilities.cited`](../Zhebang/Abilities.lean#L31)
+
+- [obs-277-410](scenes.md#obs-277-410)　姜维刚投蜀便为蜀军取胜而激动。
+
+### 赵云倒地金身
+
+[折棒原话](../theories/README.md#赵云倒地金身) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L34)
+
+- [obs-148-506](scenes.md#obs-148-506)　赵云倒地后对手没有趁机将他杀死。
+
+## 信息与世界机制
+
+### 曹叡带军走传送门
+
+[折棒原话](../theories/README.md#曹叡带军走传送门) · [`Abilities.cited`](../Zhebang/Abilities.lean#L31)
+
+- [obs-258-418](scenes.md#obs-258-418)　雍凉守军担心兵少时曹叡带军赶到，随后传令接驾。
+
+## 人物与化身
+
+### 静姝青春永驻
+
+[折棒原话](../theories/README.md#静姝青春永驻) · [`Traits.Normal`](../Zhebang/Traits.lean#L31)
+
+- [obs-289-179](scenes.md#obs-289-179)　折棒从司马懿初见静姝算起约二十八年，比较镜头中的外貌。
+
+## 信息与世界机制
+
+### 天子贬值论
+
+[折棒原话](../theories/README.md#天子贬值论) · [`Claims.Depreciates`](../Zhebang/Claims.lean#L6)
+
+- [obs-232-367](scenes.md#obs-232-367)　折棒回放郭嘉谈主公手中天子还有何用，再比较只剩曹丕称帝的情形。
+
+## 曹氏兵法与胜负
+
+### 坐观成败者一定获胜吗
+
+[折棒原话](../theories/README.md#坐观成败者一定获胜吗) · [`Claims.Spectator`](../Zhebang/Claims.lean#L20)
+
+- [obs-239-442](scenes.md#obs-239-442)　司马懿预判陛下最终获胜，折棒质疑魏军如何取得荆州。
+
+## 天意与灵魂锁链
+
+### 接触玉玺后产生称帝欲望
+
+[折棒原话](../theories/README.md#接触玉玺后产生称帝欲望) · [`Providence.Influence`](../Zhebang/Providence.lean#L31)
+
+- [obs-228-275](scenes.md#obs-228-275)　折棒回顾多人接触玉玺后想称帝的现象。
+
+## 信息与世界机制
+
+### 关羽之歌零帧起手
+
+[折棒原话](../theories/README.md#关羽之歌零帧起手) · [`Scenes.instantCue`](../Zhebang/Scenes.lean#L77)
+
+- [obs-166-174](scenes.md#obs-166-174)　折棒对比关羽之歌的开头和小乔之歌的前奏。
+
+## 轮回与周目
+
+### 个人任务脱离轮回（观众猜想）
+
+[折棒原话](../theories/README.md#个人任务脱离轮回观众猜想) · [`Echoes.Quest`](../Zhebang/Echoes.lean#L33)
+
+- [obs-re02-344](scenes.md#obs-re02-344)　折棒谈到有的人只剩名字被提到，并转述观众对此的解释。
