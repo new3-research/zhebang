@@ -49,7 +49,7 @@ def render():
             if episode != ep or track not in ('原片', '折棒') or not quote or not url.startswith('https://www.bilibili.com/video/'):
                 raise ValueError((ep, line))
             evidence.append((ep, line, time, track, number, quote, oid, titles, url))
-        source = f'[{ep} · {scene[0][1][:8]}]({scene[0][-1]}) · [双轨字幕 L{a}–{b}]({base}/data/{ep}/context.tsv?plain=1#L{a}-L{b})'
+        source = f'[{ep} · {scene[0][1][:8]}]({scene[0][-1]}) · [双轨字幕 L{a}–{b}]({base}/{ep}/context.tsv?plain=1#L{a}-L{b})'
         names = titles.split('|')
         if len(set(names)) != len(names):
             raise ValueError(ref)
