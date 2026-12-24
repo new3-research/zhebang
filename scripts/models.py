@@ -62,7 +62,7 @@ def render():
            '点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。', '',
            '证明只在对应条件下成立。不同期的猜想可以分别检验，不能默认它们同时成立。']
     previous = None
-    for title, group in groups.items():
+    for title, group in sorted(groups.items(), key=lambda item: item[1]):
         if group != previous:
             out.extend(['', '## '+group, '', '| 原理论 | 定义 | 代表定理 | 形式化范围 |',
                         '|---|---|---|---|'])

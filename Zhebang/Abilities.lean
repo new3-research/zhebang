@@ -14,7 +14,7 @@ open People
 -- #caoRen 140 1635 #huangGai 113 0029 #caiElo 020 0003
 -- #xiaoMusic 264 0241 #ganDrink 282 0013
 inductive Ability
-  | instant | portal | hearing | sight | empathy | shield | erosion | inspiration
+  | instant | portal | hearing | sight | empathy | shield | erosion | inspiration | weather | music
   deriving DecidableEq
 
 def evidence : Ability → List String
@@ -26,6 +26,8 @@ def evidence : Ability → List String
   | .empathy => ["jiangFeel","empathy"]
   | .shield => ["zhaoGold","full"]
   | .erosion => ["maChao","chuErode","liErode","excess","aging"]
+  | .weather => ["weather", "weatherCompare"]
+  | .music => ["xiaoMusic"]
   | .inspiration => ["sharing","note"]
 
 def cited (p : Profile) (a : Ability) :=
@@ -50,7 +52,13 @@ theorem sharedHearing : cited «许攸» .hearing ∧ cited «马谡» .hearing 
 theorem multiple : cited «姜维» .instant ∧ cited «姜维» .empathy ∧
     attributed «姜维» .sight .conjecture := by decide
 
-theorem differentReadings : attributed «许褚» .erosion .conjecture ∧
+theorem differentReadings : attributed «李严» .erosion .conjecture ∧
+    attributed «许褚» .erosion .conjecture ∧
     attributed «司马懿» .erosion .observation := by decide
+
+theorem forecast : attributed «徐庶» .weather .observation := by decide
+theorem lastVisit : cited «刘禅» .inspiration ∧ Cast.linked «诸葛亮» "sharing" := by decide
+theorem musicShield : attributed «小乔» .music .conjecture := by decide
+theorem rescue : cited «许褚» .instant := by decide
 
 end Zhebang.Abilities

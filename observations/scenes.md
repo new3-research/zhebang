@@ -34,6 +34,14 @@
 
 关联理论　[半人马华雄](README.md#半人马华雄)
 
+### obs-011-113
+
+[011 · 00:03:56](https://www.bilibili.com/video/BV1qGDCYHEHi/?t=236) · [双轨字幕 L113–124](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/011/context.tsv?plain=1#L113-L124) · 转述
+
+孙坚听儿子献策后谈江东大业，折棒把诸侯称为十八路反贼。
+
+关联理论　[十八路反贼](README.md#十八路反贼)
+
 ### obs-012-324
 
 [012 · 00:10:54](https://www.bilibili.com/video/BV155mpYUEB4/?t=654) · [双轨字幕 L324–327](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/012/context.tsv?plain=1#L324-L327) · 台词
@@ -882,6 +890,14 @@
 
 关联理论　[冀州府的三种含义](README.md#冀州府的三种含义) · [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
 
+### obs-093-98
+
+[093 · 00:03:17](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=197) · [双轨字幕 L98–109](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/093/context.tsv?plain=1#L98-L109) · 转述
+
+许褚先关心荀彧，折棒对比后期态度的变化。
+
+关联理论　[许褚与李严疑受天意侵蚀](README.md#许褚与李严疑受天意侵蚀)
+
 ### obs-093-220
 
 [093 · 00:08:32](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=512) · [双轨字幕 L220–231](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/093/context.tsv?plain=1#L220-L231) · 转述
@@ -937,6 +953,14 @@
 徐庶说刘备驻新野刚刚一年。
 
 关联理论　[新野与荆州府的时间流速不同](README.md#新野与荆州府的时间流速不同)
+
+### obs-096-477
+
+[096 · 00:18:47](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1127) · [双轨字幕 L477–488](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/096/context.tsv?plain=1#L477-L488) · 转述
+
+徐庶结合降雨时间推算曹军到来日期。
+
+关联理论　[徐庶的天气预报能力](README.md#徐庶的天气预报能力)
 
 ### obs-096-540
 
@@ -1105,6 +1129,22 @@
 折棒回述周瑜吐血倒地，醒后感叹人算不如天算。两岸时间被同步是他对这段反应的解释。
 
 关联理论　[隔江两岸的时间流速](README.md#隔江两岸的时间流速) · [天意把曹操的十一月同步给江东](README.md#天意把曹操的十一月同步给江东)
+
+### obs-126-291
+
+[126 · 00:11:51](https://www.bilibili.com/video/BV17DKqzvEPf/?t=711) · [双轨字幕 L291–302](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/126/context.tsv?plain=1#L291-L302) · 转述
+
+华容道议论由谁伏击曹操，折棒指出各方顾忌杀曹后的报复。
+
+关联理论　[仇恨锁定击杀者还是收留者](README.md#仇恨锁定击杀者还是收留者)
+
+### obs-127-42
+
+[127 · 00:01:05](https://www.bilibili.com/video/BV18P3AzqEVP/?t=65) · [双轨字幕 L42–53](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/127/context.tsv?plain=1#L42-L53) · 转述
+
+折棒说观众只能听见蛐蛐声，马谡却能听到远处动静。
+
+关联理论　[马谡顺风耳](README.md#马谡顺风耳)
 
 ### obs-127-186
 
@@ -1530,6 +1570,14 @@
 
 关联理论　[马超在渭水北岸等曹操](README.md#马超在渭水北岸等曹操)
 
+### obs-187-10
+
+[187 · 00:00:11](https://www.bilibili.com/video/BV1cGsSzdEfi/?t=11) · [双轨字幕 L10–21](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/187/context.tsv?plain=1#L10-L21) · 转述
+
+曹操遭到追赶，许褚出现在身前拦下追兵。
+
+关联理论　[许褚飞雷神救曹操](README.md#许褚飞雷神救曹操)
+
 ### obs-189-353
 
 [189 · 00:13:49](https://www.bilibili.com/video/BV1M81uB9EGA/?t=829) · [双轨字幕 L353–356](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/189/context.tsv?plain=1#L353-L356) · 台词
@@ -1945,6 +1993,14 @@
 折棒回放孙权的话，董卓想让自己做女婿，这样爹爹就成了董卓的奴才。
 
 关联理论　[女婿与奴隶契约](README.md#女婿与奴隶契约)
+
+### obs-230-40
+
+[230 · 00:00:57](https://www.bilibili.com/video/BV1N2zJBcEJ4/?t=57) · [双轨字幕 L40–51](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/230/context.tsv?plain=1#L40-L51) · 转述
+
+刘协自刎未成，之后仍能出言讥讽。
+
+关联理论　[刘协禅位前受天意保护](README.md#刘协禅位前受天意保护)
 
 ### obs-231-226
 
@@ -2362,6 +2418,14 @@
 
 关联理论　[街亭忽近忽远](README.md#街亭忽近忽远)
 
+### obs-264-54
+
+[264 · 00:02:26](https://www.bilibili.com/video/BV1PWXvBuE3K/?t=146) · [双轨字幕 L54–65](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/264/context.tsv?plain=1#L54-L65) · 转述
+
+折棒在诸葛亮弹琴时回顾小乔以琴声约束周瑜的情节。
+
+关联理论　[小乔镇魂曲压制周瑜水火无敌](README.md#小乔镇魂曲压制周瑜水火无敌)
+
 ### obs-267-21
 
 [267 · 00:00:18](https://www.bilibili.com/video/BV124SXBEE5k/?t=18) · [双轨字幕 L21–32](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/267/context.tsv?plain=1#L21-L32) · 转述
@@ -2489,6 +2553,14 @@
 刘禅叮嘱诸葛亮保重身体，提到这十年下来。
 
 关联理论　[按成都时间北伐十年](README.md#按成都时间北伐十年)
+
+### obs-279-190
+
+[279 · 00:06:46](https://www.bilibili.com/video/BV1gw9xBxEWd/?t=406) · [双轨字幕 L190–201](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/279/context.tsv?plain=1#L190-L201) · 转述
+
+刘禅说相父已经老了，怕再也见不到他。
+
+关联理论　[刘禅与诸葛亮共感天意](README.md#刘禅与诸葛亮共感天意)
 
 ### obs-282-491
 

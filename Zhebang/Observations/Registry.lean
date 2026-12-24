@@ -1542,6 +1542,48 @@ def theory_Echoes_distinct : Theory :=
     ⟨⟨"re02", 354, 354, "00:13:42,800", "https://www.bilibili.com/video/BV17PG46BEer/?t=822"⟩, "表现为只有名字被提及"⟩,
     ⟨⟨"re02", 365, 365, "00:14:07,000", "https://www.bilibili.com/video/BV17PG46BEer/?t=847"⟩, "他也完成了，所以脱身了"⟩]⟩
 
+def theory_Cycles_beforeAbdication : Theory :=
+  ⟨"刘协禅位前受天意保护", ``Zhebang.Cycles.Script, ``Zhebang.Cycles.beforeAbdication,
+   [⟨⟨"230", 46, 46, "00:01:12,800", "https://www.bilibili.com/video/BV1N2zJBcEJ4/?t=72"⟩, "天意绝不会让刘协死在禅位之前"⟩]⟩
+
+def theory_Assembly_notMember : Theory :=
+  ⟨"十八路反贼", ``Zhebang.Assembly.League, ``Zhebang.Assembly.notMember,
+   [⟨⟨"007", 303, 303, "00:11:08,400", "https://www.bilibili.com/video/BV1ooSqYPEt5/?t=668"⟩, "当然新三国里面是18路反贼会盟"⟩,
+    ⟨⟨"011", 119, 119, "00:04:11,200", "https://www.bilibili.com/video/BV1qGDCYHEHi/?t=251"⟩, "18路反贼名不虚传"⟩,
+    ⟨⟨"047", 275, 275, "00:09:41,600", "https://www.bilibili.com/video/BV1C7wWeiEAy/?t=581"⟩, "所以你看，新三国真就是全员反贼"⟩]⟩
+
+def theory_Settlement_conflict : Theory :=
+  ⟨"仇恨锁定击杀者还是收留者", ``Zhebang.Settlement.UniqueBlame, ``Zhebang.Settlement.conflict,
+   [⟨⟨"126", 297, 297, "00:12:05,600", "https://www.bilibili.com/video/BV17DKqzvEPf/?t=725"⟩, "仇恨强行锁定在击杀者身上"⟩,
+    ⟨⟨"236", 120, 120, "00:05:41,800", "https://www.bilibili.com/video/BV1eeFMzwELk/?t=341"⟩, "范疆张达斩杀了张飞之后投靠东吴"⟩,
+    ⟨⟨"236", 121, 121, "00:05:45,400", "https://www.bilibili.com/video/BV1eeFMzwELk/?t=345"⟩, "所以张飞就是孙权害死的"⟩]⟩
+
+def theory_Abilities_forecast : Theory :=
+  ⟨"徐庶的天气预报能力", ``Zhebang.Abilities.attributed, ``Zhebang.Abilities.forecast,
+   [⟨⟨"096", 483, 483, "00:18:56,400", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1136"⟩, "我觉得你徐庶这天气预报的能力"⟩,
+    ⟨⟨"096", 484, 484, "00:18:59,200", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1139"⟩, "比诸葛孔明厉害多了"⟩]⟩
+
+def theory_Abilities_lastVisit : Theory :=
+  ⟨"刘禅与诸葛亮共感天意", ``Zhebang.Abilities.cited, ``Zhebang.Abilities.lastVisit,
+   [⟨⟨"279", 196, 196, "00:07:51,800", "https://www.bilibili.com/video/BV1gw9xBxEWd/?t=471"⟩, "刘禅和诸葛亮都得到了一丝天意感召"⟩]⟩
+
+def theory_Abilities_musicShield : Theory :=
+  ⟨"小乔镇魂曲压制周瑜水火无敌", ``Zhebang.Abilities.attributed, ``Zhebang.Abilities.musicShield,
+   [⟨⟨"264", 60, 60, "00:02:41,200", "https://www.bilibili.com/video/BV1PWXvBuE3K/?t=161"⟩, "当年小乔就是凭这一手绝技"⟩]⟩
+
+def theory_Abilities_differentReadings : Theory :=
+  ⟨"许褚与李严疑受天意侵蚀", ``Zhebang.Abilities.attributed, ``Zhebang.Abilities.differentReadings,
+   [⟨⟨"093", 104, 104, "00:03:31,000", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=211"⟩, "可能许褚也被天意侵蚀了"⟩,
+    ⟨⟨"277", 334, 334, "00:11:32,800", "https://www.bilibili.com/video/BV1Zpo9BxEwB/?t=692"⟩, "我看这李严就是被天意侵蚀了"⟩]⟩
+
+def theory_Abilities_rescue : Theory :=
+  ⟨"许褚飞雷神救曹操", ``Zhebang.Abilities.cited, ``Zhebang.Abilities.rescue,
+   [⟨⟨"187", 16, 16, "00:00:18,200", "https://www.bilibili.com/video/BV1cGsSzdEfi/?t=18"⟩, "许褚一个飞雷神闪现到曹操面前"⟩]⟩
+
+def theory_Abilities_sharedHearing : Theory :=
+  ⟨"马谡顺风耳", ``Zhebang.Abilities.cited, ``Zhebang.Abilities.sharedHearing,
+   [⟨⟨"127", 48, 48, "00:01:20,600", "https://www.bilibili.com/video/BV18P3AzqEVP/?t=80"⟩, "毕竟马谡有顺风耳神功"⟩]⟩
+
 
 def allTheories : List Theory := [
   theory_Atlas_visits,
@@ -1776,7 +1818,16 @@ def allTheories : List Theory := [
   theory_Claims_twoObservers,
   theory_Providence_noAmbition,
   theory_Scenes_songAtCut,
-  theory_Echoes_distinct]
+  theory_Echoes_distinct,
+  theory_Cycles_beforeAbdication,
+  theory_Assembly_notMember,
+  theory_Settlement_conflict,
+  theory_Abilities_forecast,
+  theory_Abilities_lastVisit,
+  theory_Abilities_musicShield,
+  theory_Abilities_differentReadings,
+  theory_Abilities_rescue,
+  theory_Abilities_sharedHearing]
 
 def obs_043_190 : Observation :=
   ⟨"obs-043-190", ⟨"043", 190, 191, "00:06:43,600", "https://www.bilibili.com/video/BV1ujcGeyEr5/?t=403"⟩, .dialogue,
@@ -4277,6 +4328,69 @@ def obs_re02_344 : Observation :=
    [],
    [theory_Echoes_distinct]⟩
 
+def obs_230_40 : Observation :=
+  ⟨"obs-230-40", ⟨"230", 40, 51, "00:00:57,400", "https://www.bilibili.com/video/BV1N2zJBcEJ4/?t=57"⟩, .commentary,
+   "刘协自刎未成，之后仍能出言讥讽。",
+   ⟨.commentary, .other ⟨"刘协", "场景回顾", "刘协自刎未成，之后仍能出言讥讽。"⟩⟩,
+   [],
+   [theory_Cycles_beforeAbdication]⟩
+
+def obs_011_113 : Observation :=
+  ⟨"obs-011-113", ⟨"011", 113, 124, "00:03:56,200", "https://www.bilibili.com/video/BV1qGDCYHEHi/?t=236"⟩, .commentary,
+   "孙坚听儿子献策后谈江东大业，折棒把诸侯称为十八路反贼。",
+   ⟨.commentary, .character ⟨"孙坚", "剧情表现", "孙坚听儿子献策后谈江东大业，折棒把诸侯称为十八路反贼。"⟩⟩,
+   [],
+   [theory_Assembly_notMember]⟩
+
+def obs_126_291 : Observation :=
+  ⟨"obs-126-291", ⟨"126", 291, 302, "00:11:51,600", "https://www.bilibili.com/video/BV17DKqzvEPf/?t=711"⟩, .commentary,
+   "华容道议论由谁伏击曹操，折棒指出各方顾忌杀曹后的报复。",
+   ⟨.commentary, .other ⟨"曹操", "场景回顾", "华容道议论由谁伏击曹操，折棒指出各方顾忌杀曹后的报复。"⟩⟩,
+   [],
+   [theory_Settlement_conflict]⟩
+
+def obs_096_477 : Observation :=
+  ⟨"obs-096-477", ⟨"096", 477, 488, "00:18:47,400", "https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1127"⟩, .commentary,
+   "徐庶结合降雨时间推算曹军到来日期。",
+   ⟨.commentary, .character ⟨"徐庶", "剧情表现", "徐庶结合降雨时间推算曹军到来日期。"⟩⟩,
+   [],
+   [theory_Abilities_forecast]⟩
+
+def obs_279_190 : Observation :=
+  ⟨"obs-279-190", ⟨"279", 190, 201, "00:06:46,400", "https://www.bilibili.com/video/BV1gw9xBxEWd/?t=406"⟩, .commentary,
+   "刘禅说相父已经老了，怕再也见不到他。",
+   ⟨.commentary, .other ⟨"刘禅", "场景回顾", "刘禅说相父已经老了，怕再也见不到他。"⟩⟩,
+   [],
+   [theory_Abilities_lastVisit]⟩
+
+def obs_264_54 : Observation :=
+  ⟨"obs-264-54", ⟨"264", 54, 65, "00:02:26,400", "https://www.bilibili.com/video/BV1PWXvBuE3K/?t=146"⟩, .commentary,
+   "折棒在诸葛亮弹琴时回顾小乔以琴声约束周瑜的情节。",
+   ⟨.commentary, .character ⟨"小乔", "剧情表现", "折棒在诸葛亮弹琴时回顾小乔以琴声约束周瑜的情节。"⟩⟩,
+   [],
+   [theory_Abilities_musicShield]⟩
+
+def obs_093_98 : Observation :=
+  ⟨"obs-093-98", ⟨"093", 98, 109, "00:03:17,200", "https://www.bilibili.com/video/BV1Um5dzZEEd/?t=197"⟩, .commentary,
+   "许褚先关心荀彧，折棒对比后期态度的变化。",
+   ⟨.commentary, .other ⟨"许褚", "场景回顾", "许褚先关心荀彧，折棒对比后期态度的变化。"⟩⟩,
+   [],
+   [theory_Abilities_differentReadings]⟩
+
+def obs_187_10 : Observation :=
+  ⟨"obs-187-10", ⟨"187", 10, 21, "00:00:11,600", "https://www.bilibili.com/video/BV1cGsSzdEfi/?t=11"⟩, .commentary,
+   "曹操遭到追赶，许褚出现在身前拦下追兵。",
+   ⟨.commentary, .character ⟨"许褚", "剧情表现", "曹操遭到追赶，许褚出现在身前拦下追兵。"⟩⟩,
+   [],
+   [theory_Abilities_rescue]⟩
+
+def obs_127_42 : Observation :=
+  ⟨"obs-127-42", ⟨"127", 42, 53, "00:01:05,800", "https://www.bilibili.com/video/BV18P3AzqEVP/?t=65"⟩, .commentary,
+   "折棒说观众只能听见蛐蛐声，马谡却能听到远处动静。",
+   ⟨.commentary, .character ⟨"马谡", "剧情表现", "折棒说观众只能听见蛐蛐声，马谡却能听到远处动静。"⟩⟩,
+   [],
+   [theory_Abilities_sharedHearing]⟩
+
 def all : List Observation := [
   obs_043_190,
   obs_043_196,
@@ -4631,6 +4745,15 @@ def all : List Observation := [
   obs_239_442,
   obs_228_275,
   obs_166_174,
-  obs_re02_344]
+  obs_re02_344,
+  obs_230_40,
+  obs_011_113,
+  obs_126_291,
+  obs_096_477,
+  obs_279_190,
+  obs_264_54,
+  obs_093_98,
+  obs_187_10,
+  obs_127_42]
 
 end Zhebang.Observations

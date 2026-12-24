@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 233 条说法 · 798 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 242 条说法 · 813 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -1558,6 +1558,39 @@
 - [289 · 07:41](https://www.bilibili.com/video/BV13ALz6BERn/?t=461)　青春永驻啊
 - [re01 · 03:31](https://www.bilibili.com/video/BV1DHG66YE1i/?t=211)　才真是青春永驻
 
+### 十八路反贼
+
+[关联剧情观测](../observations/README.md#十八路反贼)
+
+- [007 · 11:08](https://www.bilibili.com/video/BV1ooSqYPEt5/?t=668)　当然新三国里面是18路反贼会盟
+- [011 · 04:11](https://www.bilibili.com/video/BV1qGDCYHEHi/?t=251)　18路反贼名不虚传
+- [047 · 09:41](https://www.bilibili.com/video/BV1C7wWeiEAy/?t=581)　所以你看，新三国真就是全员反贼
+
+### 徐庶的天气预报能力
+
+[关联剧情观测](../observations/README.md#徐庶的天气预报能力)
+
+- [096 · 18:56](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1136)　我觉得你徐庶这天气预报的能力
+- [096 · 18:59](https://www.bilibili.com/video/BV1ZCLmzpEae/?t=1139)　比诸葛孔明厉害多了
+
+### 小乔镇魂曲压制周瑜水火无敌
+
+[关联剧情观测](../observations/README.md#小乔镇魂曲压制周瑜水火无敌)
+
+- [264 · 02:41](https://www.bilibili.com/video/BV1PWXvBuE3K/?t=161)　当年小乔就是凭这一手绝技
+
+### 许褚飞雷神救曹操
+
+[关联剧情观测](../observations/README.md#许褚飞雷神救曹操)
+
+- [187 · 00:18](https://www.bilibili.com/video/BV1cGsSzdEfi/?t=18)　许褚一个飞雷神闪现到曹操面前
+
+### 马谡顺风耳
+
+[关联剧情观测](../observations/README.md#马谡顺风耳)
+
+- [127 · 01:20](https://www.bilibili.com/video/BV18P3AzqEVP/?t=80)　毕竟马谡有顺风耳神功
+
 ## 信息与世界机制
 
 ### 二人密谋触发窃听
@@ -1706,6 +1739,14 @@
 
 - [058 · 01:19](https://www.bilibili.com/video/BV1xNN6e8EZF/?t=79)　这关羽之歌总是零帧起手
 - [166 · 06:53](https://www.bilibili.com/video/BV1RxpqzzEde/?t=413)　关羽之歌零帧起手
+
+### 仇恨锁定击杀者还是收留者
+
+[关联剧情观测](../observations/README.md#仇恨锁定击杀者还是收留者)
+
+- [126 · 12:05](https://www.bilibili.com/video/BV17DKqzvEPf/?t=725)　仇恨强行锁定在击杀者身上
+- [236 · 05:41](https://www.bilibili.com/video/BV1eeFMzwELk/?t=341)　范疆张达斩杀了张飞之后投靠东吴
+- [236 · 05:45](https://www.bilibili.com/video/BV1eeFMzwELk/?t=345)　所以张飞就是孙权害死的
 
 ## 天意与灵魂锁链
 
@@ -1903,6 +1944,25 @@
 - [228 · 12:27](https://www.bilibili.com/video/BV17zr9BDEux/?t=747)　所以很多人在用手接触到玉玺之后
 - [228 · 12:29](https://www.bilibili.com/video/BV17zr9BDEux/?t=749)　立刻就被天意侵蚀
 - [228 · 12:31](https://www.bilibili.com/video/BV17zr9BDEux/?t=751)　变得想要称帝
+
+### 刘协禅位前受天意保护
+
+[关联剧情观测](../observations/README.md#刘协禅位前受天意保护)
+
+- [230 · 01:12](https://www.bilibili.com/video/BV1N2zJBcEJ4/?t=72)　天意绝不会让刘协死在禅位之前
+
+### 刘禅与诸葛亮共感天意
+
+[关联剧情观测](../observations/README.md#刘禅与诸葛亮共感天意)
+
+- [279 · 07:51](https://www.bilibili.com/video/BV1gw9xBxEWd/?t=471)　刘禅和诸葛亮都得到了一丝天意感召
+
+### 许褚与李严疑受天意侵蚀
+
+[关联剧情观测](../observations/README.md#许褚与李严疑受天意侵蚀)
+
+- [093 · 03:31](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=211)　可能许褚也被天意侵蚀了
+- [277 · 11:32](https://www.bilibili.com/video/BV1Zpo9BxEwB/?t=692)　我看这李严就是被天意侵蚀了
 
 ## 轮回与周目
 

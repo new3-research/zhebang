@@ -16,9 +16,9 @@
 
 受 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 启发，本项目用 Lean 4 整理 B 站 UP 主「吃蛋挞的折棒」对《新三国》的解说。比如，小沛一会儿在徐州南面，一会儿又到了北面，折棒是在哪一期提出“小沛环徐州运动”的？
 
-**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,781 条候选。原理论模型引用 218 期的 962 处字幕，均来自折棒蓝字。Lean 已验证 366 条定理。文字仍在校对。
+**当前进度**　已扫描 298 期的 88,312 条折棒蓝字，保留 3,781 条候选。原理论模型引用 218 期的 962 处字幕，均来自折棒蓝字。Lean 已验证 373 条定理。文字仍在校对。
 
-[分批理论目录](#后续分批建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
+[专题目录](#已完成的专题建模) · [分期覆盖](theories/coverage.tsv) · [候选与上下文](theories/candidates.tsv) · [正式引用与视频定位](theories/sources.tsv) · [定理索引](theories/proofs.tsv)
 
 ## 获取完整项目
 
@@ -35,7 +35,7 @@ cd zhebang
 
 [按七类浏览](observations/categories.md) · [Lean 类型与查询示例](observations/model.md) · [结构化细项](observations/details.tsv)
 
-L0 保存双轨字幕，L1 将 310 场观测分为 446 项记录，L2 通过 361 条关联接入全部 189 条折棒原理论。每个实例都能查到场景出处、关联理论的原话和 Lean 定义。这里只登记和查验关联，不从剧情自动推出世界规律。
+L0 保存双轨字幕，L1 将 363 场观测分为 499 项记录，L2 通过 414 条关联接入全部 242 条折棒原理论。每个实例都能查到场景出处、关联理论的原话和 Lean 定义。这里只登记和查验关联，不从剧情自动推出世界规律。
 
 [按理论查观测](observations/README.md) · [按期查史料与关联理论](observations/scenes.md) · [逐行反查字幕](observations/sources.tsv) · [观测数据表](observations/events.tsv)
 
@@ -49,7 +49,7 @@ L0 保存双轨字幕，L1 将 310 场观测分为 446 项记录，L2 通过 361
 
 ## 折棒原理论库
 
-[查看 189 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
+[查看 242 条原理论与 Lean 模型的逐条对照](theories/models.md) · [下载对照表](theories/models.tsv)
 
 每条都能查到蓝字、形式化范围、定义和代表定理。比如十六字兵法只决定胜负交替，曹操的“垫子战术”还要求先小败、再大胜。模型给出了同样符合十六字兵法、但下一场只小胜的例子。猜想和反问按条件检验，不能据此认定剧情必然符合这些规则。
 
@@ -163,9 +163,12 @@ python3 scripts/chronology.py --check
 python3 scripts/screen.py --check
 python3 scripts/models.py --check
 lake env lean CheckModels.lean
+python3 scripts/reverse.py --check
 lake env lean CheckObservations.lean
 python3 scripts/people.py --check
 ```
+
+[定理反查表](theories/reverse.md)区分代表定理、同主题补充和档案校验。新增定理后，在 `theories/models.tsv` 或 `theories/related.tsv` 中登记一次。重新生成定理索引、完成构建后运行 `UPDATE_DEPENDENCIES=1 lake env lean CheckModels.lean` 和 `python3 scripts/reverse.py`，最后按上面的步骤检查。共享定义的引用关系不能代替人工核对原话。
 
 [证明依赖清单](Audit.lean)逐条输出定理所用的公理。[字幕核对脚本](scripts/check_evidence.py)按期号、来源、时间和原文核对所有引用点。它能发现字幕修订造成的引用变化。将台词解释成数学前提这一步仍需人工判断。
 
@@ -244,7 +247,27 @@ python3 scripts/check.py 001
 
 下载器跳过已有对照稿的期次。分轨成功后 `--consume` 释放该期的临时视频。校对表按照期号、轨道、毫秒时间和原识别文字匹配，避免把修订套到其他行。若本机还保留识别缓存，可用 `python3 scripts/recognize.py --rewrite 001` 应用新的校对记录。不同 Vision 版本及预处理参数可能产生不同的识别结果。
 
-## 后续分批建模
+## 已完成的专题建模
+
+[逐条反查 Lean 定理](theories/reverse.md) · [地理复核](observations/geography.md) · [时间与行军复核](observations/chronology.md)
+
+下列专题已有可编译的模型。“已完成”指列出的场景已建模，后续仍可补充新发现。242 条登记说法各选一条代表定理，另有 127 条补充证明和 4 条档案校验。观众猜想、剧中人物主张及折棒质疑的命题在条目中标明归属。
+
+### 地理与路线
+
+- [州郡与方位](Zhebang/Geography.lean)、[城池与郡数](Zhebang/Counties.lean)、[辖区和前置条件](Zhebang/Districts.lean)　徐州城与六郡、冀州府的不同指代、袁术与曹操攻徐州的路线。
+- [芒砀山](Zhebang/Mangdang.lean)、[行程](Zhebang/Itineraries.lean)、[地点变化](Zhebang/Locations.lean)　长安到洛阳之间的芒砀山、街亭忽近忽远、袁绍驻地变动。
+- [特殊区域](Zhebang/Fields.lean)、[传送门](Zhebang/Portals.lean)　张飞古城三百里、陆逊无限连营、巴陵往返与樊城落点。
+
+### 时间与行军
+
+- [地方计时](Zhebang/LocalTime.lean)、[分场景时差](Zhebang/ClockCases.lean)　分别保留徐州城内慢几百倍与徐州交战数日、外界仅过两分钟的猜测。
+- [跨期纪年](Zhebang/Timelines.lean)　卧龙出山到夷陵、成都时间北伐十年、孙乾跟随刘备的年数。
+- [行军实绩与估计](Zhebang/Marches.lean)　陶商三日里程的修订、关平星夜驰援、上方谷往返和日行一百五十里的军令。
+
+### 跨期机制与人物
+
+- [人物能力](Zhebang/Abilities.lean)、[袁术与东海龙王](Zhebang/DragonKing.lean)　徐庶天气预报、许褚救曹、马谡顺风耳与袁术的特殊机制。
 
 - [跨期推论与反例](Zhebang/Readings.lean)　071 哀兵人数判定，199 与 247 耳语和三人会谈，285–287 祁山、五丈原、陈仓相邻猜想。
 - [人物兼职](Zhebang/Casting.lean)　孙乾跨阵营打工、简雍代演、唐小虎转正与兼职。

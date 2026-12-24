@@ -73,7 +73,7 @@ def render():
              '逐行反查表包含选段的完整上下文，邻近台词不一定支持该理论。按期号和字幕行定位，用观测编号在场景页搜索。维护时修改 events.tsv，行号包含表头。运行 python3 scripts/observations.py 和 python3 scripts/originals.py 刷新索引，追加 --check 可检查一致性。更新字幕子模块时须复核行号。用 details.tsv 维护细项，最后运行 python3 scripts/observation_models.py。', '']
     anchors = {}
     last = None
-    for name, group in groups.items():
+    for name, group in sorted(groups.items(), key=lambda item: item[1]):
         if last != group:
             index.extend(['## '+group, ''])
             last = group
