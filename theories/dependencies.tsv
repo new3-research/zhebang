@@ -47,9 +47,8 @@ Characters.blocked	周仓双开与青龙刀变身器
 Characters.noChorus	群众附和机制|诚实大厅
 Characters.unequal	-
 Characters.noConstant	薛定谔的吕布与周瑜
-Characters.yijueSafe	黄忠的被动技能|谋关羽锁定技义绝|皇叔入住人丁兴旺|孙权凡战必败帮陆逊叠哀兵
-Characters.residenceGrowth	黄忠的被动技能|谋关羽锁定技义绝|皇叔入住人丁兴旺|孙权凡战必败帮陆逊叠哀兵
-Characters.addsLayer	黄忠的被动技能|谋关羽锁定技义绝|皇叔入住人丁兴旺|孙权凡战必败帮陆逊叠哀兵
+Characters.yijueSafe	黄忠的被动技能|谋关羽锁定技义绝|孙权凡战必败帮陆逊叠哀兵
+Characters.addsLayer	黄忠的被动技能|谋关羽锁定技义绝|孙权凡战必败帮陆逊叠哀兵
 Characters.partialShield	司马懿金身无敌
 Claims.dilution	天子贬值论
 Claims.exampleValue	天子贬值论
@@ -146,7 +145,7 @@ Ensemble.reunion	文关羽孙乾、武关羽周仓
 Ensemble.guest	关羽的其他化身
 Ensemble.substitutes	孙乾周仓替关羽折寿
 Ensemble.miFang	糜芳自动跟随|士兵随时转职骑兵
-Ensemble.laugh	黄忠的被动技能|谋关羽锁定技义绝|皇叔入住人丁兴旺|孙权凡战必败帮陆逊叠哀兵
+Ensemble.laugh	黄忠的被动技能|谋关羽锁定技义绝|孙权凡战必败帮陆逊叠哀兵
 Ensemble.candor	鲁肃的老实人光环|群众附和机制|诚实大厅
 Ensemble.xuYou	许攸的顺风耳|黄忠魏延瞬移至东吴|姜维的共情能力|曹叡带军走传送门|刘禅与诸葛亮共感天意|许褚飞雷神救曹操|马谡顺风耳
 Ensemble.jiangWei	许攸的顺风耳|千里眼与顺风耳

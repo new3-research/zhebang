@@ -1,6 +1,6 @@
 # 从 Lean 定理反查剧情与解说
 
-373 条定理中，242 条用作理论库的代表定理，127 条是同主题的补充证明、反例或比较，4 条只检查人物档案。
+372 条定理中，241 条用作理论库的代表定理，127 条是同主题的补充证明、反例或比较，4 条只检查人物档案。
 
 点击定理查源码，点击主题查蓝字，点击「观测」查剧情和字幕。「引用定义」表示 Lean 在定理类型或证明中找到了该条目的定义。「同主题」表示人工归类，可能采用不同定义。两者均不意味着折棒说过证明的结论。
 
@@ -78,10 +78,9 @@
 | [`Characters.noChorus`](../Zhebang/Characters.lean#L36) | 补充 | [鲁肃的老实人光环](README.md#鲁肃的老实人光环) · [观测](../observations/README.md#鲁肃的老实人光环)（同主题） |
 | [`Characters.unequal`](../Zhebang/Characters.lean#L42) | 补充 | [千里眼与顺风耳](README.md#千里眼与顺风耳) · [观测](../observations/README.md#千里眼与顺风耳)（同主题） |
 | [`Characters.noConstant`](../Zhebang/Characters.lean#L48) | 代表 | [薛定谔的吕布与周瑜](README.md#薛定谔的吕布与周瑜) · [观测](../observations/README.md#薛定谔的吕布与周瑜)（引用定义） |
-| [`Characters.yijueSafe`](../Zhebang/Characters.lean#L69) | 代表 | [谋关羽锁定技义绝](README.md#谋关羽锁定技义绝) · [观测](../observations/README.md#谋关羽锁定技义绝)（引用定义） |
-| [`Characters.residenceGrowth`](../Zhebang/Characters.lean#L72) | 代表 | [皇叔入住人丁兴旺](README.md#皇叔入住人丁兴旺) · [观测](../observations/README.md#皇叔入住人丁兴旺)（引用定义） |
-| [`Characters.addsLayer`](../Zhebang/Characters.lean#L78) | 代表 | [孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵) · [观测](../observations/README.md#孙权凡战必败帮陆逊叠哀兵)（引用定义） |
-| [`Characters.partialShield`](../Zhebang/Characters.lean#L87) | 代表 | [司马懿金身无敌](README.md#司马懿金身无敌) · [观测](../observations/README.md#司马懿金身无敌)（引用定义） |
+| [`Characters.yijueSafe`](../Zhebang/Characters.lean#L67) | 代表 | [谋关羽锁定技义绝](README.md#谋关羽锁定技义绝) · [观测](../observations/README.md#谋关羽锁定技义绝)（引用定义） |
+| [`Characters.addsLayer`](../Zhebang/Characters.lean#L73) | 代表 | [孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵) · [观测](../observations/README.md#孙权凡战必败帮陆逊叠哀兵)（引用定义） |
+| [`Characters.partialShield`](../Zhebang/Characters.lean#L82) | 代表 | [司马懿金身无敌](README.md#司马懿金身无敌) · [观测](../observations/README.md#司马懿金身无敌)（引用定义） |
 ## Claims.lean
 
 | 定理 | 用途 | 原话与剧情 |

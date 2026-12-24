@@ -47,10 +47,9 @@ Characters.blocked	Characters.lean	28
 Characters.noChorus	Characters.lean	36
 Characters.unequal	Characters.lean	42
 Characters.noConstant	Characters.lean	48
-Characters.yijueSafe	Characters.lean	69
-Characters.residenceGrowth	Characters.lean	72
-Characters.addsLayer	Characters.lean	78
-Characters.partialShield	Characters.lean	87
+Characters.yijueSafe	Characters.lean	67
+Characters.addsLayer	Characters.lean	73
+Characters.partialShield	Characters.lean	82
 Claims.dilution	Claims.lean	9
 Claims.exampleValue	Claims.lean	13
 Claims.twoObservers	Claims.lean	21

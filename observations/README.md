@@ -1,6 +1,6 @@
 # 剧情观测库
 
-363 条观测 · 关联 242/242 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
+362 条观测 · 关联 241/241 条原理论 · [按七类查阅](categories.md) · [Lean 模型](model.md) · [按期回查](scenes.md) · [逐行反查](sources.tsv) · [数据表](events.tsv)
 
 先读剧情，再点「折棒原话」看解释。观测编号按期号与字幕起始行编排，同一事件可以关联多条理论。期号是解说期数，时间是视频位置。
 
@@ -111,7 +111,7 @@
 
 ### 黄忠的被动技能
 
-[折棒原话](../theories/README.md#黄忠的被动技能) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+[折棒原话](../theories/README.md#黄忠的被动技能) · [`Characters.Triggers`](../Zhebang/Characters.lean#L65)
 
 - [obs-151-134](scenes.md#obs-151-134)　魏延请黄忠带头开城迎刘备，黄忠先笑，随即斥责对方背主求荣。
 
@@ -197,25 +197,19 @@
 
 ### 谋关羽锁定技义绝
 
-[折棒原话](../theories/README.md#谋关羽锁定技义绝) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+[折棒原话](../theories/README.md#谋关羽锁定技义绝) · [`Characters.Triggers`](../Zhebang/Characters.lean#L65)
 
 - [obs-151-11](scenes.md#obs-151-11)　黄忠中了关羽拖刀计，自认落败却保住性命。
 
-### 皇叔入住人丁兴旺
-
-[折棒原话](../theories/README.md#皇叔入住人丁兴旺) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
-
-- [obs-164-409](scenes.md#obs-164-409)　江东一方称皇叔入住能使东吴人丁兴旺。
-
 ### 孙权凡战必败帮陆逊叠哀兵
 
-[折棒原话](../theories/README.md#孙权凡战必败帮陆逊叠哀兵) · [`Characters.Triggers`](../Zhebang/Characters.lean#L67)
+[折棒原话](../theories/README.md#孙权凡战必败帮陆逊叠哀兵) · [`Characters.Triggers`](../Zhebang/Characters.lean#L65)
 
 - [obs-244-346](scenes.md#obs-244-346)　吴军谈主公在与不在大不相同，折棒将孙权到场与陆逊积累败绩联系起来。
 
 ### 司马懿金身无敌
 
-[折棒原话](../theories/README.md#司马懿金身无敌) · [`Characters.Full`](../Zhebang/Characters.lean#L86)
+[折棒原话](../theories/README.md#司马懿金身无敌) · [`Characters.Full`](../Zhebang/Characters.lean#L81)
 
 - [obs-287-239](scenes.md#obs-287-239)　伏兵在山上喊杀却没有冲下来，折棒比较水火、刀枪和金身三种免疫说法。
 
@@ -621,7 +615,7 @@
 
 [折棒原话](../theories/README.md#许褚与李严疑受天意侵蚀) · [`Abilities.attributed`](../Zhebang/Abilities.lean#L36)
 
-- [obs-093-98](scenes.md#obs-093-98)　许褚先关心荀彧，折棒对比后期态度的变化。
+- [obs-093-100](scenes.md#obs-093-100)　许褚先关心荀彧，折棒对比后期态度的变化。
 
 ## 时空与地理
 

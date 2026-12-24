@@ -890,9 +890,9 @@
 
 关联理论　[冀州府的三种含义](README.md#冀州府的三种含义) · [每州都有同名城，攻下一城全州投降](README.md#每州都有同名城攻下一城全州投降)
 
-### obs-093-98
+### obs-093-100
 
-[093 · 00:03:17](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=197) · [双轨字幕 L98–109](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/093/context.tsv?plain=1#L98-L109) · 转述
+[093 · 00:03:20](https://www.bilibili.com/video/BV1Um5dzZEEd/?t=200) · [双轨字幕 L100–109](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/093/context.tsv?plain=1#L100-L109) · 转述
 
 许褚先关心荀彧，折棒对比后期态度的变化。
 
@@ -1417,14 +1417,6 @@
 甘露寺门口，折棒指出孙乾身后还站着唐小虎。
 
 关联理论　[唐小虎转正与兼职](README.md#唐小虎转正与兼职)
-
-### obs-164-409
-
-[164 · 00:16:59](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1019) · [双轨字幕 L409–420](https://github.com/new3-research/zhebang-subtitles/blob/65444bd768f1c2387e7176f23635a5ada6748b7e/164/context.tsv?plain=1#L409-L420) · 转述
-
-江东一方称皇叔入住能使东吴人丁兴旺。
-
-关联理论　[皇叔入住人丁兴旺](README.md#皇叔入住人丁兴旺)
 
 ### obs-166-174
 

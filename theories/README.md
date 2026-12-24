@@ -1,6 +1,6 @@
 # 折棒原理论库
 
-6 个主题 · 242 条说法 · 813 条蓝字摘录　｜　[检索表](originals.tsv)
+6 个主题 · 241 条说法 · 811 条蓝字摘录　｜　[检索表](originals.tsv)
 
 粗体标题用于检索，由整理者拟定。每行正文摘自折棒蓝字，点击期号和时间回看视频。不同期或不连续的字幕分行列出，猜想、反问和后来的修订保留原有措辞。识别稿可能有错字。
 
@@ -1468,13 +1468,6 @@
 
 - [151 · 00:18](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=18)　直接触发了锁定技义绝
 - [151 · 00:20](https://www.bilibili.com/video/BV1xNYvzkE7j/?t=20)　因此安然无恙：
-
-### 皇叔入住人丁兴旺
-
-[关联剧情观测](../observations/README.md#皇叔入住人丁兴旺)
-
-- [164 · 17:05](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1025)　话说皇叔入住能使我东吴人丁兴旺
-- [164 · 17:09](https://www.bilibili.com/video/BV1oYHvzAE7v/?t=1029)　这是刘备的什么新被动吗
 
 ### 孙权凡战必败帮陆逊叠哀兵
 

@@ -1,6 +1,6 @@
 # 原理论与 Lean 模型对照
 
-242 条原理论 · 813 条蓝字摘录
+241 条原理论 · 811 条蓝字摘录
 
 点击理论名回看蓝字，点击定义或定理查看源码。每行选一条代表定理。范围栏标明采用的解释，反例和可满足性证明也标在这里。
 
@@ -22,7 +22,7 @@
 | [文关羽孙乾、武关羽周仓](README.md#文关羽孙乾武关羽周仓) | [`ThreeGuan.Law`](../Zhebang/ThreeGuan.lean#L40) | [`Ensemble.reunion`](../Zhebang/Ensemble.lean#L86) | 孙乾、周仓分别对应文武，必须在关羽下线前归位。多数代演见 Ensemble.majority。 |
 | [关羽的其他化身](README.md#关羽的其他化身) | [`Ensemble.Other`](../Zhebang/Ensemble.lean#L92) | [`Ensemble.guest`](../Zhebang/Ensemble.lean#L93) | 排除本体和两位常驻后剩下临时化身。 |
 | [孙乾周仓替关羽折寿](README.md#孙乾周仓替关羽折寿) | [`ThreeGuan.cost`](../Zhebang/ThreeGuan.lean#L55) | [`Ensemble.substitutes`](../Zhebang/Ensemble.lean#L97) | 每镜头折损一单位，本体缺席时由两位常驻者分担。 |
-| [黄忠的被动技能](README.md#黄忠的被动技能) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Ensemble.laugh`](../Zhebang/Ensemble.lean#L110) | 黄忠笑声被动发动后变脸。 |
+| [黄忠的被动技能](README.md#黄忠的被动技能) | [`Characters.Triggers`](../Zhebang/Characters.lean#L65) | [`Ensemble.laugh`](../Zhebang/Ensemble.lean#L110) | 黄忠笑声被动发动后变脸。 |
 | [鲁肃的老实人光环](README.md#鲁肃的老实人光环) | [`Ensemble.SuField`](../Zhebang/Ensemble.lean#L114) | [`Ensemble.candor`](../Zhebang/Ensemble.lean#L116) | 光环开启时附近人说实话，不约束鲁肃本人。 |
 | [曹操能闻出情报真假](README.md#曹操能闻出情报真假) | [`Scenes.Reads`](../Zhebang/Scenes.lean#L49) | [`Scenes.sameTone`](../Zhebang/Scenes.lean#L52) | 曹操的嗅觉读出情报真值。 |
 | [许攸的顺风耳](README.md#许攸的顺风耳) | [`Ensemble.audible`](../Zhebang/Ensemble.lean#L125) | [`Ensemble.xuYou`](../Zhebang/Ensemble.lean#L126) | 取顺风耳的千里读法，覆盖范围内较短距离。 |
@@ -35,10 +35,9 @@
 | [薛定谔的吕布与周瑜](README.md#薛定谔的吕布与周瑜) | [`Characters.Variable`](../Zhebang/Characters.lean#L47) | [`Characters.noConstant`](../Zhebang/Characters.lean#L48) | 吕布的评价和周瑜的智谋各有起伏，只抽象评价不恒定。 |
 | [主角团换皮权](README.md#主角团换皮权) | [`Characters.Skin`](../Zhebang/Characters.lean#L21) | [`Characters.supporting`](../Zhebang/Characters.lean#L22) | 主角身份是换装的必要条件。 |
 | [周仓双开与青龙刀变身器](README.md#周仓双开与青龙刀变身器) | [`Characters.Transform`](../Zhebang/Characters.lean#L26) | [`Characters.blocked`](../Zhebang/Characters.lean#L28) | 折棒把刀比作变身器，双开与能否变身分开。 |
-| [谋关羽锁定技义绝](README.md#谋关羽锁定技义绝) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.yijueSafe`](../Zhebang/Characters.lean#L69) | 仅在此处义绝触发时记录黄忠无恙。 |
-| [皇叔入住人丁兴旺](README.md#皇叔入住人丁兴旺) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.residenceGrowth`](../Zhebang/Characters.lean#L72) | 保留折棒对新被动的疑问，不据此计算人口增长。 |
-| [孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵) | [`Characters.Triggers`](../Zhebang/Characters.lean#L67) | [`Characters.addsLayer`](../Zhebang/Characters.lean#L78) | 把折棒所说的败仗计作一层，需被动生效且如实登记。 |
-| [司马懿金身无敌](README.md#司马懿金身无敌) | [`Characters.Full`](../Zhebang/Characters.lean#L86) | [`Characters.partialShield`](../Zhebang/Characters.lean#L87) | 水火免疫本身不能推出全免疫。 |
+| [谋关羽锁定技义绝](README.md#谋关羽锁定技义绝) | [`Characters.Triggers`](../Zhebang/Characters.lean#L65) | [`Characters.yijueSafe`](../Zhebang/Characters.lean#L67) | 仅在此处义绝触发时记录黄忠无恙。 |
+| [孙权凡战必败帮陆逊叠哀兵](README.md#孙权凡战必败帮陆逊叠哀兵) | [`Characters.Triggers`](../Zhebang/Characters.lean#L65) | [`Characters.addsLayer`](../Zhebang/Characters.lean#L73) | 把折棒所说的败仗计作一层，需被动生效且如实登记。 |
+| [司马懿金身无敌](README.md#司马懿金身无敌) | [`Characters.Full`](../Zhebang/Characters.lean#L81) | [`Characters.partialShield`](../Zhebang/Characters.lean#L82) | 水火免疫本身不能推出全免疫。 |
 | [战后强行交换身份牌](README.md#战后强行交换身份牌) | [`Conversion.exchangeRoles`](../Zhebang/Conversion.lean#L38) | [`Conversion.swapPair`](../Zhebang/Conversion.lean#L39) | 借灵雎焚心比喻双方身份互换，与荀彧自身跳身份分开。 |
 | [曹植醉酒护体](README.md#曹植醉酒护体) | [`Scenes.Rules`](../Zhebang/Scenes.lean#L33) | [`Scenes.soberScene`](../Zhebang/Scenes.lean#L38) | 以醉酒时无法处置解释为何七步诗需要清醒。 |
 | [孙权墓前制衡](README.md#孙权墓前制衡) | [`Echoes.Visit`](../Zhebang/Echoes.lean#L75) | [`Echoes.twoVisits`](../Zhebang/Echoes.lean#L76) | 两次墓前出场不足以推出无限循环。 |
