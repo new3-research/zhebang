@@ -22,3 +22,7 @@
 - 维护者可直接关闭重复、偏题、未经讨论的大批量改写及缺乏依据的投稿。补充材料优先更新原讨论。检查通过或没有合并冲突均不代表已获采纳。
 
 [各库分工](https://github.com/new3-research) · [字幕](https://github.com/new3-research/zhebang-subtitles) · [梗](https://github.com/new3-research/zhebang-memes) · [理论与观测](https://github.com/new3-research/zhebang) · [问答](https://github.com/new3-research/new3-qa)
+
+## 合并前检查
+
+所有面向 `main` 的 PR 必须通过 [CI](.github/workflows/ci.yml) 中的 `Lean` 检查，管理员同样适用。该任务会核对字幕、梗库、人物、理论与观测索引，并构建 Lean 和审计证明。若目标分支已更新，先同步最新的 `main` 并等待重新检查。遇到失败请在 PR 的 Checks 中查看日志，修正后推送到原分支。
